@@ -36,6 +36,25 @@ def test_overview_shows_progress_table():
     assert any("X-2026U" in m.value for m in at.markdown)
 
 
+def test_overview_runs_local_summary_only_when_requested(monkeypatch):
+    from mkdash import summary
+
+    calls = []
+
+    def fake_summary(alerts, progress, asof):
+        calls.append((alerts, progress, asof))
+        return "ローカル要約テスト"
+
+    monkeypatch.setattr(summary, "summarize_dashboard", fake_summary)
+    at = AppTest.from_file(str(ROOT / "app" / "views" / "overview.py"), default_timeout=120)
+    at.run()
+    assert not calls
+    at.button[0].click()
+    at.run()
+    assert calls and calls[0][2]
+    assert any("ローカル要約テスト" in item.value for item in at.markdown)
+
+
 @pytest.mark.parametrize("name", ["overview", "progress", "channels"])
 @pytest.mark.parametrize("asof", ["2026-01-03", "2026-03-15"])
 def test_page_renders_at_past_date(name, asof):

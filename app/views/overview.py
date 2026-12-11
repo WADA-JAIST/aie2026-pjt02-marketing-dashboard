@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 from common import CFG, STATUS, fmt_pct, get_issues, get_model, get_signals, sidebar_asof
 
-from mkdash import alerts, progress
+from mkdash import alerts, progress, summary
 
 model = get_model()
 asof = sidebar_asof(model)
@@ -138,6 +138,25 @@ else:
                 else ""
             )
             st.caption(f"{a.hint}{since}")
+
+st.subheader("ローカル LLM による要約")
+st.caption(
+    "実行には同じマシンで起動した Ollama が必要です。送信するのは警告と進捗の集計値のみで、"
+    "生データは送りません。要約は参考情報として確認してください。"
+)
+if st.button("警告と進捗を要約", key="summarize_dashboard"):
+    try:
+        with st.spinner("ローカル Ollama で要約しています…"):
+            st.session_state["dashboard_summary"] = summary.summarize_dashboard(
+                al.to_dict("records"),
+                active.to_dict("records"),
+                asof.strftime("%Y-%m-%d"),
+            )
+    except summary.SummaryError as exc:
+        st.session_state.pop("dashboard_summary", None)
+        st.error(str(exc))
+if "dashboard_summary" in st.session_state:
+    st.markdown(st.session_state["dashboard_summary"])
 
 gaps = [i for i in get_issues().get("cross", []) if i.level != "info"]
 if gaps:
