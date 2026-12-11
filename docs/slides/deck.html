@@ -102,7 +102,7 @@
       <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
         <div class="stat"><div class="label">悪化に3日以内に気づけた割合</div><div class="value">72<small>%</small></div><div class="sub">前週比で見る方法は 7%</div></div>
         <div class="stat"><div class="label">着地予測の誤差（期間の20〜80%）</div><div class="value">2.4<small>%</small></div><div class="sub">直線のペースで伸ばすと 9.1%</div></div>
-        <div class="stat"><div class="label">Excel で別に計算した値との照合</div><div class="value">9/9<small> 項目一致</small></div><div class="sub">自動テスト 46件も GitHub Actions で実行</div></div>
+        <div class="stat"><div class="label">Excel で別に計算した値との照合</div><div class="value">9/9<small> 項目一致</small></div><div class="sub">自動テスト 57件も GitHub Actions で実行</div></div>
         <div class="stat"><div class="label">画面の表示（2回目以降・中央値）</div><div class="value">1.1<small>秒以内</small></div><div class="sub">50講座×2年でも初回 6.7秒</div></div>
       </div>
     </div>
@@ -291,7 +291,7 @@
     <tr><td>グラフ</td><td>Plotly</td><td>カーソルを合わせて値を確かめられる。Streamlit と組み合わせやすい</td><td>Altair、Matplotlib（操作できない）</td></tr>
     <tr><td>取り込み</td><td>CSV／Excel を画面から</td><td>今の業務でも書き出しているファイルをそのまま使える。認証情報の管理が要らない</td><td>GA4 Data API（認証の準備が必要。次の段階で検討）</td></tr>
     <tr><td>通知</td><td>Slack Webhook</td><td>標準ライブラリだけで送れる。URL は環境変数で渡す</td><td>メール（見落としやすい）</td></tr>
-    <tr><td>品質</td><td>pytest・Ruff・GitHub Actions</td><td>集計と画面の自動テスト 46件を、push のたびに実行する</td><td>—</td></tr>
+    <tr><td>品質</td><td>pytest・Ruff・GitHub Actions</td><td>集計と画面の自動テスト 57件を、push のたびに実行する</td><td>—</td></tr>
   </table>
   <p class="note" style="margin-top:10px">有料の API や LLM は使っていません。費用は発生しません。</p>
   <div class="pageno">9</div>
@@ -577,7 +577,7 @@
     <tr><td>5</td><td>CSV の書き出しは手作業</td><td>GA4 Data API と広告の API から、毎朝自動で取得する</td></tr>
     <tr><td>6</td><td>本申込のチャネル別の値は推定</td><td>申込フォームに流入元（UTM）を引き継ぎ、実数で数えられるようにする</td></tr>
   </table>
-  <p class="note" style="margin-top:8px">任意項目のうち、LLM による要約（O-2）、デプロイ（O-5）、デモ動画（O-6）は行っていません。</p>
+  <p class="note" style="margin-top:8px">O-2 はローカル LLM 要約を実装。O-5 は Cloud 向け設定と公開手順を用意（公開は所有者の操作が必要）。O-6 は録画台本を用意（録画は未実施）。</p>
   <div class="pageno">23</div>
 </section>
 
@@ -614,7 +614,7 @@
 <!-- 25 対応表 -->
 <section class="slide">
   <div class="kicker">付録：発注書の項目と対応状況</div>
-  <h1>必須はすべて、推奨はすべて、任意は O-1・O-3・O-4 に対応</h1>
+  <h1>必須・推奨を実装し、任意項目にも追加対応</h1>
   <div class="cols" style="margin-top:6px">
     <div class="col">
       <table class="tight">
@@ -635,11 +635,11 @@
         <tr><td>R-2</td><td>コード不要の講座追加・目標変更</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>R-3</td><td>前回との経過日数をそろえた比較</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>O-1</td><td>警告と Slack 通知</td><td><span class="tag good">対応</span></td></tr>
-        <tr><td>O-2</td><td>LLM による要約</td><td><span class="tag gray">未対応</span></td></tr>
+        <tr><td>O-2</td><td>ローカル Ollama による要約</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>O-3</td><td>着地予測（過去データで検証）</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>O-4</td><td>認証・権限の設計（資料）</td><td><span class="tag good">対応</span></td></tr>
-        <tr><td>O-5</td><td>デプロイ</td><td><span class="tag gray">未対応</span></td></tr>
-        <tr><td>O-6</td><td>デモ動画</td><td><span class="tag gray">未対応</span></td></tr>
+        <tr><td>O-5</td><td>Streamlit Community Cloud 向け設定・手順</td><td><span class="tag good">準備済み</span></td></tr>
+        <tr><td>O-6</td><td>デモ録画台本</td><td><span class="tag good">作成済み</span></td></tr>
       </table>
     </div>
   </div>
