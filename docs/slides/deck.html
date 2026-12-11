@@ -75,7 +75,8 @@
   <h1>マーケ数値管理App</h1>
   <div class="sub">講座 LP の募集の数値を1か所に集め、<br>目標の遅れとチャネルの悪化に早く気づけるダッシュボード</div>
   <div class="meta">
-    WADA_JAIST
+    WADA_JAIST<br>
+    リポジトリ: https://github.com/WADA-JAIST/aie2026-pjt02-marketing-dashboard
   </div>
 </section>
 
@@ -577,7 +578,7 @@
     <tr><td>5</td><td>CSV の書き出しは手作業</td><td>GA4 Data API と広告の API から、毎朝自動で取得する</td></tr>
     <tr><td>6</td><td>本申込のチャネル別の値は推定</td><td>申込フォームに流入元（UTM）を引き継ぎ、実数で数えられるようにする</td></tr>
   </table>
-  <p class="note" style="margin-top:8px">O-2 はローカル LLM 要約を実装。O-5 は Cloud 向け設定と公開手順を用意（公開は所有者の操作が必要）。O-6 は録画台本を用意（録画は未実施）。</p>
+  <p class="note" style="margin-top:8px">O-2 はローカル LLM（Ollama）による要約を実装したが、要約の数値を元データと自動で照合する仕組みは未実装。<br>O-5（デプロイ）と O-6（デモ動画）は、公開手順と録画台本を用意したのみで、実施していない。</p>
   <div class="pageno">23</div>
 </section>
 
@@ -614,7 +615,7 @@
 <!-- 25 対応表 -->
 <section class="slide">
   <div class="kicker">付録：発注書の項目と対応状況</div>
-  <h1>必須・推奨を実装し、任意項目にも追加対応</h1>
+  <h1>必須・推奨はすべて対応。任意は O-1・O-3・O-4 に対応、O-2 は一部対応</h1>
   <div class="cols" style="margin-top:6px">
     <div class="col">
       <table class="tight">
@@ -635,11 +636,11 @@
         <tr><td>R-2</td><td>コード不要の講座追加・目標変更</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>R-3</td><td>前回との経過日数をそろえた比較</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>O-1</td><td>警告と Slack 通知</td><td><span class="tag good">対応</span></td></tr>
-        <tr><td>O-2</td><td>ローカル Ollama による要約</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>O-2</td><td>LLM による要約（ローカルの Ollama。数値の自動照合は未実装）</td><td><span class="tag warn">一部対応</span></td></tr>
         <tr><td>O-3</td><td>着地予測（過去データで検証）</td><td><span class="tag good">対応</span></td></tr>
         <tr><td>O-4</td><td>認証・権限の設計（資料）</td><td><span class="tag good">対応</span></td></tr>
-        <tr><td>O-5</td><td>Streamlit Community Cloud 向け設定・手順</td><td><span class="tag good">準備済み</span></td></tr>
-        <tr><td>O-6</td><td>デモ録画台本</td><td><span class="tag good">作成済み</span></td></tr>
+        <tr><td>O-5</td><td>デプロイ（公開手順のみ用意）</td><td><span class="tag gray">未対応</span></td></tr>
+        <tr><td>O-6</td><td>デモ動画（録画台本のみ用意）</td><td><span class="tag gray">未対応</span></td></tr>
       </table>
     </div>
   </div>
