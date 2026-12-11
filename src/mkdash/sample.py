@@ -112,7 +112,7 @@ def generate(
     gen_end = max(end, master["recruitment_end"].max())
     dates = pd.date_range(start, gen_end, freq="D")
     n = len(dates)
-    dow = dates.dayofweek.to_numpy()
+    dow = dates.day_of_week.to_numpy()
     week = np.where(dow < 5, 1.08, 0.8)
     ga4, ads = [], []
     for cid, cm in master.groupby("course_id"):

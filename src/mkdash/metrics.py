@@ -159,7 +159,7 @@ def add_rates(df: pd.DataFrame) -> pd.DataFrame:
 
 def period_start(dates: pd.Series, freq: str) -> pd.Series:
     if freq == "W":  # 週の始まりは月曜日
-        return dates - pd.to_timedelta(dates.dt.dayofweek, unit="D")
+        return dates - pd.to_timedelta(dates.dt.day_of_week, unit="D")
     if freq == "M":
         return dates.dt.to_period("M").dt.to_timestamp()
     return dates

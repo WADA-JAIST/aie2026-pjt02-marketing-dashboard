@@ -51,7 +51,7 @@ def test_no_cpa_for_channels_without_ad_cost(model):
 
 def test_weekly_periods_start_on_monday(model):
     ts = metrics.timeseries(model.daily, "W", ["channel"])
-    assert (ts["period"].dt.dayofweek == 0).all()
+    assert (ts["period"].dt.day_of_week == 0).all()
 
 
 def test_rates_handle_zero_division():
