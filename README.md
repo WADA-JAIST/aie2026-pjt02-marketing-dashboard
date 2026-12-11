@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36220515/README.md)[Uploading REA# マーケ数値管理App（AIE2026 最終課題 PJT02）
+# マーケ数値管理App（AIE2026 最終課題 PJT02）
 
 講座 LP の流入・申込・広告の数値を1か所に集め、講座・チャネル・期間を切り替えて確認できるダッシュボードです。
 目標に対して遅れている講座や、数値が悪くなったチャネルを自動で見つけ、画面と Slack で知らせます。
@@ -338,4 +338,3 @@ GitHub Actions では、合成サンプルで静的検査とテストを実行�
 ## ライセンス
 
 [Apache License 2.0](LICENSE)
-DME.md…]()
