@@ -68,7 +68,7 @@ AIエンジニアリング実践講座 2026 Autumn の最終課題として、PJ
 Python 3.10 以上が必要です。
 
 ```bash
-git clone https://github.com/<アカウント名>/aie2026-pjt02-marketing-dashboard.git
+git clone https://github.com/WADA-JAIST/aie2026-pjt02-marketing-dashboard.git
 cd aie2026-pjt02-marketing-dashboard
 python -m venv .venv
 source .venv/bin/activate          # Windows は .venv\Scripts\activate
