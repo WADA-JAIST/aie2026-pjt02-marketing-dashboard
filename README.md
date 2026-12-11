@@ -181,6 +181,9 @@ Ollama が既定の `http://127.0.0.1:11434` 以外で動く場合は、`MKDASH_
 
 Streamlit Community Cloud 上では Ollama は起動しません。この画面機能を使う場合は、アプリと Ollama を同じローカルマシンで実行してください。
 
+要約に出てくる数値は、元の集計値と自動では照合していません。上の表や警告の数値と照らして確認してください。
+既定のモデル `qwen2.5:3b` は、利用を研究・評価などの非商用目的に限るライセンスです。業務で使う場合は、商用利用できるモデルに替えてください。
+
 #### Streamlit Community Cloud への公開（O-5）
 
 このリポジトリは Cloud の起動に必要な依存関係と設定を含みます。公開するには、Streamlit Community Cloud にサインインし、GitHub リポジトリ `WADA-JAIST/aie2026-pjt02-marketing-dashboard`、ブランチ `main`、Main file path `app/streamlit_app.py` を指定してデプロイします。Python は CI と同じ 3.11 を選んでください。初期表示にはコミット済みの合成サンプルを使います。
@@ -245,6 +248,7 @@ Nielsen の基準: [Response Times: The 3 Important Limits](https://www.nngroup.
 - データはファイルで保存しているため、複数の人が同時に取り込むと、後の取り込みが優先されます。
 - Streamlit Community Cloud 向けの設定と公開手順は用意しましたが、Cloud アカウントでの公開操作は未実施です。実データの永続保存や認証・権限も未実装です。
 - デモ動画の録画は未実施です。手動で録画できる台本を `docs/demo/recording_guide.md` に用意しました。
+- LLM による要約（O-2）は、要約の数値を元データと自動で照合する仕組みがまだありません。
 
 ### 本番運用を想定した認証・権限の設計（O-4、資料のみ）
 
@@ -339,7 +343,7 @@ GitHub Actions では、合成サンプルで静的検査とテストを実行�
 ### 開発の進め方
 
 - 最初の版は、手元で作った成果物を 2026-12-11 にまとめてアップロードしました。以降の変更は、内容ごとにコミットしています。
-- 開発には AI コーディング支援（Claude）を利用しました。
+- 開発には AI コーディング支援（Claude、GitHub Copilot）を利用しました。
 
 ---
 
@@ -359,6 +363,8 @@ GitHub Actions では、合成サンプルで静的検査とテストを実行�
 | Matplotlib | 説明資料の図（開発用） | Matplotlib License（PSF 系） |
 | LibreOffice | Excel 照合での再計算（開発用、同梱しない） | MPL-2.0 |
 | Noto Sans CJK JP | 図と説明資料の日本語フォント（同梱しない） | SIL Open Font License 1.1 |
+| Ollama | ローカル LLM の実行（任意、同梱しない） | MIT |
+| Qwen2.5-3B-Instruct（Ollama の `qwen2.5:3b`） | 要約に使う LLM（任意、同梱しない） | Qwen Research License Agreement（研究・評価などの非商用目的に限る） |
 
 Ollama による要約はローカル接続のみで、集計値を外部へ送信しません。Slack 通知は利用者が発行した Webhook に送信します。Ollama のモデル取得には初回ダウンロードが必要です。
 
