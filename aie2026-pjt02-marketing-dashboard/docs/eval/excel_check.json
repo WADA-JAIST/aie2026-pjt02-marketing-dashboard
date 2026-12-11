@@ -1,0 +1,74 @@
+[
+  {
+    "key": "actual",
+    "label": "D-2026A 本申込の実数（概要「実績」）",
+    "formula": "=SUMIFS(applications_daily!D:D,applications_daily!C:C,\"D-2026A\")",
+    "excel": 3840,
+    "app": 3840.0,
+    "match": true
+  },
+  {
+    "key": "gap",
+    "label": "D-2026A 差（目標−実績）",
+    "formula": "=SUMIFS(course_master!I:I,course_master!D:D,\"D-2026A\")-C2",
+    "excel": 5160,
+    "app": 5160.0,
+    "match": true
+  },
+  {
+    "key": "achievement",
+    "label": "D-2026A 達成率",
+    "formula": "=C2/SUMIFS(course_master!I:I,course_master!D:D,\"D-2026A\")",
+    "excel": 0.426666666666667,
+    "app": 0.4266666666666667,
+    "match": true
+  },
+  {
+    "key": "cta_organic",
+    "label": "D-2026A 自然検索の申込ボタンのクリック率",
+    "formula": "=SUMIFS(ga4_daily!H:H,ga4_daily!$B:$B,\"/course-d/\",ga4_daily!$A:$A,\">=20260901\",ga4_daily!$A:$A,\"<=20261130\",ga4_daily!C:C,\"Organic Search\")/SUMIFS(ga4_daily!D:D,ga4_daily!$B:$B,\"/course-d/\",ga4_daily!$A:$A,\">=20260901\",ga4_daily!$A:$A,\"<=20261130\",ga4_daily!C:C,\"Organic Search\")",
+    "excel": 0.196559614929377,
+    "app": 0.19655961492937743,
+    "match": true
+  },
+  {
+    "key": "submit_paid_search",
+    "label": "D-2026A 検索広告の申込完了率",
+    "formula": "=SUMIFS(ga4_daily!I:I,ga4_daily!$B:$B,\"/course-d/\",ga4_daily!$A:$A,\">=20260901\",ga4_daily!$A:$A,\"<=20261130\",ga4_daily!C:C,\"Paid Search\")/SUMIFS(ga4_daily!H:H,ga4_daily!$B:$B,\"/course-d/\",ga4_daily!$A:$A,\">=20260901\",ga4_daily!$A:$A,\"<=20261130\",ga4_daily!C:C,\"Paid Search\")",
+    "excel": 0.211721611721612,
+    "app": 0.21172161172161172,
+    "match": true
+  },
+  {
+    "key": "cost_paid_search",
+    "label": "D-2026A 検索広告（Google広告）の広告費",
+    "formula": "=SUMIFS(ads_daily!H:H,ads_daily!E:E,\"D-2026A\",ads_daily!B:B,\"Google広告\")",
+    "excel": 1420392,
+    "app": 1420392.0,
+    "match": true
+  },
+  {
+    "key": "cpa_ga4_paid_search",
+    "label": "D-2026A 検索広告の CPA（GA4の本申込基準）",
+    "formula": "=C7/SUMIFS(ga4_daily!I:I,ga4_daily!$B:$B,\"/course-d/\",ga4_daily!$A:$A,\">=20260901\",ga4_daily!$A:$A,\"<=20261130\",ga4_daily!C:C,\"Paid Search\")",
+    "excel": 1638.28373702422,
+    "app": 1638.2837370242214,
+    "match": true
+  },
+  {
+    "key": "est_total",
+    "label": "全期間の本申込（補正後）の合計 = 実数の合計",
+    "formula": "=SUM(applications_daily!D:D)",
+    "excel": 45883,
+    "app": 45883.0,
+    "match": true
+  },
+  {
+    "key": "cost_b",
+    "label": "B-2026A の広告費の合計",
+    "formula": "=SUMIFS(ads_daily!H:H,ads_daily!E:E,\"B-2026A\")",
+    "excel": 5053541,
+    "app": 5053541.0,
+    "match": true
+  }
+]

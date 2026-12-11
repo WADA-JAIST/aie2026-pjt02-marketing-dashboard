@@ -1,0 +1,2270 @@
+date,landingPage,sessionDefaultChannelGroup,sessions,totalUsers,newUsers,engagedSessions,keyEvents_form_start,keyEvents_application_submit
+20251201,/sample-x/,Direct,32,26,18,22,0,0
+20251201,/sample-x/,Organic Search,86,76,57,44,0,0
+20251201,/sample-x/,Organic Social,57,47,31,34,0,0
+20251201,/sample-x/,Referral,43,36,22,21,0,0
+20251201,/sample-x/,Unassigned,11,9,6,6,0,0
+20251201,/sample-y/,Direct,29,28,22,14,0,0
+20251201,/sample-y/,Organic Search,66,55,30,33,0,0
+20251201,/sample-y/,Organic Social,45,41,30,25,0,0
+20251201,/sample-y/,Referral,24,22,15,14,0,0
+20251201,/sample-y/,Unassigned,10,9,7,8,0,0
+20251202,/sample-x/,Direct,26,20,13,14,0,0
+20251202,/sample-x/,Organic Search,76,62,42,32,0,0
+20251202,/sample-x/,Organic Social,43,41,22,25,0,0
+20251202,/sample-x/,Referral,25,21,15,9,0,0
+20251202,/sample-x/,Unassigned,6,5,4,2,0,0
+20251202,/sample-y/,Direct,31,26,17,12,0,0
+20251202,/sample-y/,Organic Search,85,82,56,44,0,0
+20251202,/sample-y/,Organic Social,47,42,30,25,0,0
+20251202,/sample-y/,Referral,21,18,13,12,0,0
+20251202,/sample-y/,Unassigned,9,9,6,6,0,0
+20251203,/sample-x/,Direct,28,27,10,14,0,0
+20251203,/sample-x/,Organic Search,88,77,47,56,0,0
+20251203,/sample-x/,Organic Social,41,39,22,19,0,0
+20251203,/sample-x/,Referral,42,38,18,26,0,0
+20251203,/sample-x/,Unassigned,6,6,6,3,0,0
+20251203,/sample-y/,Direct,34,29,18,18,0,0
+20251203,/sample-y/,Organic Search,52,49,31,35,0,0
+20251203,/sample-y/,Organic Social,30,24,15,16,0,0
+20251203,/sample-y/,Referral,14,13,6,11,0,0
+20251203,/sample-y/,Unassigned,6,5,4,3,0,0
+20251204,/sample-x/,Direct,25,23,12,15,0,0
+20251204,/sample-x/,Organic Search,79,75,53,40,0,0
+20251204,/sample-x/,Organic Social,44,38,23,21,0,0
+20251204,/sample-x/,Referral,20,18,16,14,0,0
+20251204,/sample-x/,Unassigned,10,6,3,5,0,0
+20251204,/sample-y/,Direct,27,25,14,15,0,0
+20251204,/sample-y/,Organic Search,78,66,41,44,0,0
+20251204,/sample-y/,Organic Social,28,26,14,12,0,0
+20251204,/sample-y/,Referral,29,26,20,13,0,0
+20251204,/sample-y/,Unassigned,10,10,4,8,0,0
+20251205,/sample-x/,Direct,34,27,19,15,0,0
+20251205,/sample-x/,Organic Search,72,63,43,41,0,0
+20251205,/sample-x/,Organic Social,38,34,29,20,0,0
+20251205,/sample-x/,Referral,18,16,8,11,0,0
+20251205,/sample-x/,Unassigned,5,4,4,3,0,0
+20251205,/sample-y/,Direct,15,13,9,7,0,0
+20251205,/sample-y/,Organic Search,82,72,48,43,0,0
+20251205,/sample-y/,Organic Social,43,37,27,23,0,0
+20251205,/sample-y/,Referral,27,26,15,11,0,0
+20251205,/sample-y/,Unassigned,3,3,2,1,0,0
+20251206,/sample-x/,Direct,15,14,8,9,0,0
+20251206,/sample-x/,Organic Search,68,61,41,27,0,0
+20251206,/sample-x/,Organic Social,31,25,16,17,0,0
+20251206,/sample-x/,Referral,12,11,8,8,0,0
+20251206,/sample-x/,Unassigned,6,3,2,4,0,0
+20251206,/sample-y/,Direct,17,16,11,8,0,0
+20251206,/sample-y/,Organic Search,65,58,38,39,0,0
+20251206,/sample-y/,Organic Social,26,21,13,11,0,0
+20251206,/sample-y/,Referral,16,12,9,7,0,0
+20251206,/sample-y/,Unassigned,6,5,2,1,0,0
+20251207,/sample-x/,Direct,14,13,9,6,0,0
+20251207,/sample-x/,Organic Search,53,45,29,30,0,0
+20251207,/sample-x/,Organic Social,18,15,8,9,0,0
+20251207,/sample-x/,Referral,20,17,13,12,0,0
+20251207,/sample-x/,Unassigned,10,8,3,5,0,0
+20251207,/sample-y/,Direct,12,10,5,6,0,0
+20251207,/sample-y/,Organic Search,107,97,65,63,0,0
+20251207,/sample-y/,Organic Social,14,13,6,8,0,0
+20251207,/sample-y/,Referral,17,17,11,9,0,0
+20251207,/sample-y/,Unassigned,6,4,2,3,0,0
+20251208,/sample-x/,Direct,60,56,35,40,0,0
+20251208,/sample-x/,Organic Search,70,60,38,37,0,0
+20251208,/sample-x/,Organic Social,26,23,15,15,0,0
+20251208,/sample-x/,Referral,21,16,11,11,0,0
+20251208,/sample-x/,Unassigned,5,5,4,0,0,0
+20251208,/sample-y/,Direct,36,28,22,16,0,0
+20251208,/sample-y/,Organic Search,86,79,49,41,0,0
+20251208,/sample-y/,Organic Social,44,41,27,24,0,0
+20251208,/sample-y/,Referral,23,20,11,12,0,0
+20251208,/sample-y/,Unassigned,11,11,5,8,0,0
+20251209,/sample-x/,Direct,28,26,17,17,0,0
+20251209,/sample-x/,Organic Search,64,57,39,42,0,0
+20251209,/sample-x/,Organic Social,34,30,22,20,0,0
+20251209,/sample-x/,Referral,15,13,7,8,0,0
+20251209,/sample-x/,Unassigned,12,9,6,9,0,0
+20251209,/sample-y/,Direct,38,38,25,24,0,0
+20251209,/sample-y/,Organic Search,94,80,50,57,0,0
+20251209,/sample-y/,Organic Social,31,30,24,22,0,0
+20251209,/sample-y/,Referral,19,18,7,14,0,0
+20251209,/sample-y/,Unassigned,6,6,2,4,0,0
+20251210,/sample-x/,Direct,19,17,9,11,0,0
+20251210,/sample-x/,Organic Search,51,44,24,26,0,0
+20251210,/sample-x/,Organic Social,31,30,18,19,0,0
+20251210,/sample-x/,Referral,30,28,21,20,0,0
+20251210,/sample-x/,Unassigned,6,6,3,4,0,0
+20251210,/sample-y/,Direct,32,30,20,15,0,0
+20251210,/sample-y/,Organic Search,123,107,62,67,0,0
+20251210,/sample-y/,Organic Social,42,37,22,23,0,0
+20251210,/sample-y/,Referral,18,18,13,7,0,0
+20251210,/sample-y/,Unassigned,5,5,4,5,0,0
+20251211,/sample-x/,Direct,27,25,19,15,0,0
+20251211,/sample-x/,Organic Search,50,44,26,25,0,0
+20251211,/sample-x/,Organic Social,33,32,18,16,0,0
+20251211,/sample-x/,Referral,11,8,5,5,0,0
+20251211,/sample-x/,Unassigned,8,6,1,5,0,0
+20251211,/sample-y/,Direct,45,40,24,22,0,0
+20251211,/sample-y/,Organic Search,63,56,42,34,0,0
+20251211,/sample-y/,Organic Social,47,39,22,22,0,0
+20251211,/sample-y/,Referral,23,21,16,10,0,0
+20251211,/sample-y/,Unassigned,10,7,5,5,0,0
+20251212,/sample-x/,Direct,18,15,10,13,0,0
+20251212,/sample-x/,Organic Search,67,59,39,37,0,0
+20251212,/sample-x/,Organic Social,42,41,29,29,0,0
+20251212,/sample-x/,Referral,22,16,11,10,0,0
+20251212,/sample-x/,Unassigned,9,9,7,2,0,0
+20251212,/sample-y/,Direct,30,28,19,18,0,0
+20251212,/sample-y/,Organic Search,60,54,35,33,0,0
+20251212,/sample-y/,Organic Social,41,40,24,28,0,0
+20251212,/sample-y/,Referral,22,21,11,17,0,0
+20251212,/sample-y/,Unassigned,9,8,6,7,0,0
+20251213,/sample-x/,Direct,12,12,7,4,0,0
+20251213,/sample-x/,Organic Search,64,57,33,39,0,0
+20251213,/sample-x/,Organic Social,34,29,16,23,0,0
+20251213,/sample-x/,Referral,23,20,15,13,0,0
+20251213,/sample-x/,Unassigned,7,6,6,5,0,0
+20251213,/sample-y/,Direct,14,11,8,5,0,0
+20251213,/sample-y/,Organic Search,49,44,30,24,0,0
+20251213,/sample-y/,Organic Social,31,27,22,15,0,0
+20251213,/sample-y/,Referral,12,11,6,8,0,0
+20251213,/sample-y/,Unassigned,4,4,3,2,0,0
+20251214,/sample-x/,Direct,13,12,9,7,0,0
+20251214,/sample-x/,Organic Search,32,30,15,22,0,0
+20251214,/sample-x/,Organic Social,44,38,28,22,0,0
+20251214,/sample-x/,Referral,16,15,12,5,0,0
+20251214,/sample-y/,Direct,25,25,15,15,0,0
+20251214,/sample-y/,Organic Search,56,46,33,27,0,0
+20251214,/sample-y/,Organic Social,25,23,14,16,0,0
+20251214,/sample-y/,Referral,15,15,11,12,0,0
+20251214,/sample-y/,Unassigned,7,7,5,4,0,0
+20251215,/sample-x/,Direct,29,26,14,16,0,0
+20251215,/sample-x/,Organic Search,85,75,55,54,0,0
+20251215,/sample-x/,Organic Social,64,55,37,41,0,0
+20251215,/sample-x/,Referral,19,17,12,11,0,0
+20251215,/sample-x/,Unassigned,4,3,2,4,0,0
+20251215,/sample-y/,Direct,16,12,5,10,0,0
+20251215,/sample-y/,Organic Search,101,83,58,67,0,0
+20251215,/sample-y/,Organic Social,37,33,21,20,0,0
+20251215,/sample-y/,Referral,25,20,11,10,0,0
+20251215,/sample-y/,Unassigned,8,7,5,3,0,0
+20251216,/sample-x/,Direct,27,24,15,18,0,0
+20251216,/sample-x/,Organic Search,54,49,24,27,0,0
+20251216,/sample-x/,Organic Social,22,20,11,14,0,0
+20251216,/sample-x/,Referral,13,13,9,7,0,0
+20251216,/sample-x/,Unassigned,12,12,8,10,0,0
+20251216,/sample-y/,Direct,22,22,14,13,0,0
+20251216,/sample-y/,Organic Search,61,57,36,35,0,0
+20251216,/sample-y/,Organic Social,33,29,16,18,0,0
+20251216,/sample-y/,Referral,11,11,6,6,0,0
+20251216,/sample-y/,Unassigned,9,7,4,6,0,0
+20251217,/sample-x/,Direct,27,22,15,12,0,0
+20251217,/sample-x/,Organic Search,82,68,38,52,0,0
+20251217,/sample-x/,Organic Social,58,48,27,29,0,0
+20251217,/sample-x/,Referral,24,21,14,12,0,0
+20251217,/sample-x/,Unassigned,4,4,4,4,0,0
+20251217,/sample-y/,Direct,43,38,18,28,0,0
+20251217,/sample-y/,Organic Search,127,110,78,75,0,0
+20251217,/sample-y/,Organic Social,34,28,22,18,0,0
+20251217,/sample-y/,Referral,18,15,13,5,0,0
+20251217,/sample-y/,Unassigned,11,7,5,7,0,0
+20251218,/sample-x/,Direct,55,52,32,34,0,0
+20251218,/sample-x/,Organic Search,75,59,33,30,0,0
+20251218,/sample-x/,Organic Social,38,34,21,20,0,0
+20251218,/sample-x/,Referral,21,20,14,15,0,0
+20251218,/sample-x/,Unassigned,6,6,5,2,0,0
+20251218,/sample-y/,Direct,14,11,8,10,0,0
+20251218,/sample-y/,Organic Search,59,51,40,38,0,0
+20251218,/sample-y/,Organic Social,45,42,25,28,0,0
+20251218,/sample-y/,Referral,25,21,14,11,0,0
+20251218,/sample-y/,Unassigned,9,6,5,5,0,0
+20251219,/sample-x/,Direct,19,17,7,10,0,0
+20251219,/sample-x/,Organic Search,75,67,46,44,0,0
+20251219,/sample-x/,Organic Social,38,35,22,16,0,0
+20251219,/sample-x/,Referral,30,28,21,17,0,0
+20251219,/sample-x/,Unassigned,9,8,4,4,0,0
+20251219,/sample-y/,Direct,24,20,10,9,0,0
+20251219,/sample-y/,Organic Search,85,72,45,47,0,0
+20251219,/sample-y/,Organic Social,37,34,23,24,0,0
+20251219,/sample-y/,Referral,17,14,9,9,0,0
+20251219,/sample-y/,Unassigned,10,8,4,6,0,0
+20251220,/sample-x/,Direct,23,21,15,14,0,0
+20251220,/sample-x/,Organic Search,70,61,36,43,0,0
+20251220,/sample-x/,Organic Social,20,18,7,9,0,0
+20251220,/sample-x/,Referral,26,21,14,16,0,0
+20251220,/sample-x/,Unassigned,3,3,2,1,0,0
+20251220,/sample-y/,Direct,13,12,7,6,0,0
+20251220,/sample-y/,Organic Search,61,53,37,33,0,0
+20251220,/sample-y/,Organic Social,28,21,13,18,0,0
+20251220,/sample-y/,Referral,10,7,3,6,0,0
+20251220,/sample-y/,Unassigned,8,7,3,4,0,0
+20251221,/sample-x/,Direct,15,12,5,7,0,0
+20251221,/sample-x/,Organic Search,67,60,34,38,0,0
+20251221,/sample-x/,Organic Social,25,24,21,13,0,0
+20251221,/sample-x/,Referral,8,7,3,3,0,0
+20251221,/sample-x/,Unassigned,10,10,5,4,0,0
+20251221,/sample-y/,Direct,26,24,18,13,0,0
+20251221,/sample-y/,Organic Search,77,68,42,47,0,0
+20251221,/sample-y/,Organic Social,17,16,12,8,0,0
+20251221,/sample-y/,Referral,21,19,12,9,0,0
+20251221,/sample-y/,Unassigned,8,7,6,5,0,0
+20251222,/sample-x/,Direct,32,26,18,21,0,0
+20251222,/sample-x/,Organic Search,82,72,42,42,0,0
+20251222,/sample-x/,Organic Social,39,32,19,14,0,0
+20251222,/sample-x/,Referral,13,11,7,6,0,0
+20251222,/sample-x/,Unassigned,5,4,3,2,0,0
+20251222,/sample-y/,Direct,34,29,11,13,0,0
+20251222,/sample-y/,Organic Search,75,64,49,42,0,0
+20251222,/sample-y/,Organic Social,38,36,24,17,0,0
+20251222,/sample-y/,Referral,24,21,12,14,0,0
+20251222,/sample-y/,Unassigned,5,5,5,0,0,0
+20251223,/sample-x/,Direct,32,30,24,20,0,0
+20251223,/sample-x/,Organic Search,86,72,40,53,0,0
+20251223,/sample-x/,Organic Social,27,23,10,16,0,0
+20251223,/sample-x/,Referral,22,19,9,15,0,0
+20251223,/sample-x/,Unassigned,4,2,2,1,0,0
+20251223,/sample-y/,Direct,35,32,22,21,0,0
+20251223,/sample-y/,Organic Search,73,69,46,47,0,0
+20251223,/sample-y/,Organic Social,47,44,29,27,0,0
+20251223,/sample-y/,Referral,19,16,6,11,0,0
+20251223,/sample-y/,Unassigned,6,5,4,3,0,0
+20251224,/sample-x/,Direct,31,29,20,19,0,0
+20251224,/sample-x/,Organic Search,53,50,31,24,0,0
+20251224,/sample-x/,Organic Social,25,22,12,9,0,0
+20251224,/sample-x/,Referral,33,29,21,23,0,0
+20251224,/sample-x/,Unassigned,11,11,5,5,0,0
+20251224,/sample-y/,Direct,27,24,12,16,0,0
+20251224,/sample-y/,Organic Search,95,82,52,60,0,0
+20251224,/sample-y/,Organic Social,36,34,24,17,0,0
+20251224,/sample-y/,Referral,11,10,6,6,0,0
+20251224,/sample-y/,Unassigned,5,3,1,2,0,0
+20251225,/sample-x/,Direct,18,18,13,9,0,0
+20251225,/sample-x/,Organic Search,76,59,42,41,0,0
+20251225,/sample-x/,Organic Social,49,46,33,33,0,0
+20251225,/sample-x/,Referral,31,27,17,17,0,0
+20251225,/sample-x/,Unassigned,7,5,3,4,0,0
+20251225,/sample-y/,Direct,19,18,15,11,0,0
+20251225,/sample-y/,Organic Search,72,61,43,39,0,0
+20251225,/sample-y/,Organic Social,48,43,31,28,0,0
+20251225,/sample-y/,Referral,15,13,10,4,0,0
+20251225,/sample-y/,Unassigned,6,5,3,2,0,0
+20251226,/sample-x/,Direct,20,16,11,16,0,0
+20251226,/sample-x/,Organic Search,116,106,69,66,0,0
+20251226,/sample-x/,Organic Social,33,31,20,17,0,0
+20251226,/sample-x/,Referral,24,21,13,7,0,0
+20251226,/sample-x/,Unassigned,7,7,3,2,0,0
+20251226,/sample-y/,Direct,19,18,14,15,0,0
+20251226,/sample-y/,Organic Search,104,91,63,61,0,0
+20251226,/sample-y/,Organic Social,36,29,19,20,0,0
+20251226,/sample-y/,Referral,26,21,17,14,0,0
+20251226,/sample-y/,Unassigned,5,3,1,3,0,0
+20251227,/sample-x/,Direct,12,10,9,6,0,0
+20251227,/sample-x/,Organic Search,42,37,23,27,0,0
+20251227,/sample-x/,Organic Social,25,24,15,11,0,0
+20251227,/sample-x/,Referral,18,15,7,10,0,0
+20251227,/sample-x/,Unassigned,4,3,2,2,0,0
+20251227,/sample-y/,Direct,16,12,8,10,0,0
+20251227,/sample-y/,Organic Search,101,89,59,54,0,0
+20251227,/sample-y/,Organic Social,28,25,17,16,0,0
+20251227,/sample-y/,Referral,19,16,11,13,0,0
+20251227,/sample-y/,Unassigned,9,9,6,4,0,0
+20251228,/sample-x/,Direct,21,17,12,13,0,0
+20251228,/sample-x/,Organic Search,64,55,34,29,0,0
+20251228,/sample-x/,Organic Social,26,24,14,11,0,0
+20251228,/sample-x/,Referral,19,15,10,7,0,0
+20251228,/sample-x/,Unassigned,5,5,3,2,0,0
+20251228,/sample-y/,Direct,16,11,6,8,0,0
+20251228,/sample-y/,Organic Search,83,74,54,40,0,0
+20251228,/sample-y/,Organic Social,40,36,20,19,0,0
+20251228,/sample-y/,Referral,15,14,11,8,0,0
+20251228,/sample-y/,Unassigned,4,4,1,3,0,0
+20251229,/sample-x/,Direct,19,17,12,10,0,0
+20251229,/sample-x/,Organic Search,106,96,55,60,0,0
+20251229,/sample-x/,Organic Social,36,31,22,22,0,0
+20251229,/sample-x/,Referral,16,16,12,6,0,0
+20251229,/sample-x/,Unassigned,12,12,6,5,0,0
+20251229,/sample-y/,Direct,29,26,18,19,0,0
+20251229,/sample-y/,Organic Search,58,48,32,33,0,0
+20251229,/sample-y/,Organic Social,34,32,22,17,0,0
+20251229,/sample-y/,Referral,24,24,12,13,0,0
+20251229,/sample-y/,Unassigned,11,9,5,3,0,0
+20251230,/sample-x/,Direct,35,30,23,15,0,0
+20251230,/sample-x/,Organic Search,98,79,56,62,0,0
+20251230,/sample-x/,Organic Social,37,31,25,24,0,0
+20251230,/sample-x/,Referral,22,17,13,14,0,0
+20251230,/sample-x/,Unassigned,5,4,1,2,0,0
+20251230,/sample-y/,Direct,42,37,26,22,0,0
+20251230,/sample-y/,Organic Search,71,60,40,43,0,0
+20251230,/sample-y/,Organic Social,26,23,17,14,0,0
+20251230,/sample-y/,Referral,21,18,11,11,0,0
+20251230,/sample-y/,Unassigned,5,4,3,4,0,0
+20251231,/sample-x/,Direct,15,13,9,6,0,0
+20251231,/sample-x/,Organic Search,79,65,40,54,0,0
+20251231,/sample-x/,Organic Social,35,30,22,19,0,0
+20251231,/sample-x/,Referral,23,21,11,17,0,0
+20251231,/sample-x/,Unassigned,7,7,5,2,0,0
+20251231,/sample-y/,Direct,27,22,12,17,0,0
+20251231,/sample-y/,Organic Search,87,72,41,41,0,0
+20251231,/sample-y/,Organic Social,19,18,10,11,0,0
+20251231,/sample-y/,Referral,22,17,15,9,0,0
+20251231,/sample-y/,Unassigned,7,6,2,5,0,0
+20260101,/sample-x/,Direct,23,22,12,15,0,0
+20260101,/sample-x/,Organic Search,71,60,35,41,0,0
+20260101,/sample-x/,Organic Social,46,36,26,28,0,0
+20260101,/sample-x/,Referral,29,27,14,18,0,0
+20260101,/sample-x/,Unassigned,17,12,8,11,0,0
+20260101,/sample-y/,Direct,15,13,10,8,0,0
+20260101,/sample-y/,Organic Search,64,55,38,33,0,0
+20260101,/sample-y/,Organic Social,27,24,16,17,0,0
+20260101,/sample-y/,Referral,20,17,9,13,0,0
+20260101,/sample-y/,Unassigned,4,4,4,1,0,0
+20260102,/sample-x/,Direct,22,21,15,8,0,0
+20260102,/sample-x/,Organic Search,58,48,33,32,0,0
+20260102,/sample-x/,Organic Social,44,39,20,19,0,0
+20260102,/sample-x/,Referral,15,13,10,8,0,0
+20260102,/sample-x/,Unassigned,11,11,7,7,0,0
+20260102,/sample-y/,Direct,21,17,10,8,0,0
+20260102,/sample-y/,Organic Search,96,85,56,57,0,0
+20260102,/sample-y/,Organic Social,53,47,24,25,0,0
+20260102,/sample-y/,Referral,17,16,10,10,0,0
+20260102,/sample-y/,Unassigned,4,3,3,4,0,0
+20260103,/sample-x/,Direct,9,9,5,3,0,0
+20260103,/sample-x/,Organic Search,65,54,33,36,0,0
+20260103,/sample-x/,Organic Social,26,24,18,15,0,0
+20260103,/sample-x/,Referral,15,14,10,8,0,0
+20260103,/sample-x/,Unassigned,10,9,3,3,0,0
+20260103,/sample-y/,Direct,28,23,18,14,0,0
+20260103,/sample-y/,Organic Search,32,25,16,17,0,0
+20260103,/sample-y/,Organic Social,14,14,10,6,0,0
+20260103,/sample-y/,Referral,19,16,6,10,0,0
+20260103,/sample-y/,Unassigned,6,5,2,4,0,0
+20260104,/sample-x/,Direct,22,20,15,9,0,0
+20260104,/sample-x/,Organic Search,83,68,44,46,0,0
+20260104,/sample-x/,Organic Social,17,17,8,7,0,0
+20260104,/sample-x/,Referral,22,19,13,13,0,0
+20260104,/sample-x/,Unassigned,4,3,3,1,0,0
+20260104,/sample-y/,Direct,26,24,13,10,0,0
+20260104,/sample-y/,Organic Search,71,58,36,33,0,0
+20260104,/sample-y/,Organic Social,30,29,22,17,0,0
+20260104,/sample-y/,Referral,8,8,6,5,0,0
+20260104,/sample-y/,Unassigned,3,3,1,2,0,0
+20260105,/sample-x/,Direct,25,21,14,14,0,0
+20260105,/sample-x/,Organic Search,63,55,29,37,0,0
+20260105,/sample-x/,Organic Social,23,16,8,11,0,0
+20260105,/sample-x/,Referral,30,27,19,17,0,0
+20260105,/sample-x/,Unassigned,9,7,4,4,0,0
+20260105,/sample-y/,Direct,15,13,10,11,0,0
+20260105,/sample-y/,Organic Search,88,76,52,48,0,0
+20260105,/sample-y/,Organic Social,34,30,21,16,0,0
+20260105,/sample-y/,Referral,19,17,8,10,0,0
+20260105,/sample-y/,Unassigned,8,8,7,4,0,0
+20260106,/sample-x/,Direct,21,19,11,13,0,0
+20260106,/sample-x/,Organic Search,42,42,28,27,0,0
+20260106,/sample-x/,Organic Social,48,41,32,28,0,0
+20260106,/sample-x/,Referral,20,18,11,13,0,0
+20260106,/sample-x/,Unassigned,8,8,7,4,0,0
+20260106,/sample-y/,Direct,31,30,17,15,0,0
+20260106,/sample-y/,Organic Search,73,57,37,38,0,0
+20260106,/sample-y/,Organic Social,48,43,30,26,0,0
+20260106,/sample-y/,Referral,18,16,9,7,0,0
+20260106,/sample-y/,Unassigned,6,5,4,3,0,0
+20260107,/sample-x/,Direct,31,26,18,19,0,0
+20260107,/sample-x/,Organic Search,83,71,46,39,0,0
+20260107,/sample-x/,Organic Social,38,37,26,17,0,0
+20260107,/sample-x/,Referral,21,18,13,10,0,0
+20260107,/sample-x/,Unassigned,7,6,2,5,0,0
+20260107,/sample-y/,Direct,22,21,15,15,0,0
+20260107,/sample-y/,Organic Search,89,80,52,51,0,0
+20260107,/sample-y/,Organic Social,31,26,16,11,0,0
+20260107,/sample-y/,Referral,11,10,8,6,0,0
+20260107,/sample-y/,Unassigned,1,1,1,1,0,0
+20260108,/sample-x/,Direct,18,15,10,10,0,0
+20260108,/sample-x/,Organic Search,73,65,43,48,0,0
+20260108,/sample-x/,Organic Social,51,47,31,33,0,0
+20260108,/sample-x/,Referral,17,14,9,9,0,0
+20260108,/sample-x/,Unassigned,5,5,5,0,0,0
+20260108,/sample-y/,Direct,15,12,6,11,0,0
+20260108,/sample-y/,Organic Search,69,61,43,39,0,0
+20260108,/sample-y/,Organic Social,39,38,27,20,0,0
+20260108,/sample-y/,Referral,20,17,8,8,0,0
+20260108,/sample-y/,Unassigned,5,5,3,4,0,0
+20260109,/sample-x/,Direct,26,23,18,14,0,0
+20260109,/sample-x/,Organic Search,82,80,55,47,0,0
+20260109,/sample-x/,Organic Social,49,39,19,21,0,0
+20260109,/sample-x/,Referral,29,24,16,17,0,0
+20260109,/sample-x/,Unassigned,7,7,4,2,0,0
+20260109,/sample-y/,Direct,22,21,15,12,0,0
+20260109,/sample-y/,Organic Search,62,51,31,31,0,0
+20260109,/sample-y/,Organic Social,50,44,26,25,0,0
+20260109,/sample-y/,Referral,17,14,7,7,0,0
+20260109,/sample-y/,Unassigned,7,7,5,2,0,0
+20260110,/sample-x/,Direct,192,167,101,97,51,6
+20260110,/sample-x/,Organic Search,575,500,304,310,98,18
+20260110,/sample-x/,Organic Social,290,262,163,175,47,4
+20260110,/sample-x/,Paid Search,360,327,217,211,93,17
+20260110,/sample-x/,Paid Social,662,599,380,355,97,20
+20260110,/sample-x/,Referral,217,192,123,105,51,10
+20260110,/sample-x/,Unassigned,72,64,43,40,15,2
+20260110,/sample-y/,Direct,28,27,19,19,0,0
+20260110,/sample-y/,Organic Search,42,39,29,21,0,0
+20260110,/sample-y/,Organic Social,20,19,12,12,0,0
+20260110,/sample-y/,Referral,15,14,9,6,0,0
+20260110,/sample-y/,Unassigned,9,9,6,7,0,0
+20260111,/sample-x/,Direct,133,117,74,73,37,5
+20260111,/sample-x/,Organic Search,341,308,207,194,77,12
+20260111,/sample-x/,Organic Social,200,171,111,110,29,7
+20260111,/sample-x/,Paid Search,267,237,161,145,57,16
+20260111,/sample-x/,Paid Social,540,461,298,299,80,18
+20260111,/sample-x/,Referral,104,87,60,58,26,6
+20260111,/sample-x/,Unassigned,37,35,23,22,6,0
+20260111,/sample-y/,Direct,22,20,15,12,0,0
+20260111,/sample-y/,Organic Search,59,53,37,25,0,0
+20260111,/sample-y/,Organic Social,30,28,20,18,0,0
+20260111,/sample-y/,Referral,22,19,9,9,0,0
+20260111,/sample-y/,Unassigned,7,5,4,3,0,0
+20260112,/sample-x/,Direct,101,88,56,57,24,6
+20260112,/sample-x/,Organic Search,425,361,230,232,84,18
+20260112,/sample-x/,Organic Social,142,123,86,68,16,2
+20260112,/sample-x/,Paid Search,261,238,149,147,67,6
+20260112,/sample-x/,Paid Social,603,527,361,342,91,13
+20260112,/sample-x/,Referral,94,84,50,47,25,4
+20260112,/sample-x/,Unassigned,37,35,24,17,8,2
+20260112,/sample-y/,Direct,25,21,14,13,0,0
+20260112,/sample-y/,Organic Search,80,72,45,45,0,0
+20260112,/sample-y/,Organic Social,45,38,24,24,0,0
+20260112,/sample-y/,Referral,15,14,12,11,0,0
+20260112,/sample-y/,Unassigned,12,11,5,8,0,0
+20260113,/sample-x/,Direct,114,101,69,62,35,10
+20260113,/sample-x/,Organic Search,288,261,164,164,50,8
+20260113,/sample-x/,Organic Social,296,254,168,164,38,7
+20260113,/sample-x/,Paid Search,252,220,141,140,50,9
+20260113,/sample-x/,Paid Social,566,494,322,305,72,13
+20260113,/sample-x/,Referral,107,90,53,60,29,6
+20260113,/sample-x/,Unassigned,54,46,31,31,6,0
+20260113,/sample-y/,Direct,24,21,12,15,0,0
+20260113,/sample-y/,Organic Search,49,45,28,32,0,0
+20260113,/sample-y/,Organic Social,37,31,25,20,0,0
+20260113,/sample-y/,Referral,20,19,14,10,0,0
+20260113,/sample-y/,Unassigned,7,7,5,3,0,0
+20260114,/sample-x/,Direct,120,108,66,67,37,4
+20260114,/sample-x/,Organic Search,317,282,189,179,66,10
+20260114,/sample-x/,Organic Social,185,163,108,108,19,6
+20260114,/sample-x/,Paid Search,198,174,110,111,45,7
+20260114,/sample-x/,Paid Social,433,362,237,214,62,12
+20260114,/sample-x/,Referral,88,77,56,56,27,5
+20260114,/sample-x/,Unassigned,27,24,20,12,8,0
+20260114,/sample-y/,Direct,15,15,11,9,0,0
+20260114,/sample-y/,Organic Search,78,68,53,49,0,0
+20260114,/sample-y/,Organic Social,35,33,22,18,0,0
+20260114,/sample-y/,Referral,27,23,17,16,0,0
+20260114,/sample-y/,Unassigned,8,7,3,5,0,0
+20260115,/sample-x/,Direct,111,96,65,66,24,6
+20260115,/sample-x/,Organic Search,356,316,207,200,69,12
+20260115,/sample-x/,Organic Social,134,127,77,75,14,3
+20260115,/sample-x/,Paid Search,279,258,153,137,65,11
+20260115,/sample-x/,Paid Social,386,347,209,218,47,6
+20260115,/sample-x/,Referral,120,110,63,65,29,4
+20260115,/sample-x/,Unassigned,32,30,20,17,5,1
+20260115,/sample-y/,Direct,19,17,11,13,0,0
+20260115,/sample-y/,Organic Search,55,47,35,35,0,0
+20260115,/sample-y/,Organic Social,41,36,22,21,0,0
+20260115,/sample-y/,Referral,22,21,16,12,0,0
+20260115,/sample-y/,Unassigned,13,12,10,9,0,0
+20260116,/sample-x/,Direct,91,76,46,55,25,5
+20260116,/sample-x/,Organic Search,329,295,190,189,60,12
+20260116,/sample-x/,Organic Social,109,95,57,65,13,4
+20260116,/sample-x/,Paid Search,175,152,104,101,44,5
+20260116,/sample-x/,Paid Social,424,362,222,241,59,10
+20260116,/sample-x/,Referral,86,73,47,42,20,2
+20260116,/sample-x/,Unassigned,40,37,26,20,5,0
+20260116,/sample-y/,Direct,21,21,13,10,0,0
+20260116,/sample-y/,Organic Search,106,91,58,51,0,0
+20260116,/sample-y/,Organic Social,52,44,24,21,0,0
+20260116,/sample-y/,Referral,21,17,13,11,0,0
+20260116,/sample-y/,Unassigned,5,4,2,2,0,0
+20260117,/sample-x/,Direct,58,51,34,37,21,2
+20260117,/sample-x/,Organic Search,255,231,155,150,55,11
+20260117,/sample-x/,Organic Social,94,83,57,50,7,2
+20260117,/sample-x/,Paid Search,167,152,94,91,38,10
+20260117,/sample-x/,Paid Social,305,273,184,170,43,8
+20260117,/sample-x/,Referral,68,60,42,36,20,5
+20260117,/sample-x/,Unassigned,12,11,9,8,1,0
+20260117,/sample-y/,Direct,22,20,12,12,0,0
+20260117,/sample-y/,Organic Search,66,59,38,30,0,0
+20260117,/sample-y/,Organic Social,14,11,6,7,0,0
+20260117,/sample-y/,Referral,12,10,5,6,0,0
+20260117,/sample-y/,Unassigned,11,10,9,6,0,0
+20260118,/sample-x/,Direct,58,51,32,31,8,0
+20260118,/sample-x/,Organic Search,233,204,126,124,46,9
+20260118,/sample-x/,Organic Social,76,74,50,42,11,5
+20260118,/sample-x/,Paid Search,135,118,76,70,35,9
+20260118,/sample-x/,Paid Social,345,305,196,202,41,7
+20260118,/sample-x/,Referral,47,43,29,24,13,4
+20260118,/sample-x/,Unassigned,19,17,13,15,1,0
+20260118,/sample-y/,Direct,19,16,12,10,0,0
+20260118,/sample-y/,Organic Search,74,61,36,45,0,0
+20260118,/sample-y/,Organic Social,37,30,19,14,0,0
+20260118,/sample-y/,Referral,21,21,14,14,0,0
+20260118,/sample-y/,Unassigned,4,2,1,3,0,0
+20260119,/sample-x/,Direct,71,66,43,36,14,3
+20260119,/sample-x/,Organic Search,254,221,149,129,46,10
+20260119,/sample-x/,Organic Social,84,72,45,51,7,0
+20260119,/sample-x/,Paid Search,203,180,125,110,56,10
+20260119,/sample-x/,Paid Social,444,392,257,238,46,8
+20260119,/sample-x/,Referral,95,87,49,53,23,4
+20260119,/sample-x/,Unassigned,29,25,15,10,1,0
+20260119,/sample-y/,Direct,22,20,12,10,0,0
+20260119,/sample-y/,Organic Search,74,59,36,38,0,0
+20260119,/sample-y/,Organic Social,37,29,20,18,0,0
+20260119,/sample-y/,Referral,12,11,6,9,0,0
+20260119,/sample-y/,Unassigned,9,7,6,3,0,0
+20260120,/sample-x/,Direct,72,62,42,39,15,1
+20260120,/sample-x/,Organic Search,160,144,92,93,32,6
+20260120,/sample-x/,Organic Social,157,142,93,83,18,3
+20260120,/sample-x/,Paid Search,208,182,114,109,53,7
+20260120,/sample-x/,Paid Social,327,286,182,163,40,10
+20260120,/sample-x/,Referral,73,63,41,38,22,2
+20260120,/sample-x/,Unassigned,25,20,9,10,2,0
+20260120,/sample-y/,Direct,23,22,10,14,0,0
+20260120,/sample-y/,Organic Search,96,86,56,59,0,0
+20260120,/sample-y/,Organic Social,39,33,21,20,0,0
+20260120,/sample-y/,Referral,21,19,13,12,0,0
+20260120,/sample-y/,Unassigned,8,8,5,2,0,0
+20260121,/sample-x/,Direct,45,41,25,28,17,1
+20260121,/sample-x/,Organic Search,220,199,118,127,44,8
+20260121,/sample-x/,Organic Social,104,91,65,65,14,5
+20260121,/sample-x/,Paid Search,146,135,89,87,39,10
+20260121,/sample-x/,Paid Social,341,299,186,167,48,12
+20260121,/sample-x/,Referral,87,73,42,45,29,9
+20260121,/sample-x/,Unassigned,15,14,9,7,1,1
+20260121,/sample-y/,Direct,26,22,15,16,0,0
+20260121,/sample-y/,Organic Search,91,79,49,49,0,0
+20260121,/sample-y/,Organic Social,42,39,23,23,0,0
+20260121,/sample-y/,Referral,32,31,19,17,0,0
+20260121,/sample-y/,Unassigned,8,8,6,7,0,0
+20260122,/sample-x/,Direct,75,63,35,38,20,5
+20260122,/sample-x/,Organic Search,385,336,227,202,78,12
+20260122,/sample-x/,Organic Social,129,116,74,74,11,2
+20260122,/sample-x/,Paid Search,164,155,113,86,27,6
+20260122,/sample-x/,Paid Social,349,307,197,217,45,5
+20260122,/sample-x/,Referral,87,74,39,51,24,2
+20260122,/sample-x/,Unassigned,37,32,21,24,6,0
+20260122,/sample-y/,Direct,11,10,7,6,0,0
+20260122,/sample-y/,Organic Search,108,94,60,56,0,0
+20260122,/sample-y/,Organic Social,49,41,24,25,0,0
+20260122,/sample-y/,Referral,21,20,15,13,0,0
+20260122,/sample-y/,Unassigned,7,7,4,2,0,0
+20260123,/sample-x/,Direct,76,61,33,49,25,5
+20260123,/sample-x/,Organic Search,213,184,121,115,50,9
+20260123,/sample-x/,Organic Social,58,48,32,34,6,2
+20260123,/sample-x/,Paid Search,163,141,92,84,32,8
+20260123,/sample-x/,Paid Social,387,348,228,213,52,9
+20260123,/sample-x/,Referral,56,46,37,30,16,2
+20260123,/sample-x/,Unassigned,31,29,17,15,4,0
+20260123,/sample-y/,Direct,38,33,24,18,0,0
+20260123,/sample-y/,Organic Search,63,55,38,36,0,0
+20260123,/sample-y/,Organic Social,44,43,34,20,0,0
+20260123,/sample-y/,Referral,23,21,16,13,0,0
+20260123,/sample-y/,Unassigned,11,10,7,7,0,0
+20260124,/sample-x/,Direct,48,45,33,27,15,5
+20260124,/sample-x/,Organic Search,180,162,105,96,41,7
+20260124,/sample-x/,Organic Social,157,141,98,94,19,2
+20260124,/sample-x/,Paid Search,146,133,90,84,44,11
+20260124,/sample-x/,Paid Social,225,205,148,138,22,6
+20260124,/sample-x/,Referral,32,29,18,19,11,3
+20260124,/sample-x/,Unassigned,19,18,8,15,0,0
+20260124,/sample-y/,Direct,18,18,10,8,0,0
+20260124,/sample-y/,Organic Search,69,65,42,33,0,0
+20260124,/sample-y/,Organic Social,21,16,9,13,0,0
+20260124,/sample-y/,Referral,18,15,9,8,0,0
+20260124,/sample-y/,Unassigned,8,8,4,3,0,0
+20260125,/sample-x/,Direct,91,80,47,50,20,4
+20260125,/sample-x/,Organic Search,161,145,96,89,31,6
+20260125,/sample-x/,Organic Social,108,97,58,52,13,1
+20260125,/sample-x/,Paid Search,102,91,63,59,32,4
+20260125,/sample-x/,Paid Social,254,225,142,143,29,4
+20260125,/sample-x/,Referral,47,41,24,29,11,2
+20260125,/sample-x/,Unassigned,12,11,4,10,1,0
+20260125,/sample-y/,Direct,16,15,5,6,0,0
+20260125,/sample-y/,Organic Search,49,45,29,31,0,0
+20260125,/sample-y/,Organic Social,26,24,16,20,0,0
+20260125,/sample-y/,Referral,14,12,8,6,0,0
+20260125,/sample-y/,Unassigned,7,7,5,4,0,0
+20260126,/sample-x/,Direct,57,50,27,26,15,2
+20260126,/sample-x/,Organic Search,253,214,138,136,49,2
+20260126,/sample-x/,Organic Social,119,111,74,61,19,6
+20260126,/sample-x/,Paid Search,157,133,91,81,29,6
+20260126,/sample-x/,Paid Social,322,283,179,171,37,3
+20260126,/sample-x/,Referral,74,65,40,40,30,4
+20260126,/sample-x/,Unassigned,20,19,11,12,0,0
+20260126,/sample-y/,Direct,16,15,10,11,0,0
+20260126,/sample-y/,Organic Search,71,68,44,40,0,0
+20260126,/sample-y/,Organic Social,44,39,23,28,0,0
+20260126,/sample-y/,Referral,27,24,17,17,0,0
+20260126,/sample-y/,Unassigned,7,7,2,4,0,0
+20260127,/sample-x/,Direct,69,58,37,40,18,3
+20260127,/sample-x/,Organic Search,203,178,113,124,48,9
+20260127,/sample-x/,Organic Social,95,81,52,53,14,2
+20260127,/sample-x/,Paid Search,172,148,95,98,37,7
+20260127,/sample-x/,Paid Social,248,216,147,136,37,7
+20260127,/sample-x/,Referral,71,61,38,34,15,2
+20260127,/sample-x/,Unassigned,22,16,12,9,1,0
+20260127,/sample-y/,Direct,19,17,8,12,0,0
+20260127,/sample-y/,Organic Search,63,52,26,33,0,0
+20260127,/sample-y/,Organic Social,49,44,23,29,0,0
+20260127,/sample-y/,Referral,31,26,21,14,0,0
+20260127,/sample-y/,Unassigned,7,7,4,5,0,0
+20260128,/sample-x/,Direct,77,65,49,43,21,3
+20260128,/sample-x/,Organic Search,162,145,99,97,32,5
+20260128,/sample-x/,Organic Social,147,132,82,83,13,3
+20260128,/sample-x/,Paid Search,197,176,118,109,40,5
+20260128,/sample-x/,Paid Social,330,297,193,181,35,6
+20260128,/sample-x/,Referral,50,46,24,30,8,1
+20260128,/sample-x/,Unassigned,37,33,21,26,4,2
+20260128,/sample-y/,Direct,22,19,14,9,0,0
+20260128,/sample-y/,Organic Search,83,69,47,47,0,0
+20260128,/sample-y/,Organic Social,35,30,18,20,0,0
+20260128,/sample-y/,Referral,21,18,11,13,0,0
+20260128,/sample-y/,Unassigned,5,4,4,3,0,0
+20260129,/sample-x/,Direct,83,74,54,40,26,6
+20260129,/sample-x/,Organic Search,220,200,124,124,49,9
+20260129,/sample-x/,Organic Social,99,91,59,60,15,4
+20260129,/sample-x/,Paid Search,196,167,111,116,52,8
+20260129,/sample-x/,Paid Social,321,280,179,192,45,7
+20260129,/sample-x/,Referral,66,62,43,35,20,2
+20260129,/sample-x/,Unassigned,25,22,10,7,4,0
+20260129,/sample-y/,Direct,25,22,16,13,0,0
+20260129,/sample-y/,Organic Search,83,77,53,43,0,0
+20260129,/sample-y/,Organic Social,51,47,30,22,0,0
+20260129,/sample-y/,Referral,18,16,7,12,0,0
+20260129,/sample-y/,Unassigned,5,4,0,0,0,0
+20260130,/sample-x/,Direct,95,90,53,49,21,7
+20260130,/sample-x/,Organic Search,219,192,125,108,39,3
+20260130,/sample-x/,Organic Social,83,73,49,44,10,1
+20260130,/sample-x/,Paid Search,183,159,111,94,46,9
+20260130,/sample-x/,Paid Social,321,289,198,169,44,9
+20260130,/sample-x/,Referral,50,43,33,27,10,1
+20260130,/sample-x/,Unassigned,29,24,16,16,2,0
+20260130,/sample-y/,Direct,25,22,17,17,0,0
+20260130,/sample-y/,Organic Search,75,68,42,35,0,0
+20260130,/sample-y/,Organic Social,42,34,22,24,0,0
+20260130,/sample-y/,Referral,12,10,7,6,0,0
+20260130,/sample-y/,Unassigned,9,7,5,5,0,0
+20260131,/sample-x/,Direct,44,38,24,21,17,1
+20260131,/sample-x/,Organic Search,144,117,67,68,36,7
+20260131,/sample-x/,Organic Social,59,54,42,34,8,4
+20260131,/sample-x/,Paid Search,174,152,104,93,41,15
+20260131,/sample-x/,Paid Social,239,217,138,137,29,10
+20260131,/sample-x/,Referral,64,56,29,33,15,4
+20260131,/sample-x/,Unassigned,17,16,9,12,4,0
+20260131,/sample-y/,Direct,29,25,14,14,0,0
+20260131,/sample-y/,Organic Search,46,42,26,24,0,0
+20260131,/sample-y/,Organic Social,36,31,20,18,0,0
+20260131,/sample-y/,Referral,16,13,10,11,0,0
+20260131,/sample-y/,Unassigned,7,7,6,3,0,0
+20260201,/sample-x/,Direct,73,62,43,39,20,3
+20260201,/sample-x/,Organic Search,101,95,55,65,16,3
+20260201,/sample-x/,Organic Social,47,38,28,27,3,0
+20260201,/sample-x/,Paid Search,116,102,69,69,23,2
+20260201,/sample-x/,Paid Social,254,224,139,142,34,6
+20260201,/sample-x/,Referral,52,46,29,35,14,3
+20260201,/sample-x/,Unassigned,20,19,11,14,7,1
+20260201,/sample-y/,Direct,143,127,84,73,39,5
+20260201,/sample-y/,Organic Search,623,536,347,323,130,20
+20260201,/sample-y/,Organic Social,271,237,165,148,25,6
+20260201,/sample-y/,Paid Search,205,178,119,124,48,6
+20260201,/sample-y/,Paid Social,427,374,243,244,59,6
+20260201,/sample-y/,Referral,133,115,81,76,34,9
+20260201,/sample-y/,Unassigned,25,25,15,14,7,1
+20260202,/sample-x/,Direct,53,44,26,33,14,2
+20260202,/sample-x/,Organic Search,232,206,141,130,44,6
+20260202,/sample-x/,Organic Social,94,81,49,47,11,1
+20260202,/sample-x/,Paid Search,156,133,86,91,37,6
+20260202,/sample-x/,Paid Social,343,301,186,187,47,13
+20260202,/sample-x/,Referral,52,45,26,24,10,0
+20260202,/sample-x/,Unassigned,30,27,18,14,5,2
+20260202,/sample-y/,Direct,265,245,153,138,90,19
+20260202,/sample-y/,Organic Search,446,395,261,267,87,17
+20260202,/sample-y/,Organic Social,438,387,238,233,55,9
+20260202,/sample-y/,Paid Search,233,205,145,131,59,12
+20260202,/sample-y/,Paid Social,396,350,213,232,49,10
+20260202,/sample-y/,Referral,179,162,98,104,48,7
+20260202,/sample-y/,Unassigned,60,52,32,31,14,5
+20260203,/sample-x/,Direct,86,79,60,44,26,2
+20260203,/sample-x/,Organic Search,252,216,145,145,51,7
+20260203,/sample-x/,Organic Social,90,78,47,56,12,1
+20260203,/sample-x/,Paid Search,141,128,73,62,43,9
+20260203,/sample-x/,Paid Social,330,287,198,190,48,9
+20260203,/sample-x/,Referral,54,48,31,28,13,2
+20260203,/sample-x/,Unassigned,22,18,12,10,1,0
+20260203,/sample-y/,Direct,187,162,105,115,43,5
+20260203,/sample-y/,Organic Search,410,356,232,228,92,11
+20260203,/sample-y/,Organic Social,333,288,184,179,43,5
+20260203,/sample-y/,Paid Search,239,209,119,144,56,10
+20260203,/sample-y/,Paid Social,384,333,209,202,48,15
+20260203,/sample-y/,Referral,140,130,83,67,40,5
+20260203,/sample-y/,Unassigned,30,24,12,13,5,1
+20260204,/sample-x/,Direct,53,47,29,31,13,3
+20260204,/sample-x/,Organic Search,259,222,144,153,48,7
+20260204,/sample-x/,Organic Social,94,82,52,56,14,3
+20260204,/sample-x/,Paid Search,173,156,106,104,46,10
+20260204,/sample-x/,Paid Social,332,303,190,181,44,9
+20260204,/sample-x/,Referral,107,91,63,58,26,6
+20260204,/sample-x/,Unassigned,35,32,20,24,3,1
+20260204,/sample-y/,Direct,136,118,91,74,45,8
+20260204,/sample-y/,Organic Search,430,384,256,215,68,10
+20260204,/sample-y/,Organic Social,253,217,141,128,34,6
+20260204,/sample-y/,Paid Search,163,143,98,84,46,12
+20260204,/sample-y/,Paid Social,351,302,199,193,43,11
+20260204,/sample-y/,Referral,141,126,85,80,33,4
+20260204,/sample-y/,Unassigned,39,34,27,26,5,1
+20260205,/sample-x/,Direct,88,79,53,50,27,9
+20260205,/sample-x/,Organic Search,282,255,166,156,64,8
+20260205,/sample-x/,Organic Social,71,59,35,41,11,2
+20260205,/sample-x/,Paid Search,156,131,81,94,33,6
+20260205,/sample-x/,Paid Social,326,279,180,174,36,9
+20260205,/sample-x/,Referral,49,43,27,34,9,1
+20260205,/sample-x/,Unassigned,27,21,11,16,4,0
+20260205,/sample-y/,Direct,153,135,83,88,46,10
+20260205,/sample-y/,Organic Search,641,561,375,354,142,30
+20260205,/sample-y/,Organic Social,253,221,151,147,32,8
+20260205,/sample-y/,Paid Search,166,153,95,97,43,10
+20260205,/sample-y/,Paid Social,335,296,193,186,36,9
+20260205,/sample-y/,Referral,76,71,46,46,19,5
+20260205,/sample-y/,Unassigned,43,37,19,32,9,3
+20260206,/sample-x/,Direct,62,54,37,33,17,2
+20260206,/sample-x/,Organic Search,176,159,100,107,38,10
+20260206,/sample-x/,Organic Social,154,137,94,78,15,4
+20260206,/sample-x/,Paid Search,138,117,73,71,39,7
+20260206,/sample-x/,Paid Social,255,233,147,128,31,4
+20260206,/sample-x/,Referral,38,33,21,20,11,0
+20260206,/sample-x/,Unassigned,28,25,21,17,7,1
+20260206,/sample-y/,Direct,175,157,106,97,43,8
+20260206,/sample-y/,Organic Search,266,241,156,157,39,7
+20260206,/sample-y/,Organic Social,214,189,124,122,27,6
+20260206,/sample-y/,Paid Search,158,134,87,89,36,8
+20260206,/sample-y/,Paid Social,275,243,174,148,21,2
+20260206,/sample-y/,Referral,110,98,68,64,31,11
+20260206,/sample-y/,Unassigned,40,32,20,25,2,0
+20260207,/sample-x/,Direct,48,41,29,25,13,2
+20260207,/sample-x/,Organic Search,233,209,143,118,50,6
+20260207,/sample-x/,Organic Social,110,89,56,64,16,1
+20260207,/sample-x/,Paid Search,127,111,73,74,28,5
+20260207,/sample-x/,Paid Social,220,195,135,137,34,7
+20260207,/sample-x/,Referral,34,31,19,18,8,1
+20260207,/sample-x/,Unassigned,9,9,7,2,4,2
+20260207,/sample-y/,Direct,44,37,25,21,10,0
+20260207,/sample-y/,Organic Search,159,141,97,94,35,5
+20260207,/sample-y/,Organic Social,87,76,53,52,17,2
+20260207,/sample-y/,Paid Search,125,112,74,75,27,5
+20260207,/sample-y/,Paid Social,252,227,161,145,29,8
+20260207,/sample-y/,Referral,56,50,27,34,16,4
+20260207,/sample-y/,Unassigned,31,27,17,16,4,0
+20260208,/sample-x/,Direct,54,43,25,23,12,4
+20260208,/sample-x/,Organic Search,161,144,90,82,45,7
+20260208,/sample-x/,Organic Social,56,51,36,30,7,0
+20260208,/sample-x/,Paid Search,152,138,80,95,35,9
+20260208,/sample-x/,Paid Social,195,165,104,107,23,2
+20260208,/sample-x/,Referral,43,40,27,22,8,2
+20260208,/sample-x/,Unassigned,11,8,4,6,2,0
+20260208,/sample-y/,Direct,77,64,38,43,22,5
+20260208,/sample-y/,Organic Search,306,269,170,174,56,10
+20260208,/sample-y/,Organic Social,136,118,80,82,12,4
+20260208,/sample-y/,Paid Search,78,72,42,33,21,6
+20260208,/sample-y/,Paid Social,164,140,88,74,19,5
+20260208,/sample-y/,Referral,76,69,48,35,19,1
+20260208,/sample-y/,Unassigned,21,21,11,14,3,2
+20260209,/sample-x/,Direct,94,80,53,53,23,3
+20260209,/sample-x/,Organic Search,189,173,119,104,42,8
+20260209,/sample-x/,Organic Social,131,114,75,64,17,2
+20260209,/sample-x/,Paid Search,199,171,106,107,43,4
+20260209,/sample-x/,Paid Social,283,251,163,169,35,8
+20260209,/sample-x/,Referral,71,64,44,34,21,5
+20260209,/sample-x/,Unassigned,8,6,4,4,2,0
+20260209,/sample-y/,Direct,135,117,77,75,40,13
+20260209,/sample-y/,Organic Search,272,251,168,160,56,2
+20260209,/sample-y/,Organic Social,209,174,113,103,29,6
+20260209,/sample-y/,Paid Search,109,97,62,59,35,9
+20260209,/sample-y/,Paid Social,254,219,141,142,30,8
+20260209,/sample-y/,Referral,85,72,48,51,23,3
+20260209,/sample-y/,Unassigned,24,22,12,13,8,1
+20260210,/sample-x/,Direct,60,55,32,37,21,7
+20260210,/sample-x/,Organic Search,177,163,111,95,37,4
+20260210,/sample-x/,Organic Social,109,102,59,71,17,3
+20260210,/sample-x/,Paid Search,195,177,117,102,39,9
+20260210,/sample-x/,Paid Social,316,272,179,176,36,7
+20260210,/sample-x/,Referral,69,58,38,41,17,2
+20260210,/sample-x/,Unassigned,32,29,14,21,2,0
+20260210,/sample-y/,Direct,92,71,44,50,27,2
+20260210,/sample-y/,Organic Search,240,219,148,147,47,10
+20260210,/sample-y/,Organic Social,174,153,95,97,15,2
+20260210,/sample-y/,Paid Search,110,86,59,58,31,6
+20260210,/sample-y/,Paid Social,216,185,112,117,29,5
+20260210,/sample-y/,Referral,67,60,41,28,17,1
+20260210,/sample-y/,Unassigned,25,20,12,14,3,0
+20260211,/sample-x/,Direct,51,38,26,26,15,3
+20260211,/sample-x/,Organic Search,190,172,108,108,32,4
+20260211,/sample-x/,Organic Social,83,73,45,43,9,3
+20260211,/sample-x/,Paid Search,156,145,101,80,39,5
+20260211,/sample-x/,Paid Social,340,300,193,184,49,16
+20260211,/sample-x/,Referral,79,75,53,52,13,4
+20260211,/sample-x/,Unassigned,25,21,14,10,4,1
+20260211,/sample-y/,Direct,108,92,63,59,32,3
+20260211,/sample-y/,Organic Search,289,258,177,168,49,11
+20260211,/sample-y/,Organic Social,86,74,46,46,8,3
+20260211,/sample-y/,Paid Search,107,90,57,69,23,2
+20260211,/sample-y/,Paid Social,210,184,123,119,38,3
+20260211,/sample-y/,Referral,77,72,49,42,22,4
+20260211,/sample-y/,Unassigned,38,36,24,20,11,3
+20260212,/sample-x/,Direct,96,83,56,64,26,4
+20260212,/sample-x/,Organic Search,172,148,97,95,32,4
+20260212,/sample-x/,Organic Social,165,147,98,84,26,5
+20260212,/sample-x/,Paid Search,131,115,78,77,37,10
+20260212,/sample-x/,Paid Social,342,311,223,180,31,8
+20260212,/sample-x/,Referral,37,31,22,13,13,3
+20260212,/sample-x/,Unassigned,21,18,10,10,3,1
+20260212,/sample-y/,Direct,74,65,46,42,21,3
+20260212,/sample-y/,Organic Search,191,158,105,103,47,9
+20260212,/sample-y/,Organic Social,111,102,67,62,7,1
+20260212,/sample-y/,Paid Search,116,100,63,71,25,4
+20260212,/sample-y/,Paid Social,246,215,131,130,27,5
+20260212,/sample-y/,Referral,63,60,41,33,20,3
+20260212,/sample-y/,Unassigned,31,25,14,19,4,0
+20260213,/sample-x/,Direct,48,42,29,27,16,2
+20260213,/sample-x/,Organic Search,250,215,138,142,52,11
+20260213,/sample-x/,Organic Social,170,147,93,104,25,4
+20260213,/sample-x/,Paid Search,176,160,91,93,38,8
+20260213,/sample-x/,Paid Social,345,303,205,188,32,7
+20260213,/sample-x/,Referral,74,60,33,41,18,3
+20260213,/sample-x/,Unassigned,15,13,7,10,1,0
+20260213,/sample-y/,Direct,88,80,54,47,29,5
+20260213,/sample-y/,Organic Search,211,185,130,110,43,6
+20260213,/sample-y/,Organic Social,77,67,42,38,9,1
+20260213,/sample-y/,Paid Search,107,90,64,60,21,6
+20260213,/sample-y/,Paid Social,195,169,105,112,27,2
+20260213,/sample-y/,Referral,63,59,39,35,17,3
+20260213,/sample-y/,Unassigned,22,20,14,11,6,2
+20260214,/sample-x/,Direct,32,26,16,18,12,2
+20260214,/sample-x/,Organic Search,160,145,86,81,30,11
+20260214,/sample-x/,Organic Social,67,62,40,35,10,2
+20260214,/sample-x/,Paid Search,134,115,70,77,36,8
+20260214,/sample-x/,Paid Social,213,192,131,128,42,11
+20260214,/sample-x/,Referral,63,57,34,36,12,1
+20260214,/sample-x/,Unassigned,17,14,12,6,3,1
+20260214,/sample-y/,Direct,62,58,34,30,18,4
+20260214,/sample-y/,Organic Search,145,124,75,84,33,5
+20260214,/sample-y/,Organic Social,62,57,33,30,2,0
+20260214,/sample-y/,Paid Search,80,66,47,57,21,1
+20260214,/sample-y/,Paid Social,129,109,73,76,17,2
+20260214,/sample-y/,Referral,33,29,18,17,12,2
+20260214,/sample-y/,Unassigned,29,23,16,14,5,1
+20260215,/sample-x/,Direct,42,36,23,21,9,0
+20260215,/sample-x/,Organic Search,161,145,98,91,28,5
+20260215,/sample-x/,Organic Social,93,78,50,51,10,0
+20260215,/sample-x/,Paid Search,145,125,85,85,47,11
+20260215,/sample-x/,Paid Social,248,228,153,137,34,5
+20260215,/sample-x/,Referral,39,36,27,25,9,1
+20260215,/sample-x/,Unassigned,19,18,16,11,3,1
+20260215,/sample-y/,Direct,64,48,31,34,19,6
+20260215,/sample-y/,Organic Search,140,119,69,79,24,7
+20260215,/sample-y/,Organic Social,101,89,59,54,7,1
+20260215,/sample-y/,Paid Search,88,74,46,47,16,2
+20260215,/sample-y/,Paid Social,168,146,97,98,22,5
+20260215,/sample-y/,Referral,46,39,23,24,12,1
+20260215,/sample-y/,Unassigned,14,10,5,7,1,1
+20260216,/sample-x/,Direct,68,57,36,37,30,7
+20260216,/sample-x/,Organic Search,242,217,137,140,56,14
+20260216,/sample-x/,Organic Social,79,67,48,48,10,1
+20260216,/sample-x/,Paid Search,162,140,90,99,43,4
+20260216,/sample-x/,Paid Social,295,263,171,158,42,10
+20260216,/sample-x/,Referral,37,34,19,23,8,1
+20260216,/sample-x/,Unassigned,30,26,16,15,8,2
+20260216,/sample-y/,Direct,35,34,22,17,11,3
+20260216,/sample-y/,Organic Search,215,194,124,121,34,7
+20260216,/sample-y/,Organic Social,90,78,49,51,12,2
+20260216,/sample-y/,Paid Search,102,89,58,43,35,8
+20260216,/sample-y/,Paid Social,198,177,110,111,25,5
+20260216,/sample-y/,Referral,59,51,33,31,10,3
+20260216,/sample-y/,Unassigned,20,18,11,13,3,0
+20260217,/sample-x/,Direct,85,77,57,58,15,4
+20260217,/sample-x/,Organic Search,202,176,114,119,38,4
+20260217,/sample-x/,Organic Social,69,64,41,35,6,3
+20260217,/sample-x/,Paid Search,169,150,96,104,45,4
+20260217,/sample-x/,Paid Social,357,312,197,212,45,10
+20260217,/sample-x/,Referral,51,46,23,29,8,1
+20260217,/sample-x/,Unassigned,14,11,7,8,0,0
+20260217,/sample-y/,Direct,58,55,34,33,15,1
+20260217,/sample-y/,Organic Search,201,177,116,114,39,12
+20260217,/sample-y/,Organic Social,130,116,73,68,17,4
+20260217,/sample-y/,Paid Search,91,83,49,48,25,5
+20260217,/sample-y/,Paid Social,228,197,131,119,21,4
+20260217,/sample-y/,Referral,64,50,35,34,17,3
+20260217,/sample-y/,Unassigned,20,15,12,11,3,0
+20260218,/sample-x/,Direct,75,66,35,43,22,2
+20260218,/sample-x/,Organic Search,168,143,98,75,30,6
+20260218,/sample-x/,Organic Social,133,113,73,74,19,2
+20260218,/sample-x/,Paid Search,186,159,99,91,35,8
+20260218,/sample-x/,Paid Social,374,336,229,214,47,8
+20260218,/sample-x/,Referral,48,45,25,27,11,1
+20260218,/sample-x/,Unassigned,14,13,9,9,1,0
+20260218,/sample-y/,Direct,89,84,49,47,25,2
+20260218,/sample-y/,Organic Search,272,237,148,169,52,8
+20260218,/sample-y/,Organic Social,172,156,100,96,15,2
+20260218,/sample-y/,Paid Search,112,101,70,67,30,6
+20260218,/sample-y/,Paid Social,219,194,131,119,29,4
+20260218,/sample-y/,Referral,47,40,22,27,11,0
+20260218,/sample-y/,Unassigned,31,29,15,24,4,1
+20260219,/sample-x/,Direct,124,105,60,71,38,7
+20260219,/sample-x/,Organic Search,184,161,100,96,42,8
+20260219,/sample-x/,Organic Social,104,88,55,50,17,5
+20260219,/sample-x/,Paid Search,170,161,100,83,52,6
+20260219,/sample-x/,Paid Social,314,269,179,176,49,12
+20260219,/sample-x/,Referral,49,42,28,26,10,2
+20260219,/sample-x/,Unassigned,15,12,5,9,1,0
+20260219,/sample-y/,Direct,38,33,22,20,10,3
+20260219,/sample-y/,Organic Search,218,181,116,123,34,6
+20260219,/sample-y/,Organic Social,126,107,63,71,16,3
+20260219,/sample-y/,Paid Search,86,73,44,44,27,6
+20260219,/sample-y/,Paid Social,204,174,119,105,26,6
+20260219,/sample-y/,Referral,63,60,40,42,19,1
+20260219,/sample-y/,Unassigned,31,27,17,19,2,0
+20260220,/sample-x/,Direct,68,55,28,29,19,2
+20260220,/sample-x/,Organic Search,271,248,162,167,59,10
+20260220,/sample-x/,Organic Social,106,94,63,61,9,2
+20260220,/sample-x/,Paid Search,209,191,124,118,46,13
+20260220,/sample-x/,Paid Social,326,286,181,172,37,6
+20260220,/sample-x/,Referral,84,70,41,47,19,5
+20260220,/sample-x/,Unassigned,26,26,16,13,2,0
+20260220,/sample-y/,Direct,85,78,50,47,21,4
+20260220,/sample-y/,Organic Search,167,144,99,100,29,6
+20260220,/sample-y/,Organic Social,127,110,71,75,14,1
+20260220,/sample-y/,Paid Search,76,69,47,42,10,2
+20260220,/sample-y/,Paid Social,196,173,102,87,24,4
+20260220,/sample-y/,Referral,70,63,49,46,16,1
+20260220,/sample-y/,Unassigned,18,18,11,12,0,0
+20260221,/sample-x/,Direct,44,36,24,23,13,4
+20260221,/sample-x/,Organic Search,134,114,61,68,30,6
+20260221,/sample-x/,Organic Social,121,106,68,75,17,2
+20260221,/sample-x/,Paid Search,128,112,65,70,27,5
+20260221,/sample-x/,Paid Social,272,230,144,137,28,4
+20260221,/sample-x/,Referral,57,47,33,29,16,3
+20260221,/sample-x/,Unassigned,9,9,8,6,1,0
+20260221,/sample-y/,Direct,47,41,25,23,9,1
+20260221,/sample-y/,Organic Search,82,75,54,39,19,4
+20260221,/sample-y/,Organic Social,75,65,44,36,12,1
+20260221,/sample-y/,Paid Search,55,50,31,29,10,0
+20260221,/sample-y/,Paid Social,125,108,69,69,11,2
+20260221,/sample-y/,Referral,62,52,30,32,17,3
+20260221,/sample-y/,Unassigned,17,13,9,12,3,1
+20260222,/sample-x/,Direct,44,39,22,24,12,2
+20260222,/sample-x/,Organic Search,160,136,94,91,31,7
+20260222,/sample-x/,Organic Social,60,54,35,34,8,0
+20260222,/sample-x/,Paid Search,109,97,60,59,32,5
+20260222,/sample-x/,Paid Social,251,213,144,150,27,6
+20260222,/sample-x/,Referral,49,44,27,25,10,2
+20260222,/sample-x/,Unassigned,28,24,11,13,3,1
+20260222,/sample-y/,Direct,94,86,54,53,32,3
+20260222,/sample-y/,Organic Search,246,215,137,121,39,7
+20260222,/sample-y/,Organic Social,54,49,33,33,7,2
+20260222,/sample-y/,Paid Search,69,65,39,42,16,3
+20260222,/sample-y/,Paid Social,124,111,74,67,19,4
+20260222,/sample-y/,Referral,36,32,18,25,7,0
+20260222,/sample-y/,Unassigned,19,18,11,10,6,3
+20260223,/sample-x/,Direct,88,70,54,48,27,8
+20260223,/sample-x/,Organic Search,255,229,153,152,38,4
+20260223,/sample-x/,Organic Social,125,117,66,56,9,1
+20260223,/sample-x/,Paid Search,170,159,93,95,36,8
+20260223,/sample-x/,Paid Social,323,282,173,180,51,9
+20260223,/sample-x/,Referral,55,46,33,29,8,2
+20260223,/sample-x/,Unassigned,16,14,9,7,5,2
+20260223,/sample-y/,Direct,107,98,66,61,28,4
+20260223,/sample-y/,Organic Search,302,268,170,169,70,9
+20260223,/sample-y/,Organic Social,100,86,57,53,12,1
+20260223,/sample-y/,Paid Search,100,91,57,51,26,4
+20260223,/sample-y/,Paid Social,170,150,96,71,25,4
+20260223,/sample-y/,Referral,58,48,29,37,16,5
+20260223,/sample-y/,Unassigned,21,19,9,16,1,1
+20260224,/sample-x/,Direct,66,61,35,34,25,5
+20260224,/sample-x/,Organic Search,249,217,146,147,40,6
+20260224,/sample-x/,Organic Social,106,93,55,54,17,2
+20260224,/sample-x/,Paid Search,144,127,82,84,33,4
+20260224,/sample-x/,Paid Social,376,334,206,209,45,7
+20260224,/sample-x/,Referral,49,40,27,25,10,4
+20260224,/sample-x/,Unassigned,20,14,9,12,2,0
+20260224,/sample-y/,Direct,55,51,35,26,17,2
+20260224,/sample-y/,Organic Search,267,243,153,153,49,14
+20260224,/sample-y/,Organic Social,103,91,56,53,21,7
+20260224,/sample-y/,Paid Search,98,88,57,55,18,3
+20260224,/sample-y/,Paid Social,209,176,103,127,28,6
+20260224,/sample-y/,Referral,83,74,52,48,23,7
+20260224,/sample-y/,Unassigned,9,9,6,7,1,0
+20260225,/sample-x/,Direct,76,69,47,48,18,1
+20260225,/sample-x/,Organic Search,243,215,135,139,63,12
+20260225,/sample-x/,Organic Social,67,58,31,33,8,1
+20260225,/sample-x/,Paid Search,140,124,84,83,30,7
+20260225,/sample-x/,Paid Social,408,351,223,236,58,6
+20260225,/sample-x/,Referral,69,62,35,34,16,5
+20260225,/sample-x/,Unassigned,20,15,10,9,3,0
+20260225,/sample-y/,Direct,86,78,48,50,21,3
+20260225,/sample-y/,Organic Search,229,208,143,133,35,4
+20260225,/sample-y/,Organic Social,120,109,74,71,12,4
+20260225,/sample-y/,Paid Search,121,106,78,67,29,4
+20260225,/sample-y/,Paid Social,174,148,103,105,19,6
+20260225,/sample-y/,Referral,45,43,27,30,13,1
+20260225,/sample-y/,Unassigned,13,12,6,5,2,1
+20260226,/sample-x/,Direct,77,64,42,47,19,3
+20260226,/sample-x/,Organic Search,260,231,158,145,63,19
+20260226,/sample-x/,Organic Social,123,108,67,68,12,1
+20260226,/sample-x/,Paid Search,181,163,106,105,45,12
+20260226,/sample-x/,Paid Social,356,309,213,197,39,5
+20260226,/sample-x/,Referral,62,58,40,39,13,3
+20260226,/sample-x/,Unassigned,21,21,19,9,2,0
+20260226,/sample-y/,Direct,48,39,28,29,14,2
+20260226,/sample-y/,Organic Search,112,102,77,69,15,4
+20260226,/sample-y/,Organic Social,86,79,46,48,10,2
+20260226,/sample-y/,Paid Search,106,95,65,54,19,4
+20260226,/sample-y/,Paid Social,215,194,132,125,25,5
+20260226,/sample-y/,Referral,59,52,33,31,9,3
+20260226,/sample-y/,Unassigned,18,18,15,8,1,0
+20260227,/sample-x/,Direct,78,71,37,43,23,3
+20260227,/sample-x/,Organic Search,190,165,113,110,30,7
+20260227,/sample-x/,Organic Social,71,62,41,42,4,1
+20260227,/sample-x/,Paid Search,168,143,94,94,42,1
+20260227,/sample-x/,Paid Social,317,282,186,175,43,8
+20260227,/sample-x/,Referral,81,72,41,41,22,5
+20260227,/sample-x/,Unassigned,28,26,19,19,3,0
+20260227,/sample-y/,Direct,63,56,42,32,20,2
+20260227,/sample-y/,Organic Search,279,245,165,165,60,13
+20260227,/sample-y/,Organic Social,126,110,66,72,18,2
+20260227,/sample-y/,Paid Search,103,95,57,56,23,10
+20260227,/sample-y/,Paid Social,194,161,104,107,28,5
+20260227,/sample-y/,Referral,87,80,50,47,22,3
+20260227,/sample-y/,Unassigned,21,20,12,12,3,0
+20260228,/sample-x/,Direct,71,62,46,34,19,6
+20260228,/sample-x/,Organic Search,178,157,102,109,30,9
+20260228,/sample-x/,Organic Social,96,83,57,55,14,2
+20260228,/sample-x/,Paid Search,123,107,71,66,37,10
+20260228,/sample-x/,Paid Social,283,244,148,147,33,9
+20260228,/sample-x/,Referral,45,40,21,25,15,2
+20260228,/sample-x/,Unassigned,12,12,6,6,1,1
+20260228,/sample-y/,Direct,59,52,32,36,18,4
+20260228,/sample-y/,Organic Search,152,130,82,86,32,8
+20260228,/sample-y/,Organic Social,86,79,48,41,12,1
+20260228,/sample-y/,Paid Search,66,57,37,34,12,3
+20260228,/sample-y/,Paid Social,150,139,94,76,19,4
+20260228,/sample-y/,Referral,55,47,26,33,16,4
+20260228,/sample-y/,Unassigned,24,20,11,8,6,0
+20260301,/sample-x/,Direct,42,35,21,23,10,0
+20260301,/sample-x/,Organic Search,192,166,113,113,35,11
+20260301,/sample-x/,Organic Social,63,54,32,42,6,0
+20260301,/sample-x/,Paid Search,139,121,76,80,29,5
+20260301,/sample-x/,Paid Social,282,243,155,143,32,10
+20260301,/sample-x/,Referral,60,49,32,25,19,5
+20260301,/sample-x/,Unassigned,19,14,5,12,3,0
+20260301,/sample-y/,Direct,64,58,33,34,18,5
+20260301,/sample-y/,Organic Search,175,147,93,101,35,9
+20260301,/sample-y/,Organic Social,89,78,49,38,6,0
+20260301,/sample-y/,Paid Search,71,65,45,40,20,4
+20260301,/sample-y/,Paid Social,124,113,75,71,17,6
+20260301,/sample-y/,Referral,40,36,20,22,10,4
+20260301,/sample-y/,Unassigned,13,12,7,9,2,0
+20260302,/sample-x/,Direct,125,112,71,68,43,6
+20260302,/sample-x/,Organic Search,248,220,152,138,54,13
+20260302,/sample-x/,Organic Social,109,98,62,58,13,2
+20260302,/sample-x/,Paid Search,218,179,133,120,50,8
+20260302,/sample-x/,Paid Social,426,381,247,233,59,9
+20260302,/sample-x/,Referral,91,83,56,54,23,6
+20260302,/sample-x/,Unassigned,26,23,18,13,3,1
+20260302,/sample-y/,Direct,76,69,54,41,30,5
+20260302,/sample-y/,Organic Search,152,132,87,89,28,4
+20260302,/sample-y/,Organic Social,76,65,46,36,3,1
+20260302,/sample-y/,Paid Search,95,84,57,42,26,3
+20260302,/sample-y/,Paid Social,194,170,120,103,24,8
+20260302,/sample-y/,Referral,44,37,22,20,10,2
+20260302,/sample-y/,Unassigned,14,13,8,8,3,0
+20260303,/sample-x/,Direct,102,83,57,59,33,5
+20260303,/sample-x/,Organic Search,249,209,131,117,65,13
+20260303,/sample-x/,Organic Social,184,162,107,111,18,7
+20260303,/sample-x/,Paid Search,219,199,144,125,62,16
+20260303,/sample-x/,Paid Social,426,366,247,235,58,11
+20260303,/sample-x/,Referral,92,84,48,51,27,4
+20260303,/sample-x/,Unassigned,18,17,13,9,2,0
+20260303,/sample-y/,Direct,55,49,27,21,12,2
+20260303,/sample-y/,Organic Search,220,198,128,120,46,9
+20260303,/sample-y/,Organic Social,69,61,36,39,7,1
+20260303,/sample-y/,Paid Search,84,72,49,45,24,4
+20260303,/sample-y/,Paid Social,210,182,120,113,33,4
+20260303,/sample-y/,Referral,52,41,23,30,16,2
+20260303,/sample-y/,Unassigned,31,25,15,19,8,0
+20260304,/sample-x/,Direct,89,80,53,46,23,3
+20260304,/sample-x/,Organic Search,343,300,198,197,61,8
+20260304,/sample-x/,Organic Social,149,130,83,82,19,0
+20260304,/sample-x/,Paid Search,185,161,104,96,50,11
+20260304,/sample-x/,Paid Social,557,494,320,320,72,11
+20260304,/sample-x/,Referral,82,70,47,50,25,4
+20260304,/sample-x/,Unassigned,24,21,14,12,4,2
+20260304,/sample-y/,Direct,67,56,34,31,21,2
+20260304,/sample-y/,Organic Search,339,297,190,181,65,9
+20260304,/sample-y/,Organic Social,92,84,59,58,17,2
+20260304,/sample-y/,Paid Search,101,91,55,49,23,2
+20260304,/sample-y/,Paid Social,199,171,103,109,20,2
+20260304,/sample-y/,Referral,57,52,31,30,16,4
+20260304,/sample-y/,Unassigned,15,15,14,6,4,1
+20260305,/sample-x/,Direct,113,99,68,52,27,2
+20260305,/sample-x/,Organic Search,415,374,248,234,79,13
+20260305,/sample-x/,Organic Social,164,142,98,97,18,4
+20260305,/sample-x/,Paid Search,311,276,194,177,86,15
+20260305,/sample-x/,Paid Social,517,459,306,268,63,14
+20260305,/sample-x/,Referral,90,82,53,50,25,4
+20260305,/sample-x/,Unassigned,32,26,18,21,1,0
+20260305,/sample-y/,Direct,75,62,38,43,16,3
+20260305,/sample-y/,Organic Search,304,271,173,140,68,15
+20260305,/sample-y/,Organic Social,82,70,44,41,6,2
+20260305,/sample-y/,Paid Search,100,90,59,54,20,2
+20260305,/sample-y/,Paid Social,159,144,97,84,23,3
+20260305,/sample-y/,Referral,68,56,39,38,17,4
+20260305,/sample-y/,Unassigned,19,16,11,12,2,0
+20260306,/sample-x/,Direct,157,136,90,85,43,6
+20260306,/sample-x/,Organic Search,370,325,229,196,65,13
+20260306,/sample-x/,Organic Social,209,189,120,115,29,6
+20260306,/sample-x/,Paid Search,340,304,181,176,88,25
+20260306,/sample-x/,Paid Social,597,511,322,343,64,13
+20260306,/sample-x/,Referral,149,132,78,81,46,13
+20260306,/sample-x/,Unassigned,43,40,27,29,9,2
+20260306,/sample-y/,Direct,78,67,43,44,22,2
+20260306,/sample-y/,Organic Search,165,147,93,87,31,5
+20260306,/sample-y/,Organic Social,130,113,75,69,9,2
+20260306,/sample-y/,Paid Search,83,78,50,48,23,2
+20260306,/sample-y/,Paid Social,177,153,96,91,28,6
+20260306,/sample-y/,Referral,47,43,28,22,15,2
+20260306,/sample-y/,Unassigned,18,14,11,8,4,0
+20260307,/sample-x/,Direct,118,103,65,60,34,4
+20260307,/sample-x/,Organic Search,446,397,264,246,85,20
+20260307,/sample-x/,Organic Social,95,83,41,43,13,3
+20260307,/sample-x/,Paid Search,320,268,177,175,68,7
+20260307,/sample-x/,Paid Social,600,531,348,319,83,13
+20260307,/sample-x/,Referral,132,119,76,74,39,8
+20260307,/sample-x/,Unassigned,20,18,13,14,1,0
+20260307,/sample-y/,Direct,34,29,21,18,3,0
+20260307,/sample-y/,Organic Search,113,98,65,60,16,0
+20260307,/sample-y/,Organic Social,87,79,53,41,15,6
+20260307,/sample-y/,Paid Search,65,57,41,41,15,1
+20260307,/sample-y/,Paid Social,198,175,122,97,29,7
+20260307,/sample-y/,Referral,37,33,21,18,11,1
+20260307,/sample-y/,Unassigned,9,8,6,5,1,0
+20260308,/sample-x/,Direct,179,163,100,97,49,9
+20260308,/sample-x/,Organic Search,450,394,248,225,96,17
+20260308,/sample-x/,Organic Social,167,147,97,93,22,4
+20260308,/sample-x/,Paid Search,352,313,206,193,88,18
+20260308,/sample-x/,Paid Social,720,620,415,399,83,17
+20260308,/sample-x/,Referral,78,67,42,44,23,3
+20260308,/sample-x/,Unassigned,48,45,27,32,7,1
+20260308,/sample-y/,Direct,38,33,24,24,7,1
+20260308,/sample-y/,Organic Search,157,143,99,88,32,3
+20260308,/sample-y/,Organic Social,91,81,49,45,8,1
+20260308,/sample-y/,Paid Search,53,48,26,35,9,1
+20260308,/sample-y/,Paid Social,102,92,57,59,20,6
+20260308,/sample-y/,Referral,41,38,25,18,18,4
+20260308,/sample-y/,Unassigned,12,10,6,8,3,0
+20260309,/sample-x/,Direct,400,352,227,210,123,29
+20260309,/sample-x/,Organic Search,904,802,517,494,200,43
+20260309,/sample-x/,Organic Social,270,233,152,151,37,5
+20260309,/sample-x/,Paid Search,556,492,324,323,124,20
+20260309,/sample-x/,Paid Social,1103,967,639,612,152,27
+20260309,/sample-x/,Referral,189,174,122,109,54,8
+20260309,/sample-x/,Unassigned,86,78,58,38,21,8
+20260309,/sample-y/,Direct,68,62,44,42,24,4
+20260309,/sample-y/,Organic Search,272,250,159,153,57,9
+20260309,/sample-y/,Organic Social,80,70,44,39,8,1
+20260309,/sample-y/,Paid Search,96,83,56,50,15,7
+20260309,/sample-y/,Paid Social,244,207,152,147,35,9
+20260309,/sample-y/,Referral,65,61,38,32,18,3
+20260309,/sample-y/,Unassigned,14,13,7,2,2,1
+20260310,/sample-x/,Direct,347,311,194,199,94,26
+20260310,/sample-x/,Organic Search,1228,1073,686,675,229,49
+20260310,/sample-x/,Organic Social,510,456,304,284,48,10
+20260310,/sample-x/,Paid Search,688,611,408,359,163,47
+20260310,/sample-x/,Paid Social,1438,1288,809,808,189,38
+20260310,/sample-x/,Referral,246,224,154,131,74,11
+20260310,/sample-x/,Unassigned,90,77,42,48,10,3
+20260310,/sample-y/,Direct,113,100,78,70,36,2
+20260310,/sample-y/,Organic Search,302,265,168,170,61,8
+20260310,/sample-y/,Organic Social,87,79,53,40,14,2
+20260310,/sample-y/,Paid Search,103,93,60,51,22,4
+20260310,/sample-y/,Paid Social,224,190,123,118,29,2
+20260310,/sample-y/,Referral,79,72,45,48,28,4
+20260310,/sample-y/,Unassigned,11,8,5,6,2,0
+20260311,/sample-x/,Direct,33,30,17,18,0,0
+20260311,/sample-x/,Organic Search,117,102,53,58,0,0
+20260311,/sample-x/,Organic Social,40,34,21,22,0,0
+20260311,/sample-x/,Referral,21,20,9,12,0,0
+20260311,/sample-x/,Unassigned,4,4,1,2,0,0
+20260311,/sample-y/,Direct,68,59,41,35,14,3
+20260311,/sample-y/,Organic Search,258,225,152,140,44,6
+20260311,/sample-y/,Organic Social,77,73,46,47,8,1
+20260311,/sample-y/,Paid Search,97,81,54,55,24,3
+20260311,/sample-y/,Paid Social,186,160,99,105,22,1
+20260311,/sample-y/,Referral,35,26,19,16,11,4
+20260311,/sample-y/,Unassigned,24,22,14,14,2,1
+20260312,/sample-x/,Direct,32,28,18,17,0,0
+20260312,/sample-x/,Organic Search,103,92,58,59,0,0
+20260312,/sample-x/,Organic Social,32,27,15,22,0,0
+20260312,/sample-x/,Referral,13,12,8,5,0,0
+20260312,/sample-x/,Unassigned,6,4,3,3,0,0
+20260312,/sample-y/,Direct,54,47,30,35,11,2
+20260312,/sample-y/,Organic Search,311,269,168,178,59,11
+20260312,/sample-y/,Organic Social,102,90,65,53,7,2
+20260312,/sample-y/,Paid Search,123,102,62,73,29,7
+20260312,/sample-y/,Paid Social,161,137,91,97,22,8
+20260312,/sample-y/,Referral,28,24,17,16,7,2
+20260312,/sample-y/,Unassigned,21,19,10,11,2,0
+20260313,/sample-x/,Direct,21,18,9,10,0,0
+20260313,/sample-x/,Organic Search,95,81,56,53,0,0
+20260313,/sample-x/,Organic Social,49,41,22,22,0,0
+20260313,/sample-x/,Referral,20,18,11,11,0,0
+20260313,/sample-x/,Unassigned,20,17,8,11,0,0
+20260313,/sample-y/,Direct,48,41,30,28,17,1
+20260313,/sample-y/,Organic Search,319,277,184,175,52,7
+20260313,/sample-y/,Organic Social,81,69,48,42,9,2
+20260313,/sample-y/,Paid Search,103,92,63,57,24,5
+20260313,/sample-y/,Paid Social,166,142,94,91,26,9
+20260313,/sample-y/,Referral,56,49,41,31,7,1
+20260313,/sample-y/,Unassigned,20,18,13,12,5,0
+20260314,/sample-x/,Direct,26,22,11,17,0,0
+20260314,/sample-x/,Organic Search,80,73,47,40,0,0
+20260314,/sample-x/,Organic Social,23,21,17,12,0,0
+20260314,/sample-x/,Referral,16,13,9,6,0,0
+20260314,/sample-x/,Unassigned,7,6,5,5,0,0
+20260314,/sample-y/,Direct,56,46,31,38,15,3
+20260314,/sample-y/,Organic Search,105,90,62,61,25,4
+20260314,/sample-y/,Organic Social,65,60,39,36,9,0
+20260314,/sample-y/,Paid Search,70,63,46,37,9,4
+20260314,/sample-y/,Paid Social,174,153,110,106,22,3
+20260314,/sample-y/,Referral,52,47,35,28,15,3
+20260314,/sample-y/,Unassigned,23,23,17,11,5,0
+20260315,/sample-x/,Direct,23,21,15,16,0,0
+20260315,/sample-x/,Organic Search,35,32,19,14,0,0
+20260315,/sample-x/,Organic Social,18,16,12,7,0,0
+20260315,/sample-x/,Referral,12,11,6,7,0,0
+20260315,/sample-x/,Unassigned,6,5,4,3,0,0
+20260315,/sample-y/,Direct,32,30,17,24,11,1
+20260315,/sample-y/,Organic Search,174,150,100,98,41,5
+20260315,/sample-y/,Organic Social,119,100,66,66,11,4
+20260315,/sample-y/,Paid Search,65,57,32,28,16,2
+20260315,/sample-y/,Paid Social,161,151,106,95,19,4
+20260315,/sample-y/,Referral,34,30,23,21,8,2
+20260315,/sample-y/,Unassigned,23,20,13,13,3,0
+20260316,/sample-x/,Direct,18,17,11,7,0,0
+20260316,/sample-x/,Organic Search,56,48,34,32,0,0
+20260316,/sample-x/,Organic Social,29,29,20,17,0,0
+20260316,/sample-x/,Referral,26,22,9,9,0,0
+20260316,/sample-x/,Unassigned,7,7,5,3,0,0
+20260316,/sample-y/,Direct,62,55,40,36,18,2
+20260316,/sample-y/,Organic Search,210,191,122,114,49,9
+20260316,/sample-y/,Organic Social,93,86,58,50,9,2
+20260316,/sample-y/,Paid Search,97,85,53,50,37,8
+20260316,/sample-y/,Paid Social,206,182,123,117,24,3
+20260316,/sample-y/,Referral,62,55,36,44,20,5
+20260316,/sample-y/,Unassigned,18,17,9,7,3,2
+20260317,/sample-x/,Direct,32,28,19,18,0,0
+20260317,/sample-x/,Organic Search,85,76,58,44,0,0
+20260317,/sample-x/,Organic Social,37,33,24,20,0,0
+20260317,/sample-x/,Referral,24,18,13,14,0,0
+20260317,/sample-x/,Unassigned,16,16,11,11,0,0
+20260317,/sample-y/,Direct,69,60,40,39,22,8
+20260317,/sample-y/,Organic Search,162,138,76,100,33,6
+20260317,/sample-y/,Organic Social,108,88,56,66,11,1
+20260317,/sample-y/,Paid Search,86,76,55,47,17,4
+20260317,/sample-y/,Paid Social,184,162,101,98,14,3
+20260317,/sample-y/,Referral,63,54,38,36,21,4
+20260317,/sample-y/,Unassigned,20,19,14,14,1,0
+20260318,/sample-x/,Direct,57,50,36,23,0,0
+20260318,/sample-x/,Organic Search,47,39,31,22,0,0
+20260318,/sample-x/,Organic Social,53,46,32,25,0,0
+20260318,/sample-x/,Referral,22,22,15,17,0,0
+20260318,/sample-x/,Unassigned,13,11,6,5,0,0
+20260318,/sample-y/,Direct,79,74,44,41,18,5
+20260318,/sample-y/,Organic Search,263,228,142,125,50,6
+20260318,/sample-y/,Organic Social,74,65,39,38,3,0
+20260318,/sample-y/,Paid Search,76,62,42,43,21,1
+20260318,/sample-y/,Paid Social,220,196,127,129,24,7
+20260318,/sample-y/,Referral,57,50,33,42,18,5
+20260318,/sample-y/,Unassigned,29,24,14,14,3,1
+20260319,/sample-x/,Direct,35,29,18,23,0,0
+20260319,/sample-x/,Organic Search,74,67,50,34,0,0
+20260319,/sample-x/,Organic Social,29,22,13,14,0,0
+20260319,/sample-x/,Referral,21,21,11,8,0,0
+20260319,/sample-x/,Unassigned,6,6,5,3,0,0
+20260319,/sample-y/,Direct,50,43,20,29,16,2
+20260319,/sample-y/,Organic Search,218,190,118,129,47,6
+20260319,/sample-y/,Organic Social,147,130,86,91,19,4
+20260319,/sample-y/,Paid Search,138,122,77,74,29,4
+20260319,/sample-y/,Paid Social,218,200,138,125,28,4
+20260319,/sample-y/,Referral,43,35,24,18,11,1
+20260319,/sample-y/,Unassigned,28,24,14,11,4,1
+20260320,/sample-x/,Direct,39,34,26,20,0,0
+20260320,/sample-x/,Organic Search,80,69,43,45,0,0
+20260320,/sample-x/,Organic Social,38,33,19,26,0,0
+20260320,/sample-x/,Referral,14,14,12,8,0,0
+20260320,/sample-x/,Unassigned,4,4,1,2,0,0
+20260320,/sample-y/,Direct,87,74,43,52,22,5
+20260320,/sample-y/,Organic Search,282,244,158,146,49,10
+20260320,/sample-y/,Organic Social,131,111,68,81,11,1
+20260320,/sample-y/,Paid Search,116,103,69,54,27,7
+20260320,/sample-y/,Paid Social,204,173,111,107,22,5
+20260320,/sample-y/,Referral,77,65,51,42,21,5
+20260320,/sample-y/,Unassigned,27,26,14,16,4,1
+20260321,/sample-x/,Direct,12,11,7,8,0,0
+20260321,/sample-x/,Organic Search,41,38,27,25,0,0
+20260321,/sample-x/,Organic Social,46,37,25,25,0,0
+20260321,/sample-x/,Referral,20,16,10,8,0,0
+20260321,/sample-x/,Unassigned,12,11,6,7,0,0
+20260321,/sample-y/,Direct,49,48,30,30,15,2
+20260321,/sample-y/,Organic Search,155,135,86,97,35,4
+20260321,/sample-y/,Organic Social,101,91,58,53,10,2
+20260321,/sample-y/,Paid Search,65,60,39,39,18,1
+20260321,/sample-y/,Paid Social,154,131,83,82,20,3
+20260321,/sample-y/,Referral,31,29,21,17,9,2
+20260321,/sample-y/,Unassigned,18,18,12,7,3,1
+20260322,/sample-x/,Direct,16,13,9,10,0,0
+20260322,/sample-x/,Organic Search,34,30,21,14,0,0
+20260322,/sample-x/,Organic Social,18,17,9,9,0,0
+20260322,/sample-x/,Referral,22,22,17,7,0,0
+20260322,/sample-x/,Unassigned,6,5,4,1,0,0
+20260322,/sample-y/,Direct,46,42,30,21,10,3
+20260322,/sample-y/,Organic Search,191,173,127,115,38,6
+20260322,/sample-y/,Organic Social,65,56,31,31,7,0
+20260322,/sample-y/,Paid Search,78,65,43,39,20,4
+20260322,/sample-y/,Paid Social,156,136,87,86,19,4
+20260322,/sample-y/,Referral,36,29,20,22,9,0
+20260322,/sample-y/,Unassigned,13,11,7,9,0,0
+20260323,/sample-x/,Direct,20,18,10,13,0,0
+20260323,/sample-x/,Organic Search,101,94,59,51,0,0
+20260323,/sample-x/,Organic Social,35,32,21,12,0,0
+20260323,/sample-x/,Referral,29,26,16,18,0,0
+20260323,/sample-x/,Unassigned,11,10,6,8,0,0
+20260323,/sample-y/,Direct,83,73,42,44,21,4
+20260323,/sample-y/,Organic Search,152,136,79,85,42,6
+20260323,/sample-y/,Organic Social,82,72,47,46,12,2
+20260323,/sample-y/,Paid Search,91,80,52,48,20,3
+20260323,/sample-y/,Paid Social,215,182,119,122,31,7
+20260323,/sample-y/,Referral,31,26,16,19,7,2
+20260323,/sample-y/,Unassigned,26,21,14,17,3,0
+20260324,/sample-x/,Direct,23,21,15,10,0,0
+20260324,/sample-x/,Organic Search,83,73,46,47,0,0
+20260324,/sample-x/,Organic Social,34,28,21,23,0,0
+20260324,/sample-x/,Referral,25,24,13,13,0,0
+20260324,/sample-x/,Unassigned,5,5,1,3,0,0
+20260324,/sample-y/,Direct,41,36,23,18,14,4
+20260324,/sample-y/,Organic Search,334,291,175,174,59,14
+20260324,/sample-y/,Organic Social,89,78,58,53,7,1
+20260324,/sample-y/,Paid Search,100,85,60,38,28,4
+20260324,/sample-y/,Paid Social,232,206,134,127,36,4
+20260324,/sample-y/,Referral,76,69,41,39,28,2
+20260324,/sample-y/,Unassigned,22,20,14,14,2,0
+20260325,/sample-x/,Direct,22,18,12,10,0,0
+20260325,/sample-x/,Organic Search,53,49,37,33,0,0
+20260325,/sample-x/,Organic Social,35,29,14,17,0,0
+20260325,/sample-x/,Referral,21,14,11,13,0,0
+20260325,/sample-x/,Unassigned,13,11,7,7,0,0
+20260325,/sample-y/,Direct,80,69,43,44,17,4
+20260325,/sample-y/,Organic Search,290,246,168,154,65,12
+20260325,/sample-y/,Organic Social,92,80,51,43,17,6
+20260325,/sample-y/,Paid Search,117,104,65,60,28,4
+20260325,/sample-y/,Paid Social,214,194,121,124,26,5
+20260325,/sample-y/,Referral,44,41,26,19,3,2
+20260325,/sample-y/,Unassigned,24,22,15,12,7,0
+20260326,/sample-x/,Direct,48,40,23,28,0,0
+20260326,/sample-x/,Organic Search,73,65,43,44,0,0
+20260326,/sample-x/,Organic Social,35,31,21,18,0,0
+20260326,/sample-x/,Referral,38,32,19,26,0,0
+20260326,/sample-x/,Unassigned,9,8,5,3,0,0
+20260326,/sample-y/,Direct,94,78,51,48,22,5
+20260326,/sample-y/,Organic Search,205,175,119,112,45,11
+20260326,/sample-y/,Organic Social,88,77,51,48,10,3
+20260326,/sample-y/,Paid Search,97,86,54,51,33,11
+20260326,/sample-y/,Paid Social,204,172,114,103,34,5
+20260326,/sample-y/,Referral,45,40,31,26,15,3
+20260326,/sample-y/,Unassigned,19,17,12,9,1,1
+20260327,/sample-x/,Direct,21,20,14,15,0,0
+20260327,/sample-x/,Organic Search,65,57,36,40,0,0
+20260327,/sample-x/,Organic Social,24,20,15,14,0,0
+20260327,/sample-x/,Referral,22,19,13,7,0,0
+20260327,/sample-x/,Unassigned,8,7,7,4,0,0
+20260327,/sample-y/,Direct,61,47,32,33,15,3
+20260327,/sample-y/,Organic Search,229,205,137,124,43,9
+20260327,/sample-y/,Organic Social,62,50,38,27,5,0
+20260327,/sample-y/,Paid Search,83,66,42,47,23,4
+20260327,/sample-y/,Paid Social,168,149,101,83,26,1
+20260327,/sample-y/,Referral,62,54,32,37,12,1
+20260327,/sample-y/,Unassigned,19,18,13,9,2,0
+20260328,/sample-x/,Direct,19,17,13,9,0,0
+20260328,/sample-x/,Organic Search,59,49,31,31,0,0
+20260328,/sample-x/,Organic Social,37,29,21,15,0,0
+20260328,/sample-x/,Referral,14,12,4,10,0,0
+20260328,/sample-x/,Unassigned,5,3,1,3,0,0
+20260328,/sample-y/,Direct,73,67,45,38,17,3
+20260328,/sample-y/,Organic Search,133,115,70,79,19,3
+20260328,/sample-y/,Organic Social,52,46,34,24,4,1
+20260328,/sample-y/,Paid Search,70,66,46,31,10,3
+20260328,/sample-y/,Paid Social,123,114,64,72,18,8
+20260328,/sample-y/,Referral,54,47,30,37,10,3
+20260328,/sample-y/,Unassigned,16,16,10,6,1,1
+20260329,/sample-x/,Direct,27,23,21,21,0,0
+20260329,/sample-x/,Organic Search,40,37,24,24,0,0
+20260329,/sample-x/,Organic Social,19,17,8,13,0,0
+20260329,/sample-x/,Referral,16,15,6,11,0,0
+20260329,/sample-x/,Unassigned,4,4,3,1,0,0
+20260329,/sample-y/,Direct,55,48,31,31,19,2
+20260329,/sample-y/,Organic Search,213,190,113,124,50,5
+20260329,/sample-y/,Organic Social,96,81,42,50,12,3
+20260329,/sample-y/,Paid Search,76,64,37,43,21,2
+20260329,/sample-y/,Paid Social,137,121,72,75,16,0
+20260329,/sample-y/,Referral,42,36,24,27,13,1
+20260329,/sample-y/,Unassigned,26,20,13,15,2,1
+20260330,/sample-x/,Direct,28,25,16,15,0,0
+20260330,/sample-x/,Organic Search,63,54,31,37,0,0
+20260330,/sample-x/,Organic Social,41,38,23,28,0,0
+20260330,/sample-x/,Referral,16,14,14,8,0,0
+20260330,/sample-x/,Unassigned,11,9,7,7,0,0
+20260330,/sample-y/,Direct,61,52,37,31,21,5
+20260330,/sample-y/,Organic Search,286,241,158,162,61,5
+20260330,/sample-y/,Organic Social,137,114,70,72,11,1
+20260330,/sample-y/,Paid Search,82,73,55,56,20,5
+20260330,/sample-y/,Paid Social,197,175,109,103,26,8
+20260330,/sample-y/,Referral,81,72,54,51,13,1
+20260330,/sample-y/,Unassigned,35,33,26,18,4,1
+20260331,/sample-x/,Direct,23,23,15,17,0,0
+20260331,/sample-x/,Organic Search,74,69,49,41,0,0
+20260331,/sample-x/,Organic Social,38,36,28,18,0,0
+20260331,/sample-x/,Referral,15,12,9,10,0,0
+20260331,/sample-x/,Unassigned,5,4,2,1,0,0
+20260331,/sample-y/,Direct,70,58,37,32,23,6
+20260331,/sample-y/,Organic Search,162,142,87,78,29,4
+20260331,/sample-y/,Organic Social,185,152,101,112,18,4
+20260331,/sample-y/,Paid Search,99,83,54,56,29,6
+20260331,/sample-y/,Paid Social,200,171,109,115,38,8
+20260331,/sample-y/,Referral,65,54,39,38,18,4
+20260331,/sample-y/,Unassigned,22,17,11,12,2,0
+20260401,/sample-x/,Direct,24,23,11,13,0,0
+20260401,/sample-x/,Organic Search,98,89,56,57,0,0
+20260401,/sample-x/,Organic Social,41,36,24,20,0,0
+20260401,/sample-x/,Referral,31,27,17,15,0,0
+20260401,/sample-x/,Unassigned,9,8,4,6,0,0
+20260401,/sample-y/,Direct,69,59,40,41,19,9
+20260401,/sample-y/,Organic Search,206,181,132,113,45,10
+20260401,/sample-y/,Organic Social,95,84,57,51,17,2
+20260401,/sample-y/,Paid Search,101,89,64,55,25,2
+20260401,/sample-y/,Paid Social,183,166,109,86,28,9
+20260401,/sample-y/,Referral,53,44,23,27,11,3
+20260401,/sample-y/,Unassigned,27,27,12,16,4,3
+20260402,/sample-x/,Direct,29,27,22,14,0,0
+20260402,/sample-x/,Organic Search,83,72,50,42,0,0
+20260402,/sample-x/,Organic Social,35,31,17,20,0,0
+20260402,/sample-x/,Referral,16,15,10,9,0,0
+20260402,/sample-x/,Unassigned,9,9,8,3,0,0
+20260402,/sample-y/,Direct,130,112,71,66,45,8
+20260402,/sample-y/,Organic Search,254,219,143,160,49,12
+20260402,/sample-y/,Organic Social,138,114,84,70,21,3
+20260402,/sample-y/,Paid Search,96,80,53,52,24,5
+20260402,/sample-y/,Paid Social,220,195,130,122,25,3
+20260402,/sample-y/,Referral,55,44,26,24,18,4
+20260402,/sample-y/,Unassigned,26,22,17,17,4,1
+20260403,/sample-x/,Direct,30,29,20,16,0,0
+20260403,/sample-x/,Organic Search,105,90,64,57,0,0
+20260403,/sample-x/,Organic Social,33,27,15,16,0,0
+20260403,/sample-x/,Referral,20,19,16,9,0,0
+20260403,/sample-x/,Unassigned,12,9,5,5,0,0
+20260403,/sample-y/,Direct,52,48,35,22,9,2
+20260403,/sample-y/,Organic Search,203,176,119,93,40,13
+20260403,/sample-y/,Organic Social,104,91,62,57,13,1
+20260403,/sample-y/,Paid Search,81,76,42,42,20,2
+20260403,/sample-y/,Paid Social,203,176,111,109,31,4
+20260403,/sample-y/,Referral,101,85,56,62,27,6
+20260403,/sample-y/,Unassigned,23,17,15,8,4,2
+20260404,/sample-x/,Direct,10,10,7,7,0,0
+20260404,/sample-x/,Organic Search,35,31,20,14,0,0
+20260404,/sample-x/,Organic Social,28,24,19,13,0,0
+20260404,/sample-x/,Referral,12,10,6,7,0,0
+20260404,/sample-x/,Unassigned,1,1,1,1,0,0
+20260404,/sample-y/,Direct,57,53,36,30,18,2
+20260404,/sample-y/,Organic Search,138,114,75,71,27,7
+20260404,/sample-y/,Organic Social,79,73,49,43,11,0
+20260404,/sample-y/,Paid Search,99,82,52,60,20,5
+20260404,/sample-y/,Paid Social,178,156,98,94,22,4
+20260404,/sample-y/,Referral,66,61,42,36,14,3
+20260404,/sample-y/,Unassigned,12,12,6,7,6,0
+20260405,/sample-x/,Direct,18,15,9,12,0,0
+20260405,/sample-x/,Organic Search,38,32,25,19,0,0
+20260405,/sample-x/,Organic Social,40,34,27,25,0,0
+20260405,/sample-x/,Referral,18,17,12,10,0,0
+20260405,/sample-x/,Unassigned,10,9,4,6,0,0
+20260405,/sample-y/,Direct,79,73,53,39,23,4
+20260405,/sample-y/,Organic Search,212,182,122,119,36,7
+20260405,/sample-y/,Organic Social,78,66,40,49,6,1
+20260405,/sample-y/,Paid Search,116,101,57,71,28,3
+20260405,/sample-y/,Paid Social,184,163,103,92,16,5
+20260405,/sample-y/,Referral,61,48,29,31,17,3
+20260405,/sample-y/,Unassigned,23,21,14,14,3,1
+20260406,/sample-x/,Direct,29,29,17,19,0,0
+20260406,/sample-x/,Organic Search,59,51,33,28,0,0
+20260406,/sample-x/,Organic Social,29,26,16,15,0,0
+20260406,/sample-x/,Referral,36,34,16,24,0,0
+20260406,/sample-x/,Unassigned,15,14,5,9,0,0
+20260406,/sample-y/,Direct,69,57,39,43,22,1
+20260406,/sample-y/,Organic Search,249,217,146,144,43,10
+20260406,/sample-y/,Organic Social,164,145,105,90,17,2
+20260406,/sample-y/,Paid Search,130,114,72,66,31,10
+20260406,/sample-y/,Paid Social,217,191,124,106,27,6
+20260406,/sample-y/,Referral,114,102,68,58,33,4
+20260406,/sample-y/,Unassigned,40,37,20,23,8,2
+20260407,/sample-x/,Direct,17,16,5,10,0,0
+20260407,/sample-x/,Organic Search,117,105,72,65,0,0
+20260407,/sample-x/,Organic Social,34,28,18,19,0,0
+20260407,/sample-x/,Referral,27,24,11,16,0,0
+20260407,/sample-x/,Unassigned,5,5,2,3,0,0
+20260407,/sample-y/,Direct,109,105,67,61,35,8
+20260407,/sample-y/,Organic Search,240,208,134,131,54,9
+20260407,/sample-y/,Organic Social,210,188,127,117,16,1
+20260407,/sample-y/,Paid Search,145,125,81,84,41,7
+20260407,/sample-y/,Paid Social,266,240,155,158,46,6
+20260407,/sample-y/,Referral,111,90,60,50,34,5
+20260407,/sample-y/,Unassigned,37,34,20,18,7,2
+20260408,/sample-x/,Direct,21,20,13,10,0,0
+20260408,/sample-x/,Organic Search,61,56,37,34,0,0
+20260408,/sample-x/,Organic Social,47,42,28,31,0,0
+20260408,/sample-x/,Referral,27,24,17,14,0,0
+20260408,/sample-x/,Unassigned,12,12,8,8,0,0
+20260408,/sample-y/,Direct,69,60,37,41,19,1
+20260408,/sample-y/,Organic Search,320,271,178,178,55,13
+20260408,/sample-y/,Organic Social,157,137,93,92,20,4
+20260408,/sample-y/,Paid Search,130,116,76,77,33,6
+20260408,/sample-y/,Paid Social,227,202,118,118,31,6
+20260408,/sample-y/,Referral,100,89,61,51,17,5
+20260408,/sample-y/,Unassigned,21,18,13,15,4,1
+20260409,/sample-x/,Direct,20,17,9,10,0,0
+20260409,/sample-x/,Organic Search,99,84,57,64,0,0
+20260409,/sample-x/,Organic Social,32,28,19,21,0,0
+20260409,/sample-x/,Referral,14,13,6,9,0,0
+20260409,/sample-x/,Unassigned,6,5,4,6,0,0
+20260409,/sample-y/,Direct,77,61,41,43,19,4
+20260409,/sample-y/,Organic Search,328,300,187,185,52,14
+20260409,/sample-y/,Organic Social,178,161,114,109,11,1
+20260409,/sample-y/,Paid Search,163,137,99,86,48,9
+20260409,/sample-y/,Paid Social,344,312,205,175,51,9
+20260409,/sample-y/,Referral,97,80,50,53,32,2
+20260409,/sample-y/,Unassigned,28,25,15,13,5,4
+20260410,/sample-x/,Direct,34,34,21,18,0,0
+20260410,/sample-x/,Organic Search,77,65,50,44,0,0
+20260410,/sample-x/,Organic Social,45,38,24,29,0,0
+20260410,/sample-x/,Referral,15,15,8,5,0,0
+20260410,/sample-x/,Unassigned,9,8,4,4,0,0
+20260410,/sample-y/,Direct,144,123,82,76,43,6
+20260410,/sample-y/,Organic Search,361,332,217,210,73,15
+20260410,/sample-y/,Organic Social,184,163,106,93,17,2
+20260410,/sample-y/,Paid Search,228,197,118,135,50,8
+20260410,/sample-y/,Paid Social,366,338,203,202,40,9
+20260410,/sample-y/,Referral,95,78,44,45,29,3
+20260410,/sample-y/,Unassigned,41,36,29,25,3,0
+20260411,/sample-x/,Direct,19,16,9,12,0,0
+20260411,/sample-x/,Organic Search,64,57,30,35,0,0
+20260411,/sample-x/,Organic Social,34,33,27,20,0,0
+20260411,/sample-x/,Referral,28,27,18,13,0,0
+20260411,/sample-x/,Unassigned,7,7,4,6,0,0
+20260411,/sample-y/,Direct,138,119,75,62,45,12
+20260411,/sample-y/,Organic Search,419,372,238,225,93,14
+20260411,/sample-y/,Organic Social,150,139,90,86,29,9
+20260411,/sample-y/,Paid Search,138,119,63,73,35,4
+20260411,/sample-y/,Paid Social,346,304,191,191,44,11
+20260411,/sample-y/,Referral,77,73,49,47,17,6
+20260411,/sample-y/,Unassigned,23,23,16,12,6,1
+20260412,/sample-x/,Direct,19,17,13,10,0,0
+20260412,/sample-x/,Organic Search,55,50,38,33,0,0
+20260412,/sample-x/,Organic Social,19,17,11,12,0,0
+20260412,/sample-x/,Referral,11,11,8,7,0,0
+20260412,/sample-x/,Unassigned,7,7,2,2,0,0
+20260412,/sample-y/,Direct,124,107,71,62,31,5
+20260412,/sample-y/,Organic Search,454,402,277,278,91,19
+20260412,/sample-y/,Organic Social,123,110,73,67,10,2
+20260412,/sample-y/,Paid Search,192,175,118,107,50,13
+20260412,/sample-y/,Paid Social,400,352,222,210,49,8
+20260412,/sample-y/,Referral,103,89,50,59,28,1
+20260412,/sample-y/,Unassigned,28,24,16,16,5,0
+20260413,/sample-x/,Direct,34,29,20,22,0,0
+20260413,/sample-x/,Organic Search,76,69,42,41,0,0
+20260413,/sample-x/,Organic Social,32,26,17,14,0,0
+20260413,/sample-x/,Referral,18,18,9,10,0,0
+20260413,/sample-x/,Unassigned,12,9,6,9,0,0
+20260413,/sample-y/,Direct,183,160,107,98,43,8
+20260413,/sample-y/,Organic Search,693,612,407,392,140,28
+20260413,/sample-y/,Organic Social,292,263,166,155,30,4
+20260413,/sample-y/,Paid Search,251,213,135,122,71,16
+20260413,/sample-y/,Paid Social,609,539,358,330,70,12
+20260413,/sample-y/,Referral,145,133,85,76,34,6
+20260413,/sample-y/,Unassigned,88,84,53,52,20,5
+20260414,/sample-x/,Direct,40,32,23,19,0,0
+20260414,/sample-x/,Organic Search,61,53,36,33,0,0
+20260414,/sample-x/,Organic Social,34,33,25,20,0,0
+20260414,/sample-x/,Referral,24,22,10,17,0,0
+20260414,/sample-x/,Unassigned,6,4,3,4,0,0
+20260414,/sample-y/,Direct,198,172,106,105,52,10
+20260414,/sample-y/,Organic Search,782,686,446,436,155,20
+20260414,/sample-y/,Organic Social,464,404,269,244,61,8
+20260414,/sample-y/,Paid Search,316,273,181,170,69,16
+20260414,/sample-y/,Paid Social,825,745,474,471,105,16
+20260414,/sample-y/,Referral,147,131,82,80,50,13
+20260414,/sample-y/,Unassigned,88,74,44,55,18,4
+20260415,/sample-x/,Direct,19,16,10,13,0,0
+20260415,/sample-x/,Organic Search,40,34,26,26,0,0
+20260415,/sample-x/,Organic Social,21,20,16,10,0,0
+20260415,/sample-x/,Referral,14,11,7,5,0,0
+20260415,/sample-x/,Unassigned,17,12,7,8,0,0
+20260415,/sample-y/,Direct,448,394,254,244,123,28
+20260415,/sample-y/,Organic Search,1012,896,568,582,208,39
+20260415,/sample-y/,Organic Social,506,453,286,282,68,15
+20260415,/sample-y/,Paid Search,457,406,265,227,102,24
+20260415,/sample-y/,Paid Social,733,630,393,411,110,18
+20260415,/sample-y/,Referral,225,196,126,127,55,9
+20260415,/sample-y/,Unassigned,102,91,66,53,10,3
+20260416,/sample-x/,Direct,32,31,17,16,0,0
+20260416,/sample-x/,Organic Search,71,62,41,38,0,0
+20260416,/sample-x/,Organic Social,33,30,13,20,0,0
+20260416,/sample-x/,Referral,16,14,11,8,0,0
+20260416,/sample-x/,Unassigned,11,9,6,4,0,0
+20260416,/sample-y/,Direct,20,18,13,11,0,0
+20260416,/sample-y/,Organic Search,79,67,44,41,0,0
+20260416,/sample-y/,Organic Social,49,45,25,31,0,0
+20260416,/sample-y/,Referral,20,18,7,11,0,0
+20260416,/sample-y/,Unassigned,11,9,6,8,0,0
+20260417,/sample-x/,Direct,29,28,18,14,0,0
+20260417,/sample-x/,Organic Search,133,116,77,69,0,0
+20260417,/sample-x/,Organic Social,36,32,24,23,0,0
+20260417,/sample-x/,Referral,26,21,14,13,0,0
+20260417,/sample-x/,Unassigned,6,5,2,4,0,0
+20260417,/sample-y/,Direct,16,13,9,12,0,0
+20260417,/sample-y/,Organic Search,83,71,50,34,0,0
+20260417,/sample-y/,Organic Social,26,22,14,19,0,0
+20260417,/sample-y/,Referral,21,19,11,13,0,0
+20260417,/sample-y/,Unassigned,11,11,7,5,0,0
+20260418,/sample-x/,Direct,18,14,4,7,0,0
+20260418,/sample-x/,Organic Search,45,36,22,20,0,0
+20260418,/sample-x/,Organic Social,20,18,14,11,0,0
+20260418,/sample-x/,Referral,10,9,5,6,0,0
+20260418,/sample-x/,Unassigned,6,4,2,5,0,0
+20260418,/sample-y/,Direct,22,21,10,12,0,0
+20260418,/sample-y/,Organic Search,82,67,40,40,0,0
+20260418,/sample-y/,Organic Social,30,22,12,18,0,0
+20260418,/sample-y/,Referral,19,19,15,11,0,0
+20260418,/sample-y/,Unassigned,11,11,8,6,0,0
+20260419,/sample-x/,Direct,15,14,9,9,0,0
+20260419,/sample-x/,Organic Search,65,61,40,29,0,0
+20260419,/sample-x/,Organic Social,22,21,17,13,0,0
+20260419,/sample-x/,Referral,20,16,10,14,0,0
+20260419,/sample-x/,Unassigned,8,7,4,5,0,0
+20260419,/sample-y/,Direct,22,21,16,18,0,0
+20260419,/sample-y/,Organic Search,53,47,30,35,0,0
+20260419,/sample-y/,Organic Social,20,16,10,11,0,0
+20260419,/sample-y/,Referral,7,7,6,3,0,0
+20260419,/sample-y/,Unassigned,6,5,3,3,0,0
+20260420,/sample-x/,Direct,35,31,22,21,0,0
+20260420,/sample-x/,Organic Search,83,76,44,53,0,0
+20260420,/sample-x/,Organic Social,55,45,26,35,0,0
+20260420,/sample-x/,Referral,36,33,26,20,0,0
+20260420,/sample-x/,Unassigned,14,12,7,7,0,0
+20260420,/sample-y/,Direct,27,24,15,16,0,0
+20260420,/sample-y/,Organic Search,62,53,39,34,0,0
+20260420,/sample-y/,Organic Social,35,30,20,17,0,0
+20260420,/sample-y/,Referral,17,14,10,13,0,0
+20260420,/sample-y/,Unassigned,10,6,2,9,0,0
+20260421,/sample-x/,Direct,25,17,15,14,0,0
+20260421,/sample-x/,Organic Search,88,77,51,42,0,0
+20260421,/sample-x/,Organic Social,31,28,19,15,0,0
+20260421,/sample-x/,Referral,13,10,7,7,0,0
+20260421,/sample-x/,Unassigned,10,8,4,5,0,0
+20260421,/sample-y/,Direct,20,15,12,13,0,0
+20260421,/sample-y/,Organic Search,71,64,44,40,0,0
+20260421,/sample-y/,Organic Social,33,32,22,21,0,0
+20260421,/sample-y/,Referral,21,19,10,15,0,0
+20260421,/sample-y/,Unassigned,6,6,5,5,0,0
+20260422,/sample-x/,Direct,10,9,4,5,0,0
+20260422,/sample-x/,Organic Search,84,69,41,40,0,0
+20260422,/sample-x/,Organic Social,31,26,14,19,0,0
+20260422,/sample-x/,Referral,15,12,7,5,0,0
+20260422,/sample-x/,Unassigned,8,7,3,3,0,0
+20260422,/sample-y/,Direct,38,35,23,20,0,0
+20260422,/sample-y/,Organic Search,94,85,62,53,0,0
+20260422,/sample-y/,Organic Social,54,48,35,28,0,0
+20260422,/sample-y/,Referral,30,27,18,14,0,0
+20260422,/sample-y/,Unassigned,6,5,3,3,0,0
+20260423,/sample-x/,Direct,21,19,16,9,0,0
+20260423,/sample-x/,Organic Search,112,102,76,70,0,0
+20260423,/sample-x/,Organic Social,55,51,31,30,0,0
+20260423,/sample-x/,Referral,12,12,7,6,0,0
+20260423,/sample-x/,Unassigned,10,10,6,4,0,0
+20260423,/sample-y/,Direct,20,18,15,14,0,0
+20260423,/sample-y/,Organic Search,98,84,56,58,0,0
+20260423,/sample-y/,Organic Social,57,50,36,29,0,0
+20260423,/sample-y/,Referral,14,13,11,9,0,0
+20260423,/sample-y/,Unassigned,4,4,4,4,0,0
+20260424,/sample-x/,Direct,18,17,10,9,0,0
+20260424,/sample-x/,Organic Search,91,80,48,48,0,0
+20260424,/sample-x/,Organic Social,54,48,33,22,0,0
+20260424,/sample-x/,Referral,15,11,9,10,0,0
+20260424,/sample-x/,Unassigned,4,3,1,2,0,0
+20260424,/sample-y/,Direct,19,17,11,11,0,0
+20260424,/sample-y/,Organic Search,81,72,46,45,0,0
+20260424,/sample-y/,Organic Social,40,36,25,21,0,0
+20260424,/sample-y/,Referral,37,33,21,17,0,0
+20260424,/sample-y/,Unassigned,8,8,6,2,0,0
+20260425,/sample-x/,Direct,27,22,13,15,0,0
+20260425,/sample-x/,Organic Search,51,46,25,29,0,0
+20260425,/sample-x/,Organic Social,21,20,15,13,0,0
+20260425,/sample-x/,Referral,14,11,7,12,0,0
+20260425,/sample-x/,Unassigned,7,6,3,2,0,0
+20260425,/sample-y/,Direct,15,15,8,10,0,0
+20260425,/sample-y/,Organic Search,50,44,30,29,0,0
+20260425,/sample-y/,Organic Social,36,31,20,19,0,0
+20260425,/sample-y/,Referral,8,7,5,4,0,0
+20260425,/sample-y/,Unassigned,4,4,2,1,0,0
+20260426,/sample-x/,Direct,8,6,4,5,0,0
+20260426,/sample-x/,Organic Search,73,70,43,37,0,0
+20260426,/sample-x/,Organic Social,27,23,14,13,0,0
+20260426,/sample-x/,Referral,9,7,3,4,0,0
+20260426,/sample-x/,Unassigned,9,7,4,3,0,0
+20260426,/sample-y/,Direct,22,17,11,14,0,0
+20260426,/sample-y/,Organic Search,55,50,32,29,0,0
+20260426,/sample-y/,Organic Social,40,36,23,21,0,0
+20260426,/sample-y/,Referral,10,9,7,8,0,0
+20260426,/sample-y/,Unassigned,8,7,3,6,0,0
+20260427,/sample-x/,Direct,15,14,11,8,0,0
+20260427,/sample-x/,Organic Search,80,70,46,48,0,0
+20260427,/sample-x/,Organic Social,30,26,18,18,0,0
+20260427,/sample-x/,Referral,26,22,17,20,0,0
+20260427,/sample-x/,Unassigned,6,6,3,1,0,0
+20260427,/sample-y/,Direct,37,33,22,15,0,0
+20260427,/sample-y/,Organic Search,86,81,52,44,0,0
+20260427,/sample-y/,Organic Social,26,26,15,14,0,0
+20260427,/sample-y/,Referral,32,30,24,15,0,0
+20260427,/sample-y/,Unassigned,4,4,3,3,0,0
+20260428,/sample-x/,Direct,22,20,12,11,0,0
+20260428,/sample-x/,Organic Search,64,58,39,34,0,0
+20260428,/sample-x/,Organic Social,45,44,29,25,0,0
+20260428,/sample-x/,Referral,15,13,5,9,0,0
+20260428,/sample-x/,Unassigned,10,10,7,6,0,0
+20260428,/sample-y/,Direct,23,17,9,15,0,0
+20260428,/sample-y/,Organic Search,60,54,41,30,0,0
+20260428,/sample-y/,Organic Social,51,45,22,28,0,0
+20260428,/sample-y/,Referral,33,32,19,17,0,0
+20260428,/sample-y/,Unassigned,15,14,8,7,0,0
+20260429,/sample-x/,Direct,34,28,17,18,0,0
+20260429,/sample-x/,Organic Search,65,56,37,37,0,0
+20260429,/sample-x/,Organic Social,42,35,28,24,0,0
+20260429,/sample-x/,Referral,39,35,24,23,0,0
+20260429,/sample-x/,Unassigned,12,11,7,7,0,0
+20260429,/sample-y/,Direct,23,23,15,13,0,0
+20260429,/sample-y/,Organic Search,77,72,46,34,0,0
+20260429,/sample-y/,Organic Social,31,26,17,13,0,0
+20260429,/sample-y/,Referral,18,16,11,11,0,0
+20260429,/sample-y/,Unassigned,4,3,2,2,0,0
+20260430,/sample-x/,Direct,35,32,23,18,0,0
+20260430,/sample-x/,Organic Search,105,94,65,63,0,0
+20260430,/sample-x/,Organic Social,34,31,21,22,0,0
+20260430,/sample-x/,Referral,24,21,14,12,0,0
+20260430,/sample-x/,Unassigned,14,13,11,10,0,0
+20260430,/sample-y/,Direct,19,18,12,12,0,0
+20260430,/sample-y/,Organic Search,73,65,46,36,0,0
+20260430,/sample-y/,Organic Social,44,40,29,27,0,0
+20260430,/sample-y/,Referral,13,12,10,5,0,0
+20260430,/sample-y/,Unassigned,6,5,5,3,0,0
+20260501,/sample-x/,Direct,195,168,121,111,50,6
+20260501,/sample-x/,Organic Search,587,520,329,325,126,26
+20260501,/sample-x/,Organic Social,241,211,148,127,30,8
+20260501,/sample-x/,Paid Search,434,390,248,246,104,21
+20260501,/sample-x/,Paid Social,824,736,464,446,108,22
+20260501,/sample-x/,Referral,130,119,84,67,35,11
+20260501,/sample-x/,Unassigned,70,59,39,42,6,0
+20260501,/sample-y/,Direct,38,32,15,22,0,0
+20260501,/sample-y/,Organic Search,122,110,72,64,0,0
+20260501,/sample-y/,Organic Social,36,27,17,15,0,0
+20260501,/sample-y/,Referral,15,15,11,7,0,0
+20260501,/sample-y/,Unassigned,13,11,8,6,0,0
+20260502,/sample-x/,Direct,159,138,95,78,40,6
+20260502,/sample-x/,Organic Search,322,285,191,178,82,18
+20260502,/sample-x/,Organic Social,179,156,109,95,21,3
+20260502,/sample-x/,Paid Search,328,287,181,181,83,13
+20260502,/sample-x/,Paid Social,600,529,334,354,71,20
+20260502,/sample-x/,Referral,63,55,31,39,21,5
+20260502,/sample-x/,Unassigned,41,37,24,20,3,1
+20260502,/sample-y/,Direct,14,12,7,10,0,0
+20260502,/sample-y/,Organic Search,57,50,27,25,0,0
+20260502,/sample-y/,Organic Social,27,23,12,16,0,0
+20260502,/sample-y/,Referral,12,11,9,4,0,0
+20260502,/sample-y/,Unassigned,5,3,1,3,0,0
+20260503,/sample-x/,Direct,145,131,87,80,41,8
+20260503,/sample-x/,Organic Search,356,319,203,201,64,10
+20260503,/sample-x/,Organic Social,92,78,49,47,13,0
+20260503,/sample-x/,Paid Search,265,239,148,143,76,15
+20260503,/sample-x/,Paid Social,445,387,281,226,63,10
+20260503,/sample-x/,Referral,93,83,58,56,17,5
+20260503,/sample-x/,Unassigned,29,25,14,19,6,1
+20260503,/sample-y/,Direct,21,17,10,11,0,0
+20260503,/sample-y/,Organic Search,51,44,24,26,0,0
+20260503,/sample-y/,Organic Social,21,21,13,12,0,0
+20260503,/sample-y/,Referral,15,15,11,6,0,0
+20260503,/sample-y/,Unassigned,6,6,4,4,0,0
+20260504,/sample-x/,Direct,153,137,98,83,43,5
+20260504,/sample-x/,Organic Search,379,332,208,208,72,10
+20260504,/sample-x/,Organic Social,154,133,100,78,16,1
+20260504,/sample-x/,Paid Search,277,232,158,149,71,19
+20260504,/sample-x/,Paid Social,615,548,361,351,76,11
+20260504,/sample-x/,Referral,97,82,53,53,22,5
+20260504,/sample-x/,Unassigned,27,24,14,14,5,1
+20260504,/sample-y/,Direct,18,15,10,10,0,0
+20260504,/sample-y/,Organic Search,60,54,32,30,0,0
+20260504,/sample-y/,Organic Social,44,39,28,24,0,0
+20260504,/sample-y/,Referral,19,16,7,12,0,0
+20260504,/sample-y/,Unassigned,8,7,5,7,0,0
+20260505,/sample-x/,Direct,106,94,65,57,27,5
+20260505,/sample-x/,Organic Search,374,317,201,209,69,11
+20260505,/sample-x/,Organic Social,96,82,53,50,13,4
+20260505,/sample-x/,Paid Search,313,284,185,179,68,11
+20260505,/sample-x/,Paid Social,460,395,268,250,76,14
+20260505,/sample-x/,Referral,108,93,66,57,29,6
+20260505,/sample-x/,Unassigned,31,28,13,20,4,2
+20260505,/sample-y/,Direct,22,21,10,13,0,0
+20260505,/sample-y/,Organic Search,43,38,23,19,0,0
+20260505,/sample-y/,Organic Social,38,34,25,14,0,0
+20260505,/sample-y/,Referral,21,18,15,8,0,0
+20260505,/sample-y/,Unassigned,6,5,3,4,0,0
+20260506,/sample-x/,Direct,151,127,80,88,44,6
+20260506,/sample-x/,Organic Search,285,254,164,169,50,11
+20260506,/sample-x/,Organic Social,150,137,79,87,20,2
+20260506,/sample-x/,Paid Search,255,216,133,140,68,13
+20260506,/sample-x/,Paid Social,521,453,276,271,73,12
+20260506,/sample-x/,Referral,73,66,43,44,23,4
+20260506,/sample-x/,Unassigned,26,25,16,15,6,1
+20260506,/sample-y/,Direct,35,31,20,24,0,0
+20260506,/sample-y/,Organic Search,41,35,20,23,0,0
+20260506,/sample-y/,Organic Social,17,14,13,7,0,0
+20260506,/sample-y/,Referral,22,18,15,10,0,0
+20260506,/sample-y/,Unassigned,8,8,5,5,0,0
+20260507,/sample-x/,Direct,68,58,34,36,19,2
+20260507,/sample-x/,Organic Search,271,233,158,155,45,4
+20260507,/sample-x/,Organic Social,112,102,60,61,14,1
+20260507,/sample-x/,Paid Search,224,196,133,132,51,6
+20260507,/sample-x/,Paid Social,431,377,238,246,44,8
+20260507,/sample-x/,Referral,107,92,66,64,32,8
+20260507,/sample-x/,Unassigned,36,32,20,23,4,0
+20260507,/sample-y/,Direct,26,24,10,15,0,0
+20260507,/sample-y/,Organic Search,70,60,34,39,0,0
+20260507,/sample-y/,Organic Social,27,24,16,17,0,0
+20260507,/sample-y/,Referral,30,28,19,20,0,0
+20260507,/sample-y/,Unassigned,10,10,5,4,0,0
+20260508,/sample-x/,Direct,87,74,50,49,24,3
+20260508,/sample-x/,Organic Search,189,177,113,98,33,3
+20260508,/sample-x/,Organic Social,227,195,134,131,24,5
+20260508,/sample-x/,Paid Search,270,239,157,142,72,12
+20260508,/sample-x/,Paid Social,419,376,246,220,54,10
+20260508,/sample-x/,Referral,60,53,36,37,18,5
+20260508,/sample-x/,Unassigned,31,28,19,15,0,0
+20260508,/sample-y/,Direct,20,20,13,11,0,0
+20260508,/sample-y/,Organic Search,68,60,34,34,0,0
+20260508,/sample-y/,Organic Social,35,29,20,17,0,0
+20260508,/sample-y/,Referral,21,19,9,11,0,0
+20260508,/sample-y/,Unassigned,16,15,6,8,0,0
+20260509,/sample-x/,Direct,32,29,16,20,11,3
+20260509,/sample-x/,Organic Search,187,158,102,109,32,5
+20260509,/sample-x/,Organic Social,83,78,50,37,3,1
+20260509,/sample-x/,Paid Search,191,169,108,112,51,6
+20260509,/sample-x/,Paid Social,279,242,158,159,39,9
+20260509,/sample-x/,Referral,48,45,27,25,14,1
+20260509,/sample-x/,Unassigned,22,21,12,15,5,1
+20260509,/sample-y/,Direct,13,12,10,6,0,0
+20260509,/sample-y/,Organic Search,51,44,31,26,0,0
+20260509,/sample-y/,Organic Social,18,15,9,4,0,0
+20260509,/sample-y/,Referral,14,12,8,7,0,0
+20260509,/sample-y/,Unassigned,5,5,3,3,0,0
+20260510,/sample-x/,Direct,62,54,34,36,17,2
+20260510,/sample-x/,Organic Search,167,153,98,96,30,4
+20260510,/sample-x/,Organic Social,87,80,50,40,8,2
+20260510,/sample-x/,Paid Search,172,159,102,90,31,7
+20260510,/sample-x/,Paid Social,276,248,156,145,41,6
+20260510,/sample-x/,Referral,34,31,22,23,8,2
+20260510,/sample-x/,Unassigned,25,21,17,11,4,1
+20260510,/sample-y/,Direct,15,13,6,9,0,0
+20260510,/sample-y/,Organic Search,71,66,44,41,0,0
+20260510,/sample-y/,Organic Social,38,37,19,16,0,0
+20260510,/sample-y/,Referral,14,14,10,7,0,0
+20260510,/sample-y/,Unassigned,7,5,4,4,0,0
+20260511,/sample-x/,Direct,78,70,39,47,22,4
+20260511,/sample-x/,Organic Search,187,167,108,98,46,11
+20260511,/sample-x/,Organic Social,186,162,112,88,27,3
+20260511,/sample-x/,Paid Search,220,195,136,124,58,9
+20260511,/sample-x/,Paid Social,390,341,225,215,44,9
+20260511,/sample-x/,Referral,52,46,28,28,9,4
+20260511,/sample-x/,Unassigned,17,14,8,11,2,0
+20260511,/sample-y/,Direct,17,16,10,9,0,0
+20260511,/sample-y/,Organic Search,79,72,44,50,0,0
+20260511,/sample-y/,Organic Social,25,24,14,15,0,0
+20260511,/sample-y/,Referral,39,37,26,20,0,0
+20260511,/sample-y/,Unassigned,8,5,2,4,0,0
+20260512,/sample-x/,Direct,99,86,54,58,30,6
+20260512,/sample-x/,Organic Search,249,227,149,128,49,9
+20260512,/sample-x/,Organic Social,75,69,39,40,7,1
+20260512,/sample-x/,Paid Search,152,134,94,84,36,10
+20260512,/sample-x/,Paid Social,328,290,193,167,32,5
+20260512,/sample-x/,Referral,57,51,35,29,16,3
+20260512,/sample-x/,Unassigned,23,22,13,11,4,0
+20260512,/sample-y/,Direct,32,30,19,19,0,0
+20260512,/sample-y/,Organic Search,86,77,53,48,0,0
+20260512,/sample-y/,Organic Social,60,56,36,37,0,0
+20260512,/sample-y/,Referral,31,29,19,17,0,0
+20260512,/sample-y/,Unassigned,16,16,12,9,0,0
+20260513,/sample-x/,Direct,69,64,45,45,23,4
+20260513,/sample-x/,Organic Search,223,197,124,123,41,12
+20260513,/sample-x/,Organic Social,129,116,74,71,10,1
+20260513,/sample-x/,Paid Search,190,165,102,98,54,8
+20260513,/sample-x/,Paid Social,378,331,227,219,47,7
+20260513,/sample-x/,Referral,72,62,42,32,13,4
+20260513,/sample-x/,Unassigned,29,26,18,19,2,0
+20260513,/sample-y/,Direct,28,26,14,16,0,0
+20260513,/sample-y/,Organic Search,94,89,49,47,0,0
+20260513,/sample-y/,Organic Social,36,33,19,15,0,0
+20260513,/sample-y/,Referral,31,26,20,13,0,0
+20260513,/sample-y/,Unassigned,9,8,7,6,0,0
+20260514,/sample-x/,Direct,52,45,32,20,15,5
+20260514,/sample-x/,Organic Search,213,193,119,129,55,13
+20260514,/sample-x/,Organic Social,118,104,71,57,12,0
+20260514,/sample-x/,Paid Search,256,232,143,143,57,11
+20260514,/sample-x/,Paid Social,388,343,206,209,57,12
+20260514,/sample-x/,Referral,69,62,45,37,21,3
+20260514,/sample-x/,Unassigned,21,21,14,16,2,0
+20260514,/sample-y/,Direct,24,22,14,14,0,0
+20260514,/sample-y/,Organic Search,77,66,42,36,0,0
+20260514,/sample-y/,Organic Social,27,24,14,12,0,0
+20260514,/sample-y/,Referral,16,11,6,10,0,0
+20260514,/sample-y/,Unassigned,8,7,5,4,0,0
+20260515,/sample-x/,Direct,71,62,41,44,13,1
+20260515,/sample-x/,Organic Search,385,341,227,212,76,16
+20260515,/sample-x/,Organic Social,94,82,49,46,11,5
+20260515,/sample-x/,Paid Search,197,173,114,111,48,10
+20260515,/sample-x/,Paid Social,354,293,191,221,42,6
+20260515,/sample-x/,Referral,71,64,40,42,14,4
+20260515,/sample-x/,Unassigned,19,16,13,9,3,0
+20260515,/sample-y/,Direct,31,26,16,15,0,0
+20260515,/sample-y/,Organic Search,30,24,17,12,0,0
+20260515,/sample-y/,Organic Social,27,23,16,15,0,0
+20260515,/sample-y/,Referral,31,30,17,19,0,0
+20260515,/sample-y/,Unassigned,8,6,4,4,0,0
+20260516,/sample-x/,Direct,39,31,20,23,11,2
+20260516,/sample-x/,Organic Search,138,120,87,70,25,3
+20260516,/sample-x/,Organic Social,44,39,31,23,6,1
+20260516,/sample-x/,Paid Search,122,108,73,74,27,4
+20260516,/sample-x/,Paid Social,286,253,154,156,32,9
+20260516,/sample-x/,Referral,36,28,19,24,4,0
+20260516,/sample-x/,Unassigned,5,5,4,2,2,0
+20260516,/sample-y/,Direct,20,17,9,12,0,0
+20260516,/sample-y/,Organic Search,60,57,38,31,0,0
+20260516,/sample-y/,Organic Social,31,29,18,16,0,0
+20260516,/sample-y/,Referral,25,24,16,13,0,0
+20260516,/sample-y/,Unassigned,3,3,1,2,0,0
+20260517,/sample-x/,Direct,78,71,48,42,15,4
+20260517,/sample-x/,Organic Search,180,163,98,101,53,13
+20260517,/sample-x/,Organic Social,77,68,44,42,13,1
+20260517,/sample-x/,Paid Search,156,139,97,88,35,8
+20260517,/sample-x/,Paid Social,242,212,127,126,29,5
+20260517,/sample-x/,Referral,43,39,24,23,21,0
+20260517,/sample-x/,Unassigned,28,27,17,18,3,0
+20260517,/sample-y/,Direct,16,13,12,11,0,0
+20260517,/sample-y/,Organic Search,36,34,23,23,0,0
+20260517,/sample-y/,Organic Social,15,11,8,9,0,0
+20260517,/sample-y/,Referral,12,11,10,6,0,0
+20260517,/sample-y/,Unassigned,6,5,3,3,0,0
+20260518,/sample-x/,Direct,66,58,42,40,19,4
+20260518,/sample-x/,Organic Search,184,168,107,95,41,10
+20260518,/sample-x/,Organic Social,115,100,61,63,17,5
+20260518,/sample-x/,Paid Search,207,179,113,110,57,7
+20260518,/sample-x/,Paid Social,338,296,196,189,42,6
+20260518,/sample-x/,Referral,70,56,32,45,15,1
+20260518,/sample-x/,Unassigned,27,23,12,13,1,0
+20260518,/sample-y/,Direct,29,26,18,17,0,0
+20260518,/sample-y/,Organic Search,58,49,27,25,0,0
+20260518,/sample-y/,Organic Social,39,35,22,27,0,0
+20260518,/sample-y/,Referral,33,28,16,21,0,0
+20260518,/sample-y/,Unassigned,18,15,10,10,0,0
+20260519,/sample-x/,Direct,76,65,36,37,15,4
+20260519,/sample-x/,Organic Search,196,175,122,103,43,8
+20260519,/sample-x/,Organic Social,133,119,85,76,23,6
+20260519,/sample-x/,Paid Search,167,147,97,94,39,9
+20260519,/sample-x/,Paid Social,275,233,139,143,33,5
+20260519,/sample-x/,Referral,58,47,38,33,16,3
+20260519,/sample-x/,Unassigned,23,23,13,13,1,0
+20260519,/sample-y/,Direct,18,14,11,11,0,0
+20260519,/sample-y/,Organic Search,68,65,46,42,0,0
+20260519,/sample-y/,Organic Social,39,34,28,23,0,0
+20260519,/sample-y/,Referral,19,16,12,10,0,0
+20260519,/sample-y/,Unassigned,1,1,0,1,0,0
+20260520,/sample-x/,Direct,53,42,25,31,15,1
+20260520,/sample-x/,Organic Search,327,281,197,170,52,12
+20260520,/sample-x/,Organic Social,99,88,56,54,16,5
+20260520,/sample-x/,Paid Search,174,153,87,87,46,4
+20260520,/sample-x/,Paid Social,325,293,186,167,49,6
+20260520,/sample-x/,Referral,71,59,40,39,13,2
+20260520,/sample-x/,Unassigned,16,15,8,8,2,0
+20260520,/sample-y/,Direct,24,21,14,13,0,0
+20260520,/sample-y/,Organic Search,70,61,44,37,0,0
+20260520,/sample-y/,Organic Social,43,38,29,22,0,0
+20260520,/sample-y/,Referral,21,16,10,13,0,0
+20260520,/sample-y/,Unassigned,6,5,3,4,0,0
+20260521,/sample-x/,Direct,49,47,31,29,10,0
+20260521,/sample-x/,Organic Search,252,220,136,137,66,15
+20260521,/sample-x/,Organic Social,117,104,60,58,13,1
+20260521,/sample-x/,Paid Search,200,175,124,104,55,8
+20260521,/sample-x/,Paid Social,341,293,183,187,55,12
+20260521,/sample-x/,Referral,61,53,30,33,23,7
+20260521,/sample-x/,Unassigned,28,26,12,17,5,1
+20260521,/sample-y/,Direct,41,36,20,23,0,0
+20260521,/sample-y/,Organic Search,98,88,67,56,0,0
+20260521,/sample-y/,Organic Social,50,41,31,25,0,0
+20260521,/sample-y/,Referral,11,8,6,8,0,0
+20260521,/sample-y/,Unassigned,9,8,6,5,0,0
+20260522,/sample-x/,Direct,67,61,43,43,23,4
+20260522,/sample-x/,Organic Search,246,212,159,140,45,8
+20260522,/sample-x/,Organic Social,78,64,46,50,6,0
+20260522,/sample-x/,Paid Search,167,144,88,100,29,8
+20260522,/sample-x/,Paid Social,312,264,175,173,35,10
+20260522,/sample-x/,Referral,65,53,39,38,10,5
+20260522,/sample-x/,Unassigned,24,18,13,10,4,2
+20260522,/sample-y/,Direct,36,32,17,20,0,0
+20260522,/sample-y/,Organic Search,97,90,62,65,0,0
+20260522,/sample-y/,Organic Social,52,48,32,26,0,0
+20260522,/sample-y/,Referral,18,17,10,10,0,0
+20260522,/sample-y/,Unassigned,8,6,5,3,0,0
+20260523,/sample-x/,Direct,84,72,45,44,18,3
+20260523,/sample-x/,Organic Search,142,125,81,85,37,5
+20260523,/sample-x/,Organic Social,92,82,62,53,17,3
+20260523,/sample-x/,Paid Search,173,154,96,94,37,7
+20260523,/sample-x/,Paid Social,278,233,155,145,33,7
+20260523,/sample-x/,Referral,51,44,26,23,15,1
+20260523,/sample-x/,Unassigned,18,15,11,7,3,0
+20260523,/sample-y/,Direct,15,14,8,9,0,0
+20260523,/sample-y/,Organic Search,49,42,29,25,0,0
+20260523,/sample-y/,Organic Social,26,26,14,14,0,0
+20260523,/sample-y/,Referral,21,19,13,11,0,0
+20260523,/sample-y/,Unassigned,7,6,4,2,0,0
+20260524,/sample-x/,Direct,59,51,38,33,18,5
+20260524,/sample-x/,Organic Search,222,193,120,117,50,8
+20260524,/sample-x/,Organic Social,48,40,24,25,4,1
+20260524,/sample-x/,Paid Search,141,131,88,80,36,9
+20260524,/sample-x/,Paid Social,230,199,132,130,23,7
+20260524,/sample-x/,Referral,42,38,28,23,14,3
+20260524,/sample-x/,Unassigned,11,10,7,7,3,0
+20260524,/sample-y/,Direct,21,19,16,12,0,0
+20260524,/sample-y/,Organic Search,63,58,40,37,0,0
+20260524,/sample-y/,Organic Social,27,25,15,14,0,0
+20260524,/sample-y/,Referral,19,18,9,12,0,0
+20260524,/sample-y/,Unassigned,12,11,8,8,0,0
+20260525,/sample-x/,Direct,64,56,30,41,20,3
+20260525,/sample-x/,Organic Search,178,161,109,92,42,6
+20260525,/sample-x/,Organic Social,73,59,43,41,10,3
+20260525,/sample-x/,Paid Search,164,145,94,100,43,11
+20260525,/sample-x/,Paid Social,372,332,223,215,45,15
+20260525,/sample-x/,Referral,52,46,28,29,12,1
+20260525,/sample-x/,Unassigned,27,24,13,13,5,0
+20260525,/sample-y/,Direct,25,20,8,17,0,0
+20260525,/sample-y/,Organic Search,73,59,38,33,0,0
+20260525,/sample-y/,Organic Social,65,60,36,34,0,0
+20260525,/sample-y/,Referral,14,14,8,5,0,0
+20260525,/sample-y/,Unassigned,9,6,4,5,0,0
+20260526,/sample-x/,Direct,45,41,25,26,11,0
+20260526,/sample-x/,Organic Search,194,178,117,105,44,7
+20260526,/sample-x/,Organic Social,109,100,56,63,11,5
+20260526,/sample-x/,Paid Search,196,173,114,103,47,7
+20260526,/sample-x/,Paid Social,284,246,165,166,44,7
+20260526,/sample-x/,Referral,57,50,28,22,7,2
+20260526,/sample-x/,Unassigned,24,16,11,13,4,1
+20260526,/sample-y/,Direct,22,19,13,13,0,0
+20260526,/sample-y/,Organic Search,43,39,24,26,0,0
+20260526,/sample-y/,Organic Social,33,29,21,20,0,0
+20260526,/sample-y/,Referral,27,23,13,12,0,0
+20260526,/sample-y/,Unassigned,13,13,9,9,0,0
+20260527,/sample-x/,Direct,87,78,49,48,25,7
+20260527,/sample-x/,Organic Search,195,173,115,109,39,4
+20260527,/sample-x/,Organic Social,116,105,62,58,17,6
+20260527,/sample-x/,Paid Search,135,119,89,81,31,4
+20260527,/sample-x/,Paid Social,356,321,202,186,41,7
+20260527,/sample-x/,Referral,50,46,35,26,8,1
+20260527,/sample-x/,Unassigned,23,22,17,10,4,1
+20260527,/sample-y/,Direct,22,19,16,11,0,0
+20260527,/sample-y/,Organic Search,60,53,38,36,0,0
+20260527,/sample-y/,Organic Social,50,47,29,27,0,0
+20260527,/sample-y/,Referral,21,21,14,10,0,0
+20260527,/sample-y/,Unassigned,5,3,2,2,0,0
+20260528,/sample-x/,Direct,61,55,30,32,15,2
+20260528,/sample-x/,Organic Search,251,226,146,133,66,12
+20260528,/sample-x/,Organic Social,110,100,60,73,10,1
+20260528,/sample-x/,Paid Search,175,154,98,91,46,5
+20260528,/sample-x/,Paid Social,337,299,193,169,43,8
+20260528,/sample-x/,Referral,57,45,31,33,10,3
+20260528,/sample-x/,Unassigned,19,18,13,12,3,1
+20260528,/sample-y/,Direct,20,18,11,9,0,0
+20260528,/sample-y/,Organic Search,112,98,61,60,0,0
+20260528,/sample-y/,Organic Social,50,46,25,25,0,0
+20260528,/sample-y/,Referral,25,21,16,17,0,0
+20260528,/sample-y/,Unassigned,13,10,9,7,0,0
+20260529,/sample-x/,Direct,70,68,42,32,17,0
+20260529,/sample-x/,Organic Search,229,210,138,145,51,6
+20260529,/sample-x/,Organic Social,94,86,58,47,11,2
+20260529,/sample-x/,Paid Search,143,125,81,80,30,2
+20260529,/sample-x/,Paid Social,297,264,173,167,39,4
+20260529,/sample-x/,Referral,82,71,49,49,24,0
+20260529,/sample-x/,Unassigned,27,24,14,12,5,1
+20260529,/sample-y/,Direct,35,30,17,24,0,0
+20260529,/sample-y/,Organic Search,90,82,52,44,0,0
+20260529,/sample-y/,Organic Social,35,33,23,21,0,0
+20260529,/sample-y/,Referral,28,26,22,14,0,0
+20260529,/sample-y/,Unassigned,3,3,3,3,0,0
+20260530,/sample-x/,Direct,57,49,26,32,14,2
+20260530,/sample-x/,Organic Search,151,138,87,77,26,4
+20260530,/sample-x/,Organic Social,63,56,30,37,6,0
+20260530,/sample-x/,Paid Search,130,114,75,65,33,7
+20260530,/sample-x/,Paid Social,208,186,117,123,31,8
+20260530,/sample-x/,Referral,56,46,35,31,15,3
+20260530,/sample-x/,Unassigned,16,13,8,8,5,2
+20260530,/sample-y/,Direct,19,18,9,11,0,0
+20260530,/sample-y/,Organic Search,76,67,41,49,0,0
+20260530,/sample-y/,Organic Social,33,29,23,19,0,0
+20260530,/sample-y/,Referral,26,24,14,12,0,0
+20260530,/sample-y/,Unassigned,2,2,2,0,0,0
+20260531,/sample-x/,Direct,62,58,33,34,10,3
+20260531,/sample-x/,Organic Search,235,208,133,124,51,12
+20260531,/sample-x/,Organic Social,98,83,47,52,15,3
+20260531,/sample-x/,Paid Search,110,94,65,63,24,6
+20260531,/sample-x/,Paid Social,217,192,124,133,32,7
+20260531,/sample-x/,Referral,24,22,17,16,9,1
+20260531,/sample-x/,Unassigned,22,19,12,14,2,0
+20260531,/sample-y/,Direct,15,12,6,6,0,0
+20260531,/sample-y/,Organic Search,57,51,37,27,0,0
+20260531,/sample-y/,Organic Social,20,19,13,10,0,0
+20260531,/sample-y/,Referral,17,16,12,9,0,0
+20260531,/sample-y/,Unassigned,10,8,4,4,0,0
+20260601,/sample-x/,Direct,77,62,43,41,23,3
+20260601,/sample-x/,Organic Search,238,206,138,132,47,10
+20260601,/sample-x/,Organic Social,54,49,34,25,7,0
+20260601,/sample-x/,Paid Search,172,149,108,92,52,5
+20260601,/sample-x/,Paid Social,307,283,189,164,49,6
+20260601,/sample-x/,Referral,84,76,54,51,23,3
+20260601,/sample-x/,Unassigned,37,32,19,16,6,1
+20260601,/sample-y/,Direct,33,30,21,15,0,0
+20260601,/sample-y/,Organic Search,95,79,55,46,0,0
+20260601,/sample-y/,Organic Social,29,25,20,14,0,0
+20260601,/sample-y/,Referral,37,34,17,20,0,0
+20260601,/sample-y/,Unassigned,17,16,11,9,0,0
+20260602,/sample-x/,Direct,99,89,55,59,21,3
+20260602,/sample-x/,Organic Search,235,203,135,127,41,8
+20260602,/sample-x/,Organic Social,95,90,56,57,12,1
+20260602,/sample-x/,Paid Search,159,141,90,83,39,6
+20260602,/sample-x/,Paid Social,336,294,188,185,44,11
+20260602,/sample-x/,Referral,57,47,32,27,16,2
+20260602,/sample-x/,Unassigned,22,21,14,15,1,0
+20260602,/sample-y/,Direct,23,23,13,12,0,0
+20260602,/sample-y/,Organic Search,75,66,44,34,0,0
+20260602,/sample-y/,Organic Social,31,27,17,22,0,0
+20260602,/sample-y/,Referral,9,6,4,7,0,0
+20260602,/sample-y/,Unassigned,5,4,4,2,0,0
+20260603,/sample-x/,Direct,52,44,27,24,12,4
+20260603,/sample-x/,Organic Search,147,130,87,77,29,10
+20260603,/sample-x/,Organic Social,75,65,41,47,8,0
+20260603,/sample-x/,Paid Search,174,153,90,80,36,6
+20260603,/sample-x/,Paid Social,307,266,165,176,46,8
+20260603,/sample-x/,Referral,54,50,31,24,11,2
+20260603,/sample-x/,Unassigned,24,22,19,13,2,0
+20260603,/sample-y/,Direct,16,14,8,8,0,0
+20260603,/sample-y/,Organic Search,86,79,47,44,0,0
+20260603,/sample-y/,Organic Social,41,36,28,23,0,0
+20260603,/sample-y/,Referral,27,22,14,18,0,0
+20260603,/sample-y/,Unassigned,10,10,7,5,0,0
+20260604,/sample-x/,Direct,62,51,33,31,13,2
+20260604,/sample-x/,Organic Search,270,235,159,136,52,5
+20260604,/sample-x/,Organic Social,79,74,49,41,7,1
+20260604,/sample-x/,Paid Search,158,134,85,85,41,8
+20260604,/sample-x/,Paid Social,380,332,221,213,50,7
+20260604,/sample-x/,Referral,83,73,47,48,19,4
+20260604,/sample-x/,Unassigned,21,19,12,10,6,2
+20260604,/sample-y/,Direct,24,21,19,9,0,0
+20260604,/sample-y/,Organic Search,79,64,43,42,0,0
+20260604,/sample-y/,Organic Social,40,36,26,15,0,0
+20260604,/sample-y/,Referral,28,26,15,12,0,0
+20260604,/sample-y/,Unassigned,11,10,9,4,0,0
+20260605,/sample-x/,Direct,76,69,40,40,25,6
+20260605,/sample-x/,Organic Search,140,125,74,79,25,4
+20260605,/sample-x/,Organic Social,120,106,73,71,18,3
+20260605,/sample-x/,Paid Search,168,155,97,94,46,8
+20260605,/sample-x/,Paid Social,336,289,182,171,42,8
+20260605,/sample-x/,Referral,39,30,23,23,16,3
+20260605,/sample-x/,Unassigned,26,23,18,14,3,0
+20260605,/sample-y/,Direct,27,24,17,15,0,0
+20260605,/sample-y/,Organic Search,87,81,54,55,0,0
+20260605,/sample-y/,Organic Social,29,26,16,14,0,0
+20260605,/sample-y/,Referral,14,13,10,10,0,0
+20260605,/sample-y/,Unassigned,13,12,9,6,0,0
+20260606,/sample-x/,Direct,53,48,33,30,15,5
+20260606,/sample-x/,Organic Search,144,130,81,76,35,3
+20260606,/sample-x/,Organic Social,84,75,49,41,12,3
+20260606,/sample-x/,Paid Search,106,96,68,54,21,6
+20260606,/sample-x/,Paid Social,209,185,118,115,31,7
+20260606,/sample-x/,Referral,32,30,22,14,13,3
+20260606,/sample-x/,Unassigned,13,10,5,3,2,0
+20260606,/sample-y/,Direct,28,26,17,13,0,0
+20260606,/sample-y/,Organic Search,58,51,31,29,0,0
+20260606,/sample-y/,Organic Social,35,30,22,21,0,0
+20260606,/sample-y/,Referral,19,18,13,11,0,0
+20260606,/sample-y/,Unassigned,3,3,3,2,0,0
+20260607,/sample-x/,Direct,40,32,20,20,11,1
+20260607,/sample-x/,Organic Search,258,230,148,160,48,8
+20260607,/sample-x/,Organic Social,59,54,35,35,9,0
+20260607,/sample-x/,Paid Search,132,111,66,74,33,5
+20260607,/sample-x/,Paid Social,281,247,147,159,37,5
+20260607,/sample-x/,Referral,55,45,31,28,14,4
+20260607,/sample-x/,Unassigned,17,16,9,12,1,0
+20260607,/sample-y/,Direct,10,10,6,8,0,0
+20260607,/sample-y/,Organic Search,94,82,52,54,0,0
+20260607,/sample-y/,Organic Social,22,19,14,11,0,0
+20260607,/sample-y/,Referral,14,12,8,7,0,0
+20260607,/sample-y/,Unassigned,4,4,4,4,0,0
+20260608,/sample-x/,Direct,77,69,42,39,22,6
+20260608,/sample-x/,Organic Search,190,163,113,101,31,10
+20260608,/sample-x/,Organic Social,106,92,48,60,23,1
+20260608,/sample-x/,Paid Search,142,118,76,86,32,4
+20260608,/sample-x/,Paid Social,333,284,180,159,49,10
+20260608,/sample-x/,Referral,34,29,22,18,11,4
+20260608,/sample-x/,Unassigned,31,30,22,19,5,0
+20260608,/sample-y/,Direct,18,17,9,8,0,0
+20260608,/sample-y/,Organic Search,95,80,53,47,0,0
+20260608,/sample-y/,Organic Social,62,54,36,34,0,0
+20260608,/sample-y/,Referral,20,17,9,13,0,0
+20260608,/sample-y/,Unassigned,9,8,6,4,0,0
+20260609,/sample-x/,Direct,64,57,32,38,21,3
+20260609,/sample-x/,Organic Search,230,202,121,139,46,6
+20260609,/sample-x/,Organic Social,138,123,73,78,17,4
+20260609,/sample-x/,Paid Search,160,139,89,90,36,6
+20260609,/sample-x/,Paid Social,416,372,250,206,49,6
+20260609,/sample-x/,Referral,52,45,31,25,15,3
+20260609,/sample-x/,Unassigned,19,16,10,13,0,0
+20260609,/sample-y/,Direct,41,32,20,23,0,0
+20260609,/sample-y/,Organic Search,76,65,40,42,0,0
+20260609,/sample-y/,Organic Social,45,44,25,28,0,0
+20260609,/sample-y/,Referral,34,29,21,23,0,0
+20260609,/sample-y/,Unassigned,11,10,6,4,0,0
+20260610,/sample-x/,Direct,74,62,33,43,22,2
+20260610,/sample-x/,Organic Search,211,185,123,122,53,12
+20260610,/sample-x/,Organic Social,111,96,55,58,10,2
+20260610,/sample-x/,Paid Search,177,153,96,102,39,7
+20260610,/sample-x/,Paid Social,395,348,212,214,48,6
+20260610,/sample-x/,Referral,33,26,19,16,7,1
+20260610,/sample-x/,Unassigned,24,20,11,11,4,0
+20260610,/sample-y/,Direct,30,26,19,16,0,0
+20260610,/sample-y/,Organic Search,72,69,48,42,0,0
+20260610,/sample-y/,Organic Social,34,31,18,20,0,0
+20260610,/sample-y/,Referral,16,15,9,9,0,0
+20260610,/sample-y/,Unassigned,3,1,1,1,0,0

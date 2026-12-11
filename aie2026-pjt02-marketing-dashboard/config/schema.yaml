@@ -1,0 +1,235 @@
+# 取り込むデータの定義（列名の対応表と検証ルール）
+#
+# 発注者の提供ダミーデータ（PJT02_ダミーデータ_受講生配布用）の列名に合わせています。
+# 列名が違うファイルは、aliases に列名を足すだけで取り込めます（プログラムの変更は不要）。
+
+datasets:
+  ga4:
+    label: 流入・キーイベント（GA4形式）
+    file_name: ga4_daily.csv
+    description: LPごと・流入チャネルごとの日次のセッション数とキーイベント数（GA4 Data API の列名）
+    columns:
+      date:
+        label: 日付
+        type: date
+        aliases: [日付, Date]
+      landing_page:
+        label: ランディングページ
+        type: str
+        aliases: [landingPage, ランディング ページ, ランディングページ, LP]
+      channel:
+        label: 流入チャネル
+        type: channel
+        aliases: [sessionDefaultChannelGroup, セッションのデフォルト チャネル グループ, チャネル]
+      sessions:
+        label: セッション数（LP到達）
+        type: int
+        min: 0
+        aliases: [セッション, セッション数]
+      total_users:
+        label: ユーザー数
+        type: int
+        min: 0
+        required: false
+        aliases: [totalUsers, 総ユーザー数, ユーザー数]
+      new_users:
+        label: 新規ユーザー数
+        type: int
+        min: 0
+        required: false
+        aliases: [newUsers, 新規ユーザー数]
+      engaged_sessions:
+        label: エンゲージメントのあったセッション数
+        type: int
+        min: 0
+        required: false
+        aliases: [engagedSessions, エンゲージのあったセッション数]
+      form_starts:
+        label: 申込ボタンのクリック数
+        type: int
+        min: 0
+        aliases: [keyEvents_form_start, 申込フォームへの遷移, form_start]
+      ga4_submits:
+        label: 本申込（GA4計測）
+        type: int
+        min: 0
+        aliases: [keyEvents_application_submit, 申込完了, application_submit]
+    unique_key: [date, landing_page, channel]
+    checks:
+      - {kind: le, left: engaged_sessions, right: sessions, level: warning}
+      - {kind: le, left: form_starts, right: sessions, level: warning}
+      - {kind: le, left: ga4_submits, right: form_starts, level: warning}
+
+  ads:
+    label: 広告の実績
+    file_name: ads_daily.csv
+    description: 広告媒体・キャンペーンごとの日次の表示回数・クリック数・費用
+    columns:
+      date:
+        label: 日付
+        type: date
+        aliases: [日付, Day]
+      platform:
+        label: 広告媒体
+        type: platform
+        aliases: [媒体, 広告媒体]
+      campaign_name:
+        label: キャンペーン名
+        type: str
+        aliases: [キャンペーン, キャンペーン名, Campaign]
+      course_id:
+        label: 講座ID
+        type: str
+        aliases: [講座ID]
+      term_id:
+        label: 募集回ID
+        type: str
+        aliases: [募集回ID, 募集回]
+      impressions:
+        label: 表示回数
+        type: int
+        min: 0
+        aliases: [表示回数, インプレッション, Impressions]
+      clicks:
+        label: クリック数
+        type: int
+        min: 0
+        aliases: [クリック, クリック数, Clicks]
+      cost_jpy:
+        label: 費用（円）
+        type: float
+        min: 0
+        aliases: [費用, 費用（円）, 広告費, Cost]
+      platform_conversions:
+        label: 媒体が報告したコンバージョン数
+        type: int
+        min: 0
+        required: false
+        aliases: [コンバージョン, Conversions]
+    unique_key: [date, platform, campaign_name]
+    checks:
+      - {kind: le, left: clicks, right: impressions, level: warning}
+
+  applications:
+    label: 申込の実績
+    file_name: applications_daily.csv
+    description: 申込システム（Omnicampus）に記録された日次の本申込数（実数）
+    columns:
+      date:
+        label: 申込日
+        type: date
+        aliases: [日付, 申込日]
+      course_id:
+        label: 講座ID
+        type: str
+        aliases: [講座ID]
+      term_id:
+        label: 募集回ID
+        type: str
+        aliases: [募集回ID, 募集回]
+      applications:
+        label: 本申込数
+        type: int
+        min: 0
+        aliases: [本申込数, 申込数]
+    unique_key: [date, term_id]
+
+  course_master:
+    label: 講座目標マスタ
+    file_name: course_master.csv
+    description: 講座・募集回ごとの募集期間・目標申込数・広告予算
+    columns:
+      course_id:
+        label: 講座ID
+        type: str
+        aliases: [講座ID]
+      course_name:
+        label: 講座名
+        type: str
+        aliases: [講座名]
+      landing_page:
+        label: LPのパス
+        type: str
+        aliases: [LP, ランディングページ]
+      term_id:
+        label: 募集回ID
+        type: str
+        aliases: [募集回ID]
+      term_name:
+        label: 募集回の名称
+        type: str
+        required: false
+        aliases: [募集回名]
+      recruitment_start:
+        label: 募集開始日
+        type: date
+        aliases: [募集開始日]
+      recruitment_end:
+        label: 募集終了日
+        type: date
+        aliases: [募集終了日, 締切日]
+      course_start:
+        label: 開講日
+        type: date
+        required: false
+        aliases: [開講日]
+      target_applications:
+        label: 目標申込数
+        type: int
+        min: 1
+        aliases: [目標申込数, 目標]
+      ad_budget_jpy:
+        label: 広告予算（円）
+        type: float
+        min: 0
+        required: false
+        aliases: [広告予算]
+    unique_key: [term_id]
+    checks:
+      - {kind: le, left: recruitment_start, right: recruitment_end, level: error}
+
+# 流入チャネルの表記ゆれ → 正式名（GA4 のデフォルト チャネル グループ）
+channels:
+  Organic Search: [自然検索, オーガニック検索]
+  Paid Search: [検索広告, リスティング広告]
+  Organic Social: [SNS（自然）, オーガニックソーシャル]
+  Paid Social: [SNS広告, ソーシャル広告]
+  Direct: [直接, ダイレクト, "(direct)"]
+  Referral: [参照, 参照元サイト]
+  Email: [メール]
+  Display: [ディスプレイ広告]
+  Unassigned: [不明, "(not set)", 未割り当て]
+
+# 広告媒体 → 流入チャネル（提供データの README に従う）
+platforms:
+  Google広告: {channel: Paid Search, aliases: [Google Ads, Google 広告]}
+  Meta広告: {channel: Paid Social, aliases: [Meta Ads, Facebook広告, Instagram広告]}
+  X広告: {channel: Paid Social, aliases: [X Ads, Twitter広告]}
+
+# 画面の表示名（日本語）と表示順
+channel_labels:
+  Organic Search: 自然検索
+  Paid Search: 検索広告
+  Organic Social: SNS（自然）
+  Paid Social: SNS広告
+  Direct: 直接
+  Referral: 参照元サイト
+  Unassigned: 未分類
+  Email: メール
+  Display: ディスプレイ広告
+
+# 判定のしきい値（運用しながら調整できる）
+# 値は scripts/evaluate_alerts.py で、提供データに異常を注入して選んだ（docs/eval/alerts_eval.md）
+thresholds:
+  pace_ok: 0.95              # 予定ペース比がこれ以上なら「順調」（= 1 − e。e は着地予測の誤差の90パーセンタイル 5%。docs/eval/forecast.md）
+  pace_warn: 0.90            # これ以上なら「注意」、未満なら「遅れ」（= 1 − 2e）
+  cusum_k: 0.5               # 1日あたり、通常のばらつきの何倍までの下振れを許すか（小さいほど敏感）
+  cusum_h: 5.0               # 下振れの積み上げがこの値を超えたら知らせる（大きいほど慎重）
+  alert_recent_days: 7
+  alert_baseline_days: 28
+  alert_min_baseline_days: 10
+  alert_min_expected: 5      # 直近7日の期待件数がこれ未満なら判定しない
+  alert_session_ratio: 0.5   # 直近7日の1日平均セッションが通常のこの比率以下なら急減
+  alert_min_daily_sessions: 20
+  alert_cpc_ratio: 1.5       # 直近7日のクリック単価が通常のこの倍率以上なら高騰
+  budget_over_ratio: 1.10    # 経過日数の割合に比べて予算の消化がこの倍率を超えたら注意

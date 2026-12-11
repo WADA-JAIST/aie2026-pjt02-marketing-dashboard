@@ -1,0 +1,4 @@
+course_id,course_name,landing_page,term_id,term_name,recruitment_start,recruitment_end,course_start,target_applications,ad_budget_jpy
+C901,サンプル講座X,/sample-x/,X-2026S,2026 Spring,2026-01-10,2026-03-10,2026-04-01,4000,2000000
+C901,サンプル講座X,/sample-x/,X-2026U,2026 Summer,2026-05-01,2026-06-30,2026-07-15,4200,2100000
+C902,サンプル講座Y,/sample-y/,Y-2026S,2026 Spring,2026-02-01,2026-04-15,2026-05-01,3000,1500000

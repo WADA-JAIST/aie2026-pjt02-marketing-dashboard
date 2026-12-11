@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>マーケ数値管理App 説明資料（AIE2026 最終課題 PJT02）</title>
+<!-- このファイルは build_deck.py が deck.html を作るための元です。{{ }} の所は評価結果の値に置き換わります。 -->
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root {
+    --ink: #191919; --ink2: #555; --ink3: #888; --line: #e3e3e3; --bg2: #f6f7f9;
+    --blue: #257de0; --blue-bg: #eaf2fc; --orange: #f47230; --gray: #9c9c9c;
+    --good: #0a8a1f; --good-bg: #e8f6ea; --warn: #9a6a00; --warn-bg: #fff6dc; --bad: #c62f30; --bad-bg: #fdecec;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "Noto Sans CJK JP", "Noto Sans JP", sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1280px; height: 720px; padding: 40px 60px 40px; position: relative; overflow: hidden; page-break-after: always; break-after: page; background: #fff; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-size: 15px; color: var(--blue); font-weight: 700; letter-spacing: .04em; margin-bottom: 4px; }
+  h1 { font-size: 29px; line-height: 1.35; margin: 0 0 6px; font-weight: 700; }
+  .lead { font-size: 17px; color: var(--ink2); margin: 0 0 16px; line-height: 1.6; }
+  .pageno { position: absolute; right: 60px; bottom: 18px; font-size: 12px; color: var(--ink3); }
+  p, li { font-size: 16.5px; line-height: 1.6; }
+  p { margin: 0 0 8px; }
+  ul, ol { margin: 0; padding-left: 1.3em; }
+  li { margin-bottom: 5px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; line-height: 1.5; }
+  th { background: var(--bg2); font-weight: 700; color: #333; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  table.tight th, table.tight td { padding: 6px 9px; font-size: 14px; }
+  .cols { display: flex; gap: 26px; }
+  .col { flex: 1; min-width: 0; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; background: #fff; }
+  .box.soft { background: var(--bg2); border-color: var(--bg2); }
+  .box h3 { margin: 0 0 8px; font-size: 17px; }
+  .note { font-size: 13.5px; color: var(--ink2); line-height: 1.6; }
+  .tag { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 2px 9px; border-radius: 999px; white-space: nowrap; }
+  .tag.good { color: var(--good); background: var(--good-bg); }
+  .tag.warn { color: var(--warn); background: var(--warn-bg); }
+  .tag.bad { color: var(--bad); background: var(--bad-bg); }
+  .tag.info { color: var(--blue); background: var(--blue-bg); }
+  .tag.gray { color: #555; background: #eee; }
+  .stat { border-radius: 10px; background: var(--bg2); padding: 16px 18px; }
+  .stat .label { font-size: 14px; color: var(--ink2); }
+  .stat .value { font-size: 32px; font-weight: 700; margin-top: 2px; line-height: 1.3; }
+  .stat .value small { font-size: 15px; font-weight: 400; color: var(--ink2); }
+  .stat .sub { font-size: 13.5px; color: var(--ink2); margin-top: 2px; }
+  img.shot { width: 100%; border: 1px solid var(--line); border-radius: 8px; display: block; }
+  img.fig { width: 100%; display: block; }
+  .cap { font-size: 13px; color: var(--ink2); margin: 4px 0 10px; }
+  .callout { border-left: 4px solid var(--blue); background: var(--blue-bg); padding: 10px 16px; border-radius: 0 8px 8px 0; font-size: 16px; line-height: 1.6; }
+  .callout.warn { border-left-color: #d59a00; background: var(--warn-bg); }
+  code { font-family: "Noto Sans Mono CJK JP", monospace; font-size: 13px; background: var(--bg2); padding: 1px 5px; border-radius: 4px; }
+  pre { font-family: "Noto Sans Mono CJK JP", monospace; font-size: 12.5px; background: var(--bg2); padding: 12px 14px; border-radius: 8px; line-height: 1.55; margin: 0; white-space: pre-wrap; }
+  table.grid { width: auto; font-size: 13px; }
+  table.grid td, table.grid th { padding: 5px 10px; text-align: center; border: 1px solid var(--line); }
+  table.grid td small { color: var(--ink2); }
+  table.grid td.out { color: #aaa; background: #fafafa; }
+  table.grid td.out small { color: #bbb; }
+  table.grid td.chosen { background: var(--blue-bg); outline: 2px solid var(--blue); font-weight: 700; }
+  .cover { display: flex; flex-direction: column; justify-content: center; padding: 70px 90px; background: linear-gradient(180deg, #fff 0%, #fff 62%, var(--blue-bg) 62%, var(--blue-bg) 100%); }
+  .cover .kicker { font-size: 18px; }
+  .cover h1 { font-size: 52px; margin: 8px 0 14px; }
+  .cover .sub { font-size: 22px; color: var(--ink2); line-height: 1.6; }
+  .cover .meta { margin-top: 70px; font-size: 17px; line-height: 1.9; }
+  svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙 -->
+<section class="slide cover">
+  <div class="kicker">AIエンジニアリング実践講座 2026 Autumn　最終課題　PJT02</div>
+  <h1>マーケ数値管理App</h1>
+  <div class="sub">講座 LP の募集の数値を1か所に集め、<br>目標の遅れとチャネルの悪化に早く気づけるダッシュボード</div>
+  <div class="meta">
+    WADA_JAIST
+  </div>
+</section>
+
+<!-- 2 要約 -->
+<section class="slide">
+  <div class="kicker">要約</div>
+  <h1>4種類のデータを1つにまとめ、遅れと悪化を自動で知らせる</h1>
+  <p class="lead">担当者は画面でファイルを選ぶだけで更新でき、確認すべきことが概要の画面に並びます。</p>
+  <div class="cols">
+    <div class="col" style="flex:1.05">
+      <div class="box">
+        <h3>作ったもの</h3>
+        <ul>
+          <li>流入・広告・申込・講座目標の4種類を、日付×講座×チャネルの1つの表に統合</li>
+          <li>終了した募集回の伸び方から、予定ペースと着地予測を計算</li>
+          <li>目標の遅れ、クリック率・完了率の低下、単価の高騰などを警告し、Slack にも送る</li>
+          <li>同じ講座の前回と、募集開始からの日数をそろえて比較</li>
+          <li>取り込み前の検証、講座・目標の画面からの追加と変更</li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:12px">D-2026A は予定ペースの 69.9%（遅れ）で、このままだと着地は約6,295件（目標 9,000件）です。<br>アプリはこれを概要の一番上と Slack で知らせます。</p>
+    </div>
+    <div class="col">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+        <div class="stat"><div class="label">悪化に3日以内に気づけた割合</div><div class="value">72<small>%</small></div><div class="sub">前週比で見る方法は 7%</div></div>
+        <div class="stat"><div class="label">着地予測の誤差（期間の20〜80%）</div><div class="value">2.4<small>%</small></div><div class="sub">直線のペースで伸ばすと 9.1%</div></div>
+        <div class="stat"><div class="label">Excel で別に計算した値との照合</div><div class="value">9/9<small> 項目一致</small></div><div class="sub">自動テスト 46件も GitHub Actions で実行</div></div>
+        <div class="stat"><div class="label">画面の表示（2回目以降・中央値）</div><div class="value">1.1<small>秒以内</small></div><div class="sub">50講座×2年でも初回 6.7秒</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="pageno">2</div>
+</section>
+
+<!-- 3 課題 -->
+<section class="slide">
+  <div class="kicker">1. 課題の把握と優先順位</div>
+  <h1>最も重視したのは「遅れと悪化にすぐ気づけること」</h1>
+  <p class="lead">集計が楽になっても、遅れに気づくのが遅ければ、広告の追加などの打ち手が間に合わないためです。</p>
+  <table>
+    <tr><th style="width:24%">発注書の課題</th><th style="width:33%">何が起きているか</th><th style="width:31%">このアプリでの対応</th><th style="width:12%">優先度</th></tr>
+    <tr><td>課題3 目標進捗とキーイベントの把握</td><td>目標に対する遅れや、チャネルごとの悪化に、タイミングよく気づけない</td><td>予定ペースと着地予測、悪化の自動検知、Slack 通知</td><td><span class="tag bad">1（最重点）</span></td></tr>
+    <tr><td>課題2 運用負荷と属人化</td><td>表計算での手作業の集計が重く、担当者に依存する</td><td>ファイルを選ぶだけの更新、取り込み前の検証、手順書</td><td><span class="tag warn">2</span></td></tr>
+    <tr><td>課題1 数値の集約・可視化の不足</td><td>チャネル別の数値・CVR・CPA・申込数がまとまっていない</td><td>4種類を1つの表に統合し、講座・チャネル・期間で切り替え</td><td><span class="tag warn">3</span></td></tr>
+  </table>
+  <div class="callout" style="margin-top:16px">課題1は課題3の前提なので、最初に作りました。<br>課題2を2番目にしたのは、担当者が更新できなければ、画面の数値がすぐ古くなるためです。</div>
+  <div class="pageno">3</div>
+</section>
+
+<!-- 4 データの読み取り -->
+<section class="slide">
+  <div class="kicker">1. 提供データの読み取り</div>
+  <h1>データの性質を確かめてから、使い分けを決めた</h1>
+  <p class="lead">提供データの README の注意点を、実際の数値で確かめました。</p>
+  <table class="tight">
+    <tr><th style="width:30%">確かめたこと</th><th style="width:36%">結果</th><th>決めたこと</th></tr>
+    <tr><td>GA4 の本申込は実数より少ない</td><td>募集回ごとに、実数の 85.5〜91.1% しか計測されていない</td><td>目標進捗は申込システムの実数で計算。GA4 はチャネル間の比較に使う</td></tr>
+    <tr><td>媒体の報告 CV と GA4 の違い</td><td>媒体の報告は、GA4 の広告チャネルの本申込より 15〜20% 多い</td><td>CPA は補正後の本申込で計算。媒体の報告は参考として並べる</td></tr>
+    <tr><td>GA4 の日付</td><td>YYYYMMDD の形式</td><td>取り込みで日付に変換（他の書き方も読める）</td></tr>
+    <tr><td>欠けている日</td><td>8/25 の広告の実績が、3募集回で無い</td><td>取り込み時に、募集期間中の欠けた日を知らせる</td></tr>
+    <tr><td>急な変化</td><td>A-2026A の申込完了率が 8/12 から急落。B-2026A の Google広告のクリック単価が 9/1 から約2倍</td><td>警告の検知の確認に使う（当日に検知できた。後述）</td></tr>
+  </table>
+  <div class="callout" style="margin-top:14px">「補正後」= 申込システムの実数を、GA4 の本申込のチャネル構成比（直近7日）で分けた値。<br>チャネルの合計は実数と一致します（全期間 45,883件 = 実数 45,883件）。</div>
+  <div class="pageno">4</div>
+</section>
+
+<!-- 5 CPA -->
+<section class="slide">
+  <div class="kicker">1. CPA の決め方</div>
+  <h1>CPA は「広告費 ÷ 補正後の本申込」で計算した</h1>
+  <p class="lead">3つの方法で計算して比べ、目標の数え方と一致するものを採用しました。</p>
+  <div class="cols">
+    <div class="col" style="flex:1.15">
+      <table>
+        <tr><th>D-2026A（〜10/31）</th><th class="num">広告費（円）</th><th class="num">CPA 採用<br>（補正後）</th><th class="num">GA4 の<br>本申込基準</th><th class="num">媒体の<br>報告CV基準</th></tr>
+        <tr><td>検索広告</td><td class='num'>1,420,392</td><td class='num'><b>1,473</b></td><td class='num'>1,638</td><td class='num'>1,340</td></tr><tr><td>SNS広告</td><td class='num'>557,208</td><td class='num'><b>1,679</b></td><td class='num'>1,864</td><td class='num'>1,769</td></tr>
+      </table>
+      <p class="cap">単位は円。検索広告 = Google広告、SNS広告 = Meta広告と X広告。</p>
+    </div>
+    <div class="col">
+      <div class="box soft">
+        <h3>採用した理由</h3>
+        <ul>
+          <li>GA4 基準は、本申込の約1割の計測漏れの分だけ、CPA が高く出る</li>
+          <li>媒体の報告は、媒体ごとに計測やアトリビューションの方法が違い、GA4 とも一致しない（提供データの README）</li>
+          <li>補正後は、目標の数え方（申込システムの実数）とそろう</li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:10px">画面では3つを並べて表示し、どれを採用しているかを明記しています。<br>按分は推定なので、チャネル別の値には誤差があります。</p>
+    </div>
+  </div>
+  <div class="pageno">5</div>
+</section>
+
+<!-- 6 構成 -->
+<section class="slide">
+  <div class="kicker">2. 設計：システムの構成</div>
+  <h1>取り込み → 検証 → 統合 → 判定 → 画面と通知</h1>
+  <p class="lead">処理は Python のパッケージ（src/mkdash）にまとめ、画面と Slack 通知から同じ処理を呼びます。</p>
+  <svg width="1160" height="430" viewBox="0 0 1160 430">
+    <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#888"/></marker></defs>
+    <g font-size="14">
+      <!-- 入力 -->
+      <text x="10" y="22" font-weight="700" fill="#555">入力（担当者が書き出す）</text>
+      <rect x="10" y="36" width="200" height="56" rx="8" fill="#f6f7f9" stroke="#ddd"/><text x="22" y="60">GA4（流入・キーイベント）</text><text x="22" y="80" fill="#666" font-size="12">ga4_daily.csv</text>
+      <rect x="10" y="104" width="200" height="56" rx="8" fill="#f6f7f9" stroke="#ddd"/><text x="22" y="128">広告の実績</text><text x="22" y="148" fill="#666" font-size="12">ads_daily.csv</text>
+      <rect x="10" y="172" width="200" height="56" rx="8" fill="#f6f7f9" stroke="#ddd"/><text x="22" y="196">申込の実績</text><text x="22" y="216" fill="#666" font-size="12">applications_daily.csv</text>
+      <rect x="10" y="240" width="200" height="56" rx="8" fill="#f6f7f9" stroke="#ddd"/><text x="22" y="264">講座目標マスタ</text><text x="22" y="284" fill="#666" font-size="12">course_master.csv</text>
+      <!-- 取り込み -->
+      <rect x="270" y="100" width="210" height="130" rx="10" fill="#eaf2fc" stroke="#257de0"/>
+      <text x="284" y="126" font-weight="700">取り込みと検証</text><text x="284" y="146" fill="#555" font-size="12">schema.py ＋ config/schema.yaml</text>
+      <text x="284" y="170" font-size="13">列名の表記ゆれ・文字コード</text><text x="284" y="190" font-size="13">型・範囲・重複・欠けた日</text><text x="284" y="210" font-size="13">誤りは行番号つきで表示</text>
+      <!-- 保存 -->
+      <rect x="270" y="270" width="210" height="80" rx="10" fill="#fff" stroke="#bbb" stroke-dasharray="4 3"/>
+      <text x="284" y="296" font-weight="700">保存（CSV）</text><text x="284" y="318" font-size="13">data/current と自動バックアップ</text><text x="284" y="338" font-size="12" fill="#555">提供データは data/provided</text>
+      <!-- 統合 -->
+      <rect x="540" y="100" width="210" height="130" rx="10" fill="#eaf2fc" stroke="#257de0"/>
+      <text x="554" y="126" font-weight="700">統合と指標の計算</text><text x="554" y="146" fill="#555" font-size="12">metrics.py</text>
+      <text x="554" y="170" font-size="13">日付×講座×チャネルの表</text><text x="554" y="190" font-size="13">本申込の按分（補正後）</text><text x="554" y="210" font-size="13">CVR・CPA・ファネル</text>
+      <!-- 判定 -->
+      <rect x="540" y="270" width="210" height="130" rx="10" fill="#eaf2fc" stroke="#257de0"/>
+      <text x="554" y="296" font-weight="700">進捗と警告の判定</text><text x="554" y="316" fill="#555" font-size="12">progress.py / alerts.py</text>
+      <text x="554" y="340" font-size="13">予定ペース・着地予測・前回比較</text><text x="554" y="360" font-size="13">CUSUM による悪化の検知</text><text x="554" y="380" font-size="13">予算の消化・欠けた日</text>
+      <!-- 出力 -->
+      <text x="820" y="22" font-weight="700" fill="#555">出力</text>
+      <rect x="820" y="36" width="320" height="230" rx="10" fill="#fff" stroke="#257de0"/>
+      <text x="836" y="62" font-weight="700">Streamlit の画面</text>
+      <text x="836" y="90" font-size="13">数値を見る: 概要／進捗と前回比較／流入チャネル</text>
+      <text x="836" y="114" font-size="13">運用する: データ更新／講座・目標の管理／定義</text>
+      <text x="836" y="146" font-size="13" fill="#555">データを読み込んだ結果はキャッシュし、</text>
+      <text x="836" y="166" font-size="13" fill="#555">ファイルが変わったときだけ計算し直す</text>
+      <text x="836" y="198" font-size="13" fill="#555">基準日を選ぶと、その時点の進捗と警告を表示</text>
+      <text x="836" y="222" font-size="13" fill="#555">（URL の ?asof= でも指定できる）</text>
+      <rect x="820" y="290" width="320" height="110" rx="10" fill="#fff" stroke="#257de0"/>
+      <text x="836" y="316" font-weight="700">Slack 通知</text><text x="836" y="336" font-size="12" fill="#555">notify.py（cron で毎朝実行）</text>
+      <text x="836" y="362" font-size="13">Webhook の URL は環境変数で渡す</text><text x="836" y="384" font-size="13">（リポジトリには含めない）</text>
+      <!-- 矢印 -->
+      <g stroke="#888" stroke-width="1.6" fill="none" marker-end="url(#a)">
+        <path d="M210 64 L270 140"/><path d="M210 132 L268 152"/><path d="M210 200 L268 180"/><path d="M210 268 L270 205"/>
+        <path d="M375 230 L375 268"/>
+        <path d="M480 300 L538 205"/>
+        <path d="M645 230 L645 268"/>
+        <path d="M750 165 L818 150"/><path d="M750 335 L818 200"/><path d="M750 345 L818 345"/>
+      </g>
+    </g>
+  </svg>
+  <div class="pageno">6</div>
+</section>
+
+<!-- 7 指標の定義 -->
+<section class="slide">
+  <div class="kicker">2. 設計：指標の定義</div>
+  <h1>指標ごとに、計算式と使うデータを決めた</h1>
+  <p class="lead">同じ表を、画面の「指標の定義と判定の基準」と README にも載せています。</p>
+  <table class="tight">
+    <tr><th style="width:22%">指標</th><th style="width:52%">計算方法</th><th>使うデータ</th></tr>
+    <tr><td>申込ボタンのクリック率</td><td>申込ボタンのクリック数（form_start）÷ セッション数</td><td>GA4</td></tr>
+    <tr><td>申込完了率</td><td>本申込（GA4）÷ 申込ボタンのクリック数</td><td>GA4</td></tr>
+    <tr><td>本申込（補正後）</td><td>申込システムの実数 × GA4 の本申込のチャネル構成比（直近7日）</td><td>申込システム＋GA4</td></tr>
+    <tr><td>本申込 CVR</td><td>本申込（補正後）÷ セッション数</td><td>申込システム＋GA4</td></tr>
+    <tr><td>CPA</td><td>広告費 ÷ 本申込（補正後）</td><td>広告＋申込システム＋GA4</td></tr>
+    <tr><td>実績・達成率</td><td>募集期間の本申込の実数の合計、実績 ÷ 目標申込数</td><td>申込システム＋マスタ</td></tr>
+    <tr><td>予定ペース比</td><td>実績 ÷（目標 × 終了した募集回の累積カーブの、この時点の値）</td><td>申込システム＋マスタ</td></tr>
+    <tr><td>着地予測</td><td>実績 ÷ 累積カーブの、この時点の値</td><td>申込システム＋マスタ</td></tr>
+    <tr><td>必要な1日あたり申込</td><td>（目標 − 実績）÷ 残り日数</td><td>申込システム＋マスタ</td></tr>
+  </table>
+  <p class="note" style="margin-top:10px">累積カーブ = 募集期間の経過割合ごとの、最終申込数に対する累積の割合（終了した募集回の平均）。</p>
+  <div class="pageno">7</div>
+</section>
+
+<!-- 8 判定の仕組み -->
+<section class="slide">
+  <div class="kicker">2. 設計：判定の仕組み</div>
+  <h1>「遅れ」は予定ペース比で、「悪化」は CUSUM で判定する</h1>
+  <p class="lead">どちらも、1日だけの上下では騒がず、続く変化を早めに捉えることを狙いました。</p>
+  <div class="cols">
+    <div class="col">
+      <div class="box">
+        <h3>目標ペースの判定</h3>
+        <ul>
+          <li>申込は募集の初めと締切前に多い。直線のペースで比べると、途中で遅れて見える</li>
+          <li>そこで、終了した募集回の累積カーブの平均を「予定」とする</li>
+          <li>予定ペース比 95% 以上で順調、90% 以上で注意、それ未満で遅れ</li>
+          <li>95% は、着地予測の誤差（90パーセンタイル 5.0%）から決めた</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="box">
+        <h3>数値の悪化の判定（CUSUM）</h3>
+        <ul>
+          <li>通常の水準 = 直近7日より前の28日の率</li>
+          <li>毎日、「通常の率から見込まれる件数」と実際の差を、日々のばらつきで割る</li>
+          <li>悪い方向の差だけを積み上げ、5 を超えたら知らせる（許容幅 k=0.5）</li>
+          <li>対象: クリック率（講座×チャネル）、完了率（講座）、クリック単価（講座×媒体）</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:14px">ほかに、セッションの急減（直近7日が通常の半分以下）と、広告予算の早すぎる消化も知らせます。<br>重要度は、直近7日の平均でも通常より2割以上悪いときに「高」としました。</div>
+  <div class="pageno">8</div>
+</section>
+
+<!-- 9 技術の選定 -->
+<section class="slide">
+  <div class="kicker">2. 設計：技術の選定</div>
+  <h1>Python だけで完結し、担当者が手元でも動かせる構成にした</h1>
+  <p class="lead">データ処理と画面を同じ言語で書けるため、開発と保守の手間が小さくなります。</p>
+  <table class="tight">
+    <tr><th style="width:12%">役割</th><th style="width:20%">選んだもの</th><th style="width:40%">理由</th><th>比べた候補</th></tr>
+    <tr><td>画面</td><td>Streamlit</td><td>Python だけで、絞り込みや表・グラフの画面を短期間で作れる。ファイルの取り込みや表の編集の部品がある</td><td>Dash（自由度は高いがコードが増える）、Next.js（2言語になり開発期間が延びる）</td></tr>
+    <tr><td>集計</td><td>pandas</td><td>GA4 23万行（50講座×2年）でも、読み込みから判定まで 3.8秒で処理できる</td><td>データベース（この量では不要。本番では BigQuery などを検討）</td></tr>
+    <tr><td>グラフ</td><td>Plotly</td><td>カーソルを合わせて値を確かめられる。Streamlit と組み合わせやすい</td><td>Altair、Matplotlib（操作できない）</td></tr>
+    <tr><td>取り込み</td><td>CSV／Excel を画面から</td><td>今の業務でも書き出しているファイルをそのまま使える。認証情報の管理が要らない</td><td>GA4 Data API（認証の準備が必要。次の段階で検討）</td></tr>
+    <tr><td>通知</td><td>Slack Webhook</td><td>標準ライブラリだけで送れる。URL は環境変数で渡す</td><td>メール（見落としやすい）</td></tr>
+    <tr><td>品質</td><td>pytest・Ruff・GitHub Actions</td><td>集計と画面の自動テスト 46件を、push のたびに実行する</td><td>—</td></tr>
+  </table>
+  <p class="note" style="margin-top:10px">有料の API や LLM は使っていません。費用は発生しません。</p>
+  <div class="pageno">9</div>
+</section>
+
+<!-- 10 概要 -->
+<section class="slide">
+  <div class="kicker">3. 実装：概要（M-3）</div>
+  <h1>遅れている募集回が、一覧の一番上に赤で出る</h1>
+  <div class="cols" style="margin-top:10px">
+    <div class="col" style="flex:1.1">
+      <img class="shot" src="img/ov_table.png">
+      <p class="cap">目標進捗の一覧。募集中→募集前→終了、遅れ→注意→順調の順に並べ、遅れは赤、注意は黄で強調。</p>
+      <div class="box soft"><p style="margin:0;font-size:15px">判定の基準（95%・90%）と根拠は、表の下と「指標の定義と判定の基準」の画面に書いてあります。</p></div>
+    </div>
+    <div class="col">
+      <img class="shot" src="img/ov_cards.png">
+      <p class="cap">募集中の講座のカードと、確認が必要なこと（警告）。</p>
+    </div>
+  </div>
+  <div class="pageno">10</div>
+</section>
+
+<!-- 11 進捗と前回比較 -->
+<section class="slide">
+  <div class="kicker">3. 実装：募集回の進捗と前回比較（M-3、R-3、O-3）</div>
+  <h1>着地予測と、前の募集回との比較を1画面で見られる</h1>
+  <div class="cols" style="margin-top:10px">
+    <div class="col">
+      <img class="shot" src="img/pr_top.png">
+      <p class="cap">累積申込数（青）と予定ペース（破線）、着地予測（点線）。</p>
+    </div>
+    <div class="col">
+      <img class="shot" src="img/pr_compare.png">
+      <p class="cap">募集開始からの経過日数をそろえた比較。同じ講座に前回が無い D は、他の募集回の平均と比べる。</p>
+      <div class="callout" style="font-size:15px">61日目の達成率は、終了した募集回の平均より 18.6ポイント低いと分かります。</div>
+    </div>
+  </div>
+  <div class="pageno">11</div>
+</section>
+
+<!-- 12 流入チャネル -->
+<section class="slide">
+  <div class="kicker">3. 実装：流入チャネルとファネル（M-2、R-1）</div>
+  <h1>講座・募集回・チャネル・期間を切り替えて、推移とファネルを見る</h1>
+  <div class="cols" style="margin-top:10px">
+    <div class="col">
+      <img class="shot" src="img/ch_top.png">
+      <p class="cap">指標の名前に、どの段階の率かを書いた（例: LP到達→申込ボタン）。日・週・月で集計できる。</p>
+    </div>
+    <div class="col">
+      <img class="shot" src="img/ch_funnel.png">
+      <p class="cap">ファネル（LP到達→申込ボタン→本申込）と、チャネルごとの段階別の転換率。</p>
+      <img class="shot" src="img/ch_cpa.png">
+      <p class="cap">CPA の算出方法の比較（5ページ）。</p>
+    </div>
+  </div>
+  <div class="pageno">12</div>
+</section>
+
+<!-- 13 データ更新 -->
+<section class="slide">
+  <div class="kicker">3. 実装：データ更新（M-1、M-4）</div>
+  <h1>4種類をまとめて選ぶと、種類を判定し、誤りがあれば取り込まない</h1>
+  <div class="cols" style="margin-top:10px">
+    <div class="col">
+      <img class="shot" src="img/du_ok.png">
+      <p class="cap">提供データの4ファイルを選んだところ。列名から種類を判定し、行数と期間を表示。</p>
+      <div class="box soft">
+        <ul style="font-size:15px">
+          <li>取り込み方は「追加・更新」（同じ日付などの行は置き換え）と「全体を置き換え」</li>
+          <li>前のファイルは自動でバックアップ。取り込み前の状態に戻すボタンもある</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <img class="shot" src="img/du_err.png">
+      <p class="cap">誤りのあるファイル。行番号つきの日本語で示し、「取り込む」を押せなくする。</p>
+    </div>
+  </div>
+  <div class="pageno">13</div>
+</section>
+
+<!-- 14 マスタと通知 -->
+<section class="slide">
+  <div class="kicker">3. 実装：講座・目標の管理（R-2）と Slack 通知（O-1）</div>
+  <h1>講座の追加と目標の変更は、表を編集するだけでできる</h1>
+  <div class="cols" style="margin-top:10px">
+    <div class="col" style="flex:1.15">
+      <img class="shot" src="img/master.png">
+      <p class="cap">保存の前に、取り込みと同じ検証（必須項目、日付の前後、募集回IDの重複）を行う。<br>講座を追加して目標を変えると判定に反映されることを、自動テストで確かめた。</p>
+    </div>
+    <div class="col">
+      <h3 style="margin:0 0 8px;font-size:17px">Slack に送る内容（10/31 時点）</h3>
+      <pre>*マーケ数値管理App：2026-10-31 時点の確認事項*
+:red_circle: *目標ペースの遅れ*　講座D 2026 Autumn
+    予定ペースの69.9%です（実績 3,840件／この時点の予定 5,490件）。このままだと着地は約6,295件（目標比 -2,705件）
+    → 残り30日で目標に届くには、1日あたり 172件が必要です</pre>
+      <p class="note" style="margin-top:8px">cron などで毎朝 <code>python -m mkdash.notify</code> を実行します。<br>Webhook の URL は環境変数 SLACK_WEBHOOK_URL で渡し、コミットしません。<br>この資料の作成では、実際の送信は行っていません。</p>
+    </div>
+  </div>
+  <div class="pageno">14</div>
+</section>
+
+<!-- 15 Excel 照合 -->
+<section class="slide">
+  <div class="kicker">4. 数値の照合</div>
+  <h1>画面の数値を、Excel の SUMIFS で別に計算して照合した</h1>
+  <p class="lead">提供データを Excel に読み込み、アプリとは別の方法（SUMIFS の式）で計算しました。</p>
+  <div class="cols">
+    <div class="col" style="flex:1.35">
+      <img class="fig" src="../figures/excel_check.png" style="border:1px solid var(--line);border-radius:8px">
+      <p class="cap">Excel の計算は LibreOffice で再計算した値。アプリの値は同じデータを読み込んだ集計処理の出力。</p>
+    </div>
+    <div class="col">
+      <div class="stat" style="margin-bottom:12px"><div class="label">一致した項目</div><div class="value">9 / 9</div><div class="sub">実績・差・達成率・クリック率・完了率・広告費・CPA など</div></div>
+      <p style="font-size:15px">式の例（D-2026A の実績）:</p>
+      <pre>=SUMIFS(applications_daily!D:D,
+  applications_daily!C:C,"D-2026A")</pre>
+      <p class="note" style="margin-top:10px">式の一覧は docs/eval/excel_check.md にあります。<br>Excel ファイルは提供データを含むため、リポジトリには入れていません。</p>
+    </div>
+  </div>
+  <div class="pageno">15</div>
+</section>
+
+<!-- 16 目標と検証方法 -->
+<section class="slide">
+  <div class="kicker">5. 目標と検証の方法</div>
+  <h1>発注書の4つの観点と、判定の精度に、自分で目標を置いた</h1>
+  <table class="tight">
+    <tr><th style="width:13%">観点</th><th style="width:27%">目標</th><th style="width:30%">根拠</th><th>測り方</th></tr>
+    <tr><td>表示の速さ</td><td>初回 3秒以内、2回目以降 2秒以内、絞り込みの切り替え 1秒以内</td><td>発注書の「数秒以内」。切り替えは考えが途切れない 1秒（Nielsen）</td><td>Playwright で各画面を繰り返し開き、表示が終わるまでの時間を計測</td></tr>
+    <tr><td>データ量</td><td>50講座×2年で、初回 10秒以内、2回目以降 3秒以内</td><td>講座が10倍、前年比較のため2年保持と仮定。10秒は注意が続く限界（Nielsen）</td><td>提供データを複製して増やし、同じ方法で計測</td></tr>
+    <tr><td>数値の正しさ</td><td>別の方法で求めた値と、すべて一致</td><td>発注書の測り方の例</td><td>Excel の SUMIFS で照合、自動テスト</td></tr>
+    <tr><td>運用のしやすさ</td><td>日次更新を5操作以内、誤ったファイルは取り込まない</td><td>書き出し以外の手作業をなくす</td><td>手順書どおりの操作を Playwright で自動実行</td></tr>
+    <tr><td>警告</td><td>誤った警告は、募集回1つあたり週 0.25件以下</td><td>月1回程度なら、確認の負担にならないと仮定</td><td>異常を埋め込んだデータで検知率と日数、提供データで誤報</td></tr>
+    <tr><td>着地予測</td><td>期間の20〜80%時点の誤差 5%以内</td><td>判定の「注意」の幅（5ポイント）より小さくする</td><td>終了した募集回で、1回ずつ外して検証</td></tr>
+  </table>
+  <p class="note" style="margin-top:8px">Nielsen, J. "Response Times: The 3 Important Limits"（Nielsen Norman Group）。1秒は考えの流れが途切れない、10秒は注意が続く上限とされる。</p>
+  <div class="pageno">16</div>
+</section>
+
+<!-- 17 速さ -->
+<section class="slide">
+  <div class="kicker">5. 結果：表示の速さとデータ量</div>
+  <h1>提供データで 2回目以降 1.1秒以内、50講座×2年でも初回 6.7秒</h1>
+  <div class="cols" style="margin-top:6px">
+    <div class="col" style="flex:1.25">
+      <img class="fig" src="../figures/render_times.png">
+      <p class="cap">主要な画面の表示時間（秒、中央値）。初回はデータの読み込みと計算を含む。</p>
+    </div>
+    <div class="col">
+      <img class="fig" src="../figures/benchmark.png">
+      <p class="cap">読み込みから警告の計算までの処理時間。</p>
+    </div>
+  </div>
+  <table class="tight" style="margin-top:4px">
+    <tr><th>目標</th><th>結果</th><th style="width:14%">判定</th></tr>
+    <tr><td>提供データ: 初回 3秒、2回目以降 2秒、切り替え 1秒以内</td><td>初回 1.7秒、2回目以降 1.1秒、切り替え 0.4秒（最大 0.7秒）</td><td><span class="tag good">達成</span></td></tr>
+    <tr><td>50講座×2年（GA4 23万行）: 初回 10秒、2回目以降 3秒以内</td><td>初回 6.7秒、2回目以降 1.4秒。処理は 17.8秒 → 3.8秒に短縮（判定結果は同じ）</td><td><span class="tag good">達成</span></td></tr>
+  </table>
+  <div class="pageno">17</div>
+</section>
+
+<!-- 18 着地予測 -->
+<section class="slide">
+  <div class="kicker">5. 結果：予定ペースと着地予測</div>
+  <h1>累積カーブで伸ばすと、着地予測の誤差は 2.4%（直線は 9.1%）</h1>
+  <div class="cols" style="margin-top:6px">
+    <div class="col">
+      <img class="fig" src="../figures/cumulative_curve.png">
+      <p class="cap">申込は募集の初めと締切前に多く、直線（破線）からずれる。</p>
+    </div>
+    <div class="col">
+      <img class="fig" src="../figures/forecast_mape.png">
+      <p class="cap">期間の10%時点では、直線は 49.3%、累積カーブは 2.4% の誤差。</p>
+    </div>
+  </div>
+  <div class="cols" style="margin-top:6px">
+    <div class="col"><div class="callout">誤差の90パーセンタイルは 5.0% なので、予定ペース比が 95% 未満なら予測の誤差を超える遅れと判断し、「注意」としました。90% 未満は「遅れ」です。</div></div>
+    <div class="col"><div class="callout warn">検証は終了した 5募集回だけです。<br>提供データは募集回ごとの伸び方が似ているため、実データでは誤差が大きくなる可能性があります。</div></div>
+  </div>
+  <div class="pageno">18</div>
+</section>
+
+<!-- 19 警告 -->
+<section class="slide">
+  <div class="kicker">5. 結果：警告の検知（O-1）</div>
+  <h1>3日以内に気づけた割合は 72%（前週比の方法は 7%）</h1>
+  <img class="fig" src="../figures/alerts_compare.png" style="width:900px;margin:2px auto 0">
+  <div class="cols" style="margin-top:6px">
+    <div class="col" style="flex:1.2">
+      <p style="font-size:15px;margin-bottom:4px"><b>しきい値の選び方</b>（上段: 調整用の乱数での3日以内の検知率、下段: 提供データでの誤報 件／募集回・週）</p>
+      <table class='grid'><tr><th></th><th class='num'>h=3</th><th class='num'>h=4</th><th class='num'>h=5</th><th class='num'>h=6</th><th class='num'>h=8</th><th class='num'>h=10</th></tr><tr><th>k=0.25</th><td class='num out'>65%<br><small>2.60</small></td><td class='num out'>63%<br><small>1.82</small></td><td class='num out'>63%<br><small>1.22</small></td><td class='num out'>62%<br><small>0.86</small></td><td class='num '>57%<br><small>0.24</small></td><td class='num '>43%<br><small>0.03</small></td></tr><tr><th>k=0.5</th><td class='num out'>63%<br><small>0.96</small></td><td class='num out'>63%<br><small>0.49</small></td><td class='num chosen'>62%<br><small>0.19</small></td><td class='num '>58%<br><small>0.09</small></td><td class='num '>43%<br><small>0.00</small></td><td class='num '>25%<br><small>0.00</small></td></tr><tr><th>k=1.0</th><td class='num '>58%<br><small>0.07</small></td><td class='num '>55%<br><small>0.01</small></td><td class='num '>50%<br><small>0.00</small></td><td class='num '>40%<br><small>0.00</small></td><td class='num '>25%<br><small>0.00</small></td><td class='num '>17%<br><small>0.00</small></td></tr></table>
+      <p class="note">灰色は誤報が目標（週 0.25件）を超えたもの。その中で検知率が最も高い h=5, k=0.5 を選んだ。</p>
+    </div>
+    <div class="col">
+      <div class="box soft" style="font-size:14.5px">
+        <ul style="font-size:14.5px">
+          <li>異常の埋め込み: 提供データの一部の期間の件数を乱数で間引く（単価の高騰は費用を増やす）</li>
+          <li>しきい値を選ぶ乱数と、評価する乱数を分けた（各60件）</li>
+          <li>誤報: 提供データで、既知の変化以外に出た警告 13件／67募集回・週</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="pageno">19</div>
+</section>
+
+<!-- 20 既知の変化 -->
+<section class="slide">
+  <div class="kicker">5. 結果：提供データに含まれていた変化</div>
+  <h1>完了率の急落とクリック単価の高騰を、どちらも当日に知らせた</h1>
+  <table class="tight" style="margin:6px 0 12px">
+    <tr><th>変化</th><th>始まった日</th><th>最初に警告した日</th><th class="num">遅れ</th></tr>
+    <tr><td>申込完了率の急落（A-2026A、8/12〜8/16）</td><td>08/12</td><td>08/12</td><td class='num'>0日</td></tr><tr><td>Google広告のクリック単価の高騰（B-2026A、9/1〜）</td><td>09/01</td><td>09/01</td><td class='num'>0日</td></tr>
+  </table>
+  <div class="cols">
+    <div class="col">
+      <img class="shot" src="img/ov_0813_alert.png">
+      <p class="cap">基準日を 2026-08-13 にした概要。申込フォームや申込システムの確認を促す。</p>
+    </div>
+    <div class="col">
+      <img class="shot" src="img/ov_0902_alert.png">
+      <p class="cap">基準日を 2026-09-02 にした概要。入札単価や競合の出稿の確認を促す。</p>
+    </div>
+  </div>
+  <div class="pageno">20</div>
+</section>
+
+<!-- 21 運用 -->
+<section class="slide">
+  <div class="kicker">5. 結果：運用のしやすさ</div>
+  <h1>日次の更新は 5操作。検証と取り込みは約0.4秒＋1.0秒</h1>
+  <div class="cols" style="margin-top:6px">
+    <div class="col" style="flex:0.8">
+      <div class="box">
+        <h3>手順書どおりの操作（自動で実行）</h3>
+        <ol style="font-size:15px"><li>サイドバーの「データ更新」を押す</li><li>更新ファイル3つをまとめて選ぶ（GA4・広告・申込）</li><li>検証結果を見て、取り込み方が「追加・更新」であることを確かめる（既定のまま）</li><li>「取り込む」を押す</li><li>サイドバーの「概要」を押して、更新後の数値を確かめる</li></ol>
+      </div>
+      <div class="callout warn" style="margin-top:12px;font-size:14.5px">現在の手作業の時間と、第三者による操作の確認は未実施です。<br>本番前に、担当者に手順書だけで操作してもらい、時間と迷った所を記録します。</div>
+    </div>
+    <div class="col">
+      <table class="tight">
+        <tr><th>確認（9/9 OK）</th><th style="width:10%">結果</th><th>内容</th></tr>
+        <tr><td>更新前の実績（D-2026A）</td><td><span class="tag good">OK</span></td><td>3,840 / 9,000</td></tr><tr><td>誤りのあるファイルでは「取り込む」が押せない</td><td><span class="tag good">OK</span></td><td>ボタンが無効</td></tr><tr><td>誤りのあるファイルではデータが変わらない</td><td><span class="tag good">OK</span></td><td>data/current は作られていない</td></tr><tr><td>3ファイルとも検証を通り、「取り込む」が押せる</td><td><span class="tag good">OK</span></td><td>誤りの表示 0 件、ボタンは有効</td></tr><tr><td>更新後の実績が、元データから別に計算した値と一致</td><td><span class="tag good">OK</span></td><td>画面 3,878 / 9,000 ／ 別計算 3,878</td></tr><tr><td>データの最終日が新しい日になる</td><td><span class="tag good">OK</span></td><td>2026-11-01</td></tr><tr><td>表示中のデータが「取り込んだデータ」になる</td><td><span class="tag good">OK</span></td><td>サイドバーの表示</td></tr><tr><td>重なる7日分は置き換えられ、新しい日の行だけが増える</td><td><span class="tag good">OK</span></td><td>ga4: 11,656→11,687（+31）、ads: 1,407→1,413（+6）、applications: 472→474（+2）</td></tr><tr><td>「取り込んだデータを外す」で更新前の表示に戻る</td><td><span class="tag good">OK</span></td><td>3,840 / 9,000</td></tr>
+      </table>
+      <p class="note" style="margin-top:6px">更新ファイルは、直近7日分＋新しい1日分（10/31 の申込を5件修正）を想定して作成。</p>
+    </div>
+  </div>
+  <div class="pageno">21</div>
+</section>
+
+<!-- 22 工夫 -->
+<section class="slide">
+  <div class="kicker">6. 工夫した点</div>
+  <h1>「すぐ気づける」と「迷わず更新できる」を、数字で確かめながら作った</h1>
+  <div class="cols" style="margin-top:8px">
+    <div class="col">
+      <div class="box" style="margin-bottom:12px"><h3>判定の方式を、比べて選んだ</h3><p style="font-size:15px">前週比・CUSUM を、異常を埋め込んだデータで比べた。しきい値を選ぶデータと評価するデータを分け、甘い評価にならないようにした。</p></div>
+      <div class="box" style="margin-bottom:12px"><h3>申込の偏りを、予定ペースに入れた</h3><p style="font-size:15px">募集の初めと締切前に申込が多いことを、累積カーブで表した。直線で比べると、序盤に遅れを見逃し、終盤に遅れと誤る。</p></div>
+      <div class="box"><h3>実数と GA4 の違いを、隠さず扱った</h3><p style="font-size:15px">目標は実数、チャネルの比較は GA4 と使い分けた。按分した値は「補正後」と明記し、他の計算方法も並べた。</p></div>
+    </div>
+    <div class="col">
+      <div class="box" style="margin-bottom:12px"><h3>担当者が自分で直せるようにした</h3><p style="font-size:15px">誤りは行番号つきの日本語で示す。列名の表記ゆれや Shift_JIS、Excel も読める。講座の追加もコード不要。</p></div>
+      <div class="box" style="margin-bottom:12px"><h3>操作を自動で確かめ、不具合を直した</h3><p style="font-size:15px">操作の自動確認で、「元に戻す」ボタンがファイルを選ぶまで出ない不具合を見つけた。紛らわしい警告の文面も直した。</p></div>
+      <div class="box"><h3>速さは、結果を変えずに改善した</h3><p style="font-size:15px">50講座×2年の処理を 17.8秒から 3.8秒に短縮した。変更の前後で、判定結果が完全に一致することを確かめた。</p></div>
+    </div>
+  </div>
+  <div class="pageno">22</div>
+</section>
+
+<!-- 23 課題と改善 -->
+<section class="slide">
+  <div class="kicker">6. 残っている課題と、本番に向けた改善</div>
+  <h1>まず、実データと実際の担当者で確かめ直す</h1>
+  <table class="tight">
+    <tr><th style="width:5%">順</th><th style="width:33%">残っている課題</th><th>改善案</th></tr>
+    <tr><td>1</td><td>誤報の数は、しきい値を選んだのと同じ提供データで数えた</td><td>実データの過去分で誤報を数え直し、必要ならしきい値を調整する（設定ファイルで変えられる）</td></tr>
+    <tr><td>2</td><td>第三者による操作の確認と、今の手作業の時間の計測をしていない</td><td>担当者に手順書だけで操作してもらい、時間と迷った所を記録して直す</td></tr>
+    <tr><td>3</td><td>着地予測の検証は5募集回だけ</td><td>募集回が増えるたびに検証を再実行する（scripts/evaluate_forecast.py）。講座ごとのカーブも検討する</td></tr>
+    <tr><td>4</td><td>データはファイル保存で、同時に取り込むと後の方が優先される</td><td>データベース（BigQuery など）に移し、更新の記録を残す</td></tr>
+    <tr><td>5</td><td>CSV の書き出しは手作業</td><td>GA4 Data API と広告の API から、毎朝自動で取得する</td></tr>
+    <tr><td>6</td><td>本申込のチャネル別の値は推定</td><td>申込フォームに流入元（UTM）を引き継ぎ、実数で数えられるようにする</td></tr>
+  </table>
+  <p class="note" style="margin-top:8px">任意項目のうち、LLM による要約（O-2）、デプロイ（O-5）、デモ動画（O-6）は行っていません。</p>
+  <div class="pageno">23</div>
+</section>
+
+<!-- 24 認証・権限 -->
+<section class="slide">
+  <div class="kicker">6. 本番運用を想定した認証・権限の設計（O-4、資料のみ）</div>
+  <h1>社内アカウントでログインし、役割ごとに使える画面を分ける</h1>
+  <div class="cols" style="margin-top:8px">
+    <div class="col">
+      <table class="tight">
+        <tr><th>役割</th><th>使える画面・操作</th></tr>
+        <tr><td>閲覧者</td><td>概要、進捗と前回比較、流入チャネル</td></tr>
+        <tr><td>運用担当</td><td>加えて、データ更新、講座・目標の管理</td></tr>
+        <tr><td>管理者</td><td>加えて、しきい値、利用者の権限、Slack の通知先</td></tr>
+      </table>
+      <p class="note" style="margin-top:8px">役割はメールアドレスと役割の対応表で持ち、画面の一覧（st.navigation）を役割で切り替える。</p>
+    </div>
+    <div class="col">
+      <div class="box soft">
+        <ul style="font-size:15px">
+          <li>ログインは Streamlit の OIDC 対応（st.login）で、社内の Google Workspace などに限る</li>
+          <li>OIDC は「誰か」を確かめるだけなので、権限はアプリ側で判定する</li>
+          <li>クライアントシークレットと Slack の URL は、secrets.toml か環境変数に置き、コミットしない</li>
+          <li>誰が、いつ、どのファイルを取り込んだかを記録する</li>
+          <li>申込データは日別の件数だけを扱い、個人の情報は持たない</li>
+        </ul>
+      </div>
+      <p class="note" style="margin-top:8px">参考: Streamlit Docs「User authentication and information」</p>
+    </div>
+  </div>
+  <div class="pageno">24</div>
+</section>
+
+<!-- 25 対応表 -->
+<section class="slide">
+  <div class="kicker">付録：発注書の項目と対応状況</div>
+  <h1>必須はすべて、推奨はすべて、任意は O-1・O-3・O-4 に対応</h1>
+  <div class="cols" style="margin-top:6px">
+    <div class="col">
+      <table class="tight">
+        <tr><th style="width:12%">項目</th><th>内容</th><th style="width:18%">状況</th></tr>
+        <tr><td>M-1</td><td>4種類のデータの取り込み</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-2</td><td>LP・チャネル別の時系列（CVR・CPA）</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-3</td><td>目標と実績の差・達成率・ペース</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-4</td><td>データ更新の手順書（README）</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-5</td><td>効果の検証</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-6</td><td>秘密情報をコミットしない</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>M-7</td><td>README「最終課題での取り組み」</td><td><span class="tag good">対応</span></td></tr>
+      </table>
+    </div>
+    <div class="col">
+      <table class="tight">
+        <tr><th style="width:12%">項目</th><th>内容</th><th style="width:18%">状況</th></tr>
+        <tr><td>R-1</td><td>チャネル別のファネル</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>R-2</td><td>コード不要の講座追加・目標変更</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>R-3</td><td>前回との経過日数をそろえた比較</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>O-1</td><td>警告と Slack 通知</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>O-2</td><td>LLM による要約</td><td><span class="tag gray">未対応</span></td></tr>
+        <tr><td>O-3</td><td>着地予測（過去データで検証）</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>O-4</td><td>認証・権限の設計（資料）</td><td><span class="tag good">対応</span></td></tr>
+        <tr><td>O-5</td><td>デプロイ</td><td><span class="tag gray">未対応</span></td></tr>
+        <tr><td>O-6</td><td>デモ動画</td><td><span class="tag gray">未対応</span></td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="note" style="margin-top:8px">提供ダミーデータは、再配布の可否が発注書に無いため、リポジトリに含めていません（README に置き場所を記載）。</p>
+  <div class="pageno">25</div>
+</section>
+
+</body>
+</html>

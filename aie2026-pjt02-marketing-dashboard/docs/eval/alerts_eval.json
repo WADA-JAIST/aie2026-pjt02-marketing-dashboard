@@ -1,0 +1,405 @@
+{
+  "fa_target_per_term_week": 0.25,
+  "chosen_thresholds": {
+    "cusum_h": 5.0,
+    "cusum_k": 0.5
+  },
+  "known_events": [
+    {
+      "label": "申込完了率の急落（A-2026A、8/12〜8/16）",
+      "start": "2026-08-12",
+      "first_alert": "2026-08-12",
+      "delay_days": 0
+    },
+    {
+      "label": "Google広告のクリック単価の高騰（B-2026A、9/1〜）",
+      "start": "2026-09-01",
+      "first_alert": "2026-09-01",
+      "delay_days": 0
+    }
+  ],
+  "false_alerts": {
+    "proposed_events": 13,
+    "naive_events": 7,
+    "term_weeks": 67.42857142857143,
+    "proposed_per_term_week": 0.1927966101694915,
+    "naive_per_term_week": 0.1038135593220339
+  },
+  "other_alerts_on_provided_data": [
+    {
+      "kind": "completion",
+      "course_id": "C003",
+      "term_id": "C-2026",
+      "key": "全チャネル",
+      "start": "2026-06-23",
+      "end": "2026-06-23",
+      "days": 1
+    },
+    {
+      "kind": "completion",
+      "course_id": "C003",
+      "term_id": "C-2026",
+      "key": "全チャネル",
+      "start": "2026-06-25",
+      "end": "2026-06-26",
+      "days": 2
+    },
+    {
+      "kind": "completion",
+      "course_id": "C003",
+      "term_id": "C-2026",
+      "key": "全チャネル",
+      "start": "2026-06-28",
+      "end": "2026-06-28",
+      "days": 1
+    },
+    {
+      "kind": "cpc",
+      "course_id": "C002",
+      "term_id": "B-2026A",
+      "key": "X広告",
+      "start": "2026-09-02",
+      "end": "2026-09-02",
+      "days": 1
+    },
+    {
+      "kind": "cpc",
+      "course_id": "C002",
+      "term_id": "B-2026S",
+      "key": "Google広告",
+      "start": "2026-04-04",
+      "end": "2026-04-04",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C002",
+      "term_id": "B-2026A",
+      "key": "Organic Social",
+      "start": "2026-09-28",
+      "end": "2026-09-29",
+      "days": 2
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C002",
+      "term_id": "B-2026A",
+      "key": "Referral",
+      "start": "2026-09-02",
+      "end": "2026-09-02",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C002",
+      "term_id": "B-2026S",
+      "key": "Organic Search",
+      "start": "2026-03-18",
+      "end": "2026-03-18",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C003",
+      "term_id": "C-2026",
+      "key": "Paid Search",
+      "start": "2026-06-23",
+      "end": "2026-06-23",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C003",
+      "term_id": "C-2026",
+      "key": "Paid Search",
+      "start": "2026-06-29",
+      "end": "2026-06-29",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C004",
+      "term_id": "D-2026A",
+      "key": "Organic Social",
+      "start": "2026-10-04",
+      "end": "2026-10-06",
+      "days": 3
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C004",
+      "term_id": "D-2026A",
+      "key": "Organic Social",
+      "start": "2026-10-08",
+      "end": "2026-10-08",
+      "days": 1
+    },
+    {
+      "kind": "cta_rate",
+      "course_id": "C004",
+      "term_id": "D-2026A",
+      "key": "Organic Social",
+      "start": "2026-10-12",
+      "end": "2026-10-12",
+      "days": 1
+    }
+  ],
+  "tune": {
+    "seeds": [
+      100,
+      159
+    ],
+    "n": 60,
+    "recall_3d": 0.6166666666666667,
+    "recall_7d": 1.0,
+    "median_delay_days": 1.5,
+    "by_kind": {
+      "completion_drop": {
+        "n": 11,
+        "recall_7d": 1.0,
+        "median_delay": 1.0
+      },
+      "cpc_spike": {
+        "n": 13,
+        "recall_7d": 1.0,
+        "median_delay": 1.0
+      },
+      "cta_drop": {
+        "n": 16,
+        "recall_7d": 1.0,
+        "median_delay": 1.0
+      },
+      "session_drop": {
+        "n": 20,
+        "recall_7d": 1.0,
+        "median_delay": 5.0
+      }
+    },
+    "by_volume": {
+      "多（週200件以上）": {
+        "n": 60,
+        "recall_7d": 1.0
+      }
+    }
+  },
+  "test": {
+    "seeds": [
+      200,
+      259
+    ],
+    "proposed": {
+      "n": 60,
+      "recall_3d": 0.7166666666666667,
+      "recall_7d": 1.0,
+      "median_delay_days": 1.0,
+      "by_kind": {
+        "completion_drop": {
+          "n": 14,
+          "recall_7d": 1.0,
+          "median_delay": 1.5
+        },
+        "cpc_spike": {
+          "n": 16,
+          "recall_7d": 1.0,
+          "median_delay": 1.0
+        },
+        "cta_drop": {
+          "n": 20,
+          "recall_7d": 1.0,
+          "median_delay": 2.0
+        },
+        "session_drop": {
+          "n": 10,
+          "recall_7d": 1.0,
+          "median_delay": 5.0
+        }
+      },
+      "by_volume": {
+        "多（週200件以上）": {
+          "n": 60,
+          "recall_7d": 1.0
+        }
+      }
+    },
+    "naive": {
+      "n": 60,
+      "recall_3d": 0.06666666666666667,
+      "recall_7d": 0.9333333333333333,
+      "median_delay_days": 4.0,
+      "by_kind": {
+        "completion_drop": {
+          "n": 14,
+          "recall_7d": 0.9285714285714286,
+          "median_delay": 5.0
+        },
+        "cpc_spike": {
+          "n": 16,
+          "recall_7d": 0.9375,
+          "median_delay": 3.0
+        },
+        "cta_drop": {
+          "n": 20,
+          "recall_7d": 0.9,
+          "median_delay": 4.0
+        },
+        "session_drop": {
+          "n": 10,
+          "recall_7d": 1.0,
+          "median_delay": 5.0
+        }
+      },
+      "by_volume": {
+        "多（週200件以上）": {
+          "n": 60,
+          "recall_7d": 0.9333333333333333
+        }
+      }
+    }
+  },
+  "grid": [
+    {
+      "cusum_h": 3.0,
+      "cusum_k": 0.25,
+      "recall_7d": 1.0,
+      "recall_3d": 0.65,
+      "fa_per_term_week": 2.5953389830508473,
+      "fa_events": 175
+    },
+    {
+      "cusum_h": 3.0,
+      "cusum_k": 0.5,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6333333333333333,
+      "fa_per_term_week": 0.9639830508474576,
+      "fa_events": 65
+    },
+    {
+      "cusum_h": 3.0,
+      "cusum_k": 1.0,
+      "recall_7d": 1.0,
+      "recall_3d": 0.5833333333333334,
+      "fa_per_term_week": 0.07415254237288135,
+      "fa_events": 5
+    },
+    {
+      "cusum_h": 4.0,
+      "cusum_k": 0.25,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6333333333333333,
+      "fa_per_term_week": 1.8241525423728813,
+      "fa_events": 123
+    },
+    {
+      "cusum_h": 4.0,
+      "cusum_k": 0.5,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6333333333333333,
+      "fa_per_term_week": 0.4894067796610169,
+      "fa_events": 33
+    },
+    {
+      "cusum_h": 4.0,
+      "cusum_k": 1.0,
+      "recall_7d": 1.0,
+      "recall_3d": 0.55,
+      "fa_per_term_week": 0.014830508474576272,
+      "fa_events": 1
+    },
+    {
+      "cusum_h": 5.0,
+      "cusum_k": 0.25,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6333333333333333,
+      "fa_per_term_week": 1.216101694915254,
+      "fa_events": 82
+    },
+    {
+      "cusum_h": 5.0,
+      "cusum_k": 0.5,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6166666666666667,
+      "fa_per_term_week": 0.1927966101694915,
+      "fa_events": 13
+    },
+    {
+      "cusum_h": 5.0,
+      "cusum_k": 1.0,
+      "recall_7d": 0.9666666666666667,
+      "recall_3d": 0.5,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    },
+    {
+      "cusum_h": 6.0,
+      "cusum_k": 0.25,
+      "recall_7d": 1.0,
+      "recall_3d": 0.6166666666666667,
+      "fa_per_term_week": 0.8601694915254237,
+      "fa_events": 58
+    },
+    {
+      "cusum_h": 6.0,
+      "cusum_k": 0.5,
+      "recall_7d": 1.0,
+      "recall_3d": 0.5833333333333334,
+      "fa_per_term_week": 0.08898305084745763,
+      "fa_events": 6
+    },
+    {
+      "cusum_h": 6.0,
+      "cusum_k": 1.0,
+      "recall_7d": 0.9666666666666667,
+      "recall_3d": 0.4,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    },
+    {
+      "cusum_h": 8.0,
+      "cusum_k": 0.25,
+      "recall_7d": 1.0,
+      "recall_3d": 0.5666666666666667,
+      "fa_per_term_week": 0.23728813559322035,
+      "fa_events": 16
+    },
+    {
+      "cusum_h": 8.0,
+      "cusum_k": 0.5,
+      "recall_7d": 0.9833333333333333,
+      "recall_3d": 0.43333333333333335,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    },
+    {
+      "cusum_h": 8.0,
+      "cusum_k": 1.0,
+      "recall_7d": 0.9,
+      "recall_3d": 0.25,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    },
+    {
+      "cusum_h": 10.0,
+      "cusum_k": 0.25,
+      "recall_7d": 0.9833333333333333,
+      "recall_3d": 0.43333333333333335,
+      "fa_per_term_week": 0.029661016949152543,
+      "fa_events": 2
+    },
+    {
+      "cusum_h": 10.0,
+      "cusum_k": 0.5,
+      "recall_7d": 0.9666666666666667,
+      "recall_3d": 0.25,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    },
+    {
+      "cusum_h": 10.0,
+      "cusum_k": 1.0,
+      "recall_7d": 0.85,
+      "recall_3d": 0.16666666666666666,
+      "fa_per_term_week": 0.0,
+      "fa_events": 0
+    }
+  ]
+}

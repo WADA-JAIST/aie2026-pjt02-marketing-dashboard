@@ -1,0 +1,136 @@
+{
+  "provided": {
+    "overview_first": {
+      "n": 1,
+      "median_s": 1.686,
+      "max_s": 1.686
+    },
+    "overview": {
+      "n": 5,
+      "median_s": 0.692,
+      "max_s": 0.831
+    },
+    "progress_first": {
+      "n": 1,
+      "median_s": 1.377,
+      "max_s": 1.377
+    },
+    "progress": {
+      "n": 5,
+      "median_s": 0.934,
+      "max_s": 1.038
+    },
+    "channels_first": {
+      "n": 1,
+      "median_s": 1.237,
+      "max_s": 1.237
+    },
+    "channels": {
+      "n": 5,
+      "median_s": 1.071,
+      "max_s": 1.279
+    },
+    "data_update_first": {
+      "n": 1,
+      "median_s": 0.647,
+      "max_s": 0.647
+    },
+    "data_update": {
+      "n": 5,
+      "median_s": 0.582,
+      "max_s": 0.697
+    },
+    "master_first": {
+      "n": 1,
+      "median_s": 0.604,
+      "max_s": 0.604
+    },
+    "master": {
+      "n": 5,
+      "median_s": 0.568,
+      "max_s": 0.585
+    },
+    "glossary_first": {
+      "n": 1,
+      "median_s": 0.58,
+      "max_s": 0.58
+    },
+    "glossary": {
+      "n": 5,
+      "median_s": 0.54,
+      "max_s": 0.574
+    },
+    "channels_rerun": {
+      "n": 6,
+      "median_s": 0.435,
+      "max_s": 0.674
+    }
+  },
+  "scaled": {
+    "overview_first": {
+      "n": 1,
+      "median_s": 6.685,
+      "max_s": 6.685
+    },
+    "overview": {
+      "n": 3,
+      "median_s": 1.214,
+      "max_s": 1.448
+    },
+    "progress_first": {
+      "n": 1,
+      "median_s": 2.212,
+      "max_s": 2.212
+    },
+    "progress": {
+      "n": 3,
+      "median_s": 1.442,
+      "max_s": 1.497
+    },
+    "channels_first": {
+      "n": 1,
+      "median_s": 1.05,
+      "max_s": 1.05
+    },
+    "channels": {
+      "n": 3,
+      "median_s": 1.109,
+      "max_s": 1.286
+    },
+    "data_update_first": {
+      "n": 1,
+      "median_s": 0.591,
+      "max_s": 0.591
+    },
+    "data_update": {
+      "n": 3,
+      "median_s": 0.567,
+      "max_s": 0.603
+    },
+    "master_first": {
+      "n": 1,
+      "median_s": 0.546,
+      "max_s": 0.546
+    },
+    "master": {
+      "n": 3,
+      "median_s": 0.681,
+      "max_s": 0.76
+    },
+    "glossary_first": {
+      "n": 1,
+      "median_s": 0.595,
+      "max_s": 0.595
+    },
+    "glossary": {
+      "n": 3,
+      "median_s": 0.541,
+      "max_s": 0.55
+    },
+    "channels_rerun": {
+      "n": 6,
+      "median_s": 0.375,
+      "max_s": 0.481
+    }
+  }
+}
