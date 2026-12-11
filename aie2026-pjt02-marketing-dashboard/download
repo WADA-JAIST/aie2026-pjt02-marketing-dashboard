@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# 秘密情報（APIキー・認証情報）はコミットしない
+.env
+*.pem
+credentials*.json
+.streamlit/secrets.toml
+
+# 発注者の提供ダミーデータ・取り込んだデータ・バックアップはコミットしない
+# （提供データの再配布の可否が発注書に明記されていないため。公開してよいと確認できたら外す）
+data/provided/
+data/current/
+data/backup/
+data/raw/
+data/local/
+
+# 一時ファイル
+*.log
+.DS_Store
